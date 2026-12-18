@@ -1,10 +1,13 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: geschichte/fruehe-neuzeit
+title:
+  de: "Der Staat bin ich: Absolutismus"
+  en: "I am the state: absolutism"
+intro:
+  de: |
+    Im 17. und 18. Jahrhundert wollten viele Fürsten in Europa allein bestimmen. Ludwig XIV. von Frankreich war ihr großes Vorbild. Du zeichnest ein Schaubild, das mit jeder Seite wächst: eine Sonne mit dem König in der Mitte. Du lernst, wie er seine Macht zeigte und wie daraus ein Staat mit Beamten, Heer und Steuern wurde.
+  en: |
+    In the 17th and 18th centuries many rulers in Europe wanted to decide everything alone. Louis XIV of France was their great example. You build a diagram that grows with every page: a sun with the king in the middle. You learn how he showed his power and how it led to a state with officials, an army and taxes.
+languages: [de, en]
+chapters: [sonnenkoenig, staat-und-wirtschaft]

@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Herrschaftsformen kurz wiederholen und den Zeitstrahl ansehen.
+  en: A short reminder of forms of government, and the timeline.
+recap: geschichte/herrschaftsformen
+blocks:
+  - type: text
+    text:
+      de: |
+        **Leitfrage: Wie zeigte Ludwig XIV., dass er der Mächtigste im Land war?**
+
+        Kannst du das schon? „Ich kann Monarchie, Aristokratie und Demokratie unterscheiden.“ In einer **Monarchie** (Herrschaft eines Einzelnen) herrscht ein König oder Kaiser. In einer **Aristokratie** (Herrschaft des Adels) herrscht eine kleine Gruppe von Adligen. In einer **Demokratie** (Herrschaft des Volkes) bestimmen die Bürger mit.
+      en: |
+        **Key question: How did Louis XIV show that he was the most powerful man in the country?**
+
+        Can you do this already? "I can tell monarchy, aristocracy and democracy apart." In a **monarchy** (rule by one person) a king or emperor rules. In an **aristocracy** (rule by the nobility) a small group of nobles rules. In a **democracy** (rule by the people) citizens have a say.
+  - type: vue-component
+    component: ZeitstrahlAnzeige
+    props:
+      massstab: gross
+      abschnitt: { von: 1650, bis: 1789, name: { de: Absolutismus, en: Absolutism } }
+      frueher:
+        - { name: { de: Frankenreich, en: Frankish Empire }, jahr: 800 }
+        - { name: { de: Reformation, en: Reformation }, jahr: 1517 }
+      texte:
+        massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+        kaestchen: { de: "", en: "" }
+        satz:
+          de: "Zeitstrahl: Der Absolutismus liegt in der Neuzeit, von etwa 1650 bis 1789, nach dem Frankenreich und der Reformation."
+          en: "Timeline: Absolutism lies in modern times, from about 1650 to 1789, after the Frankish Empire and the Reformation."
+        ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+        antike: { de: "Antike", en: "Ancient times" }
+        mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+        neuzeit: { de: "Neuzeit", en: "Modern times" }
+        schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+        christi: { de: "Christi Geburt", en: "Birth of Christ" }
+        heute: { de: "heute", en: "today" }
+        vChr: { de: "v. Chr.", en: "BC" }
+        ereignisse: { de: "Eingetragen:", en: "Marked:" }
+        davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+    nojs:
+      de: "Zeitstrahl: Der Absolutismus liegt in der Neuzeit, von etwa 1650 bis 1789. Davor liegen das Frankenreich (800) und die Reformation (1517)."
+      en: "Timeline: Absolutism lies in modern times, from about 1650 to 1789. Before it come the Frankish Empire (800) and the Reformation (1517)."

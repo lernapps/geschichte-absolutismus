@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Der Sonnenkönig und sein Hof
+  en: The Sun King and his court
+summary:
+  de: Was bedeutet Absolutismus? Wie zeigte Ludwig XIV. in Versailles seine Macht, und wie ahmten deutsche Fürsten ihn nach?
+  en: What does absolutism mean? How did Louis XIV show his power at Versailles, and how did German princes copy him?
+pages: [wiederholung, absolutismus]
