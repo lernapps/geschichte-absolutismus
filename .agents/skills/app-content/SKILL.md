@@ -5,59 +5,47 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Der Staat bin ich: Absolutismus“ (Geschichte, Strang `geschichte/fruehe-neuzeit`), Deutsch und Englisch.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Geschichte, Sekundarstufe I, Jahrgangsstufe nur intern (7-8), keine Klassenstufe in Texten. Orientierung: Lernlandkarte Geschichte
+(https://lernapps.net/apps/map/geschichte.json) und die Lehrpläne HE, BY, NW (aus der Recherche des Epics lernapps/apps#546).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel `sonnenkoenig` (Der Sonnenkönig und sein Hof):
+- `absolutismus`: Ich kann am Beispiel Ludwigs XIV. erklären, was Absolutismus ist. (Seite `absolutismus`)
+- `versailles-und-hof`: Ich kann erklären, wie das Schloss Versailles und das Leben am Hof die Macht des Königs zeigen sollten. (Seite `versailles`)
+- `absolutismus-in-deutschland`: Ich kann an einem Beispiel aus meiner Region zeigen, wie deutsche Fürsten Ludwig XIV. nachahmten. (Seite `fuersten-in-deutschland`)
+Kapitel `staat-und-wirtschaft`:
+- `merkantilismus`: Ich kann erklären, wie der Staat die Wirtschaft lenkte. (Seite `merkantilismus`)
+- `moderner-staat`: Ich kann erklären, wie Beamte, Steuern und ein stehendes Heer den modernen Staat vorbereiteten. (Seite `moderner-staat`)
+Wiederholungsseiten (`wiederholung`, recap): Kapitel 1 für `herrschaftsformen`, Kapitel 2 für `absolutismus`.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Seite: Ziel in einem Satz (Leitfrage), Abschnitte `einstieg`, `material`, `schaubild` (Sonne), `uebung`. Kapitel 1 beginnt mit Zeitstrahl (G-01) auf der Wiederholungsseite, Kapitel 2 ebenso. Letzte Seite jedes Kapitels endet mit Urteil und Gegenwartsbezug.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“. Fachwörter beim ersten Vorkommen auf jeder Seite kurz erklärt und im Glossar (je Begriff einmal). Englisch: plain English, „you“. Keine Zahl in den Optionen von `ordering`. Echte Menschen sprechen nur mit Worten aus Quellen; „erfunden“ oder „echt“ markieren. „L'État, c'est moi“ gilt als nicht belegt.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Quelle und Kontext (`quote` plus Kärtchen als `table`, danach `single-choice`); Zuordnen (`matching`); Abläufe (`ordering`); Urteilen (`true-false`, `multiple-choice`). Jede Rückmeldung sagt warum, verrät die Lösung nicht.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- `SchaubildAnzeige` (`src/components/`, G-03, Form `sonne`): Ludwig XIV. in der Mitte, Strahlen Hof, Kirche, Adel (Kap. 1), Wirtschaft, Verwaltung, Heer (Kap. 2). Zeigt nur.
+- `ZeitstrahlAnzeige` (G-01) auf den Wiederholungsseiten.
+- Porträt Ludwigs XIV. (Rigaud, 1701) als `labelled-figure`, Nachzeichnung als SVG, wenn das Original nicht erreichbar ist; Versailles-Plan und Kreislauf des Merkantilismus als eigene SVG in `src/images/`. Beschriftung übersetzbar (kein Text im SVG).
+- Herkunft der kopierten Komponenten steht im Dateikopf.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte; Fachliteratur zu Ludwig XIV., Colbert, Versailles; Quellenauszüge als eigene Übersetzung oder Nacherzählung, gekennzeichnet. Unbelegtes bleibt weg.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
-
-## Rules learned from mistakes
-
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+1. Kompetenz aus der Karte wählen. 2. `src/<kapitel>/chapter.yaml` anlegen, Seiten in `pages`, Kapitel in `src/app.yaml` unter `chapters`. 3. Seite nach dem Muster einer vorhandenen schreiben (Ziel, Material, Übung), beide Sprachen. 4. Neue Strahlen im Schaubild ergänzen. 5. `npx vp check --fix`, `npx --no -- lernapps check`, commit.
