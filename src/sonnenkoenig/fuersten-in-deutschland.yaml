@@ -48,6 +48,17 @@ blocks:
                 de: "Markgraf Karl Wilhelm, ab 1715. Straßen laufen wie Strahlen auf das Schloss zu.",
                 en: "Margrave Charles William, from 1715. Roads run towards the palace like rays.",
               }
+      - type: figure
+        image: images/karlsruhe-bodenehr-1721.jpg
+        alt:
+          de: "Kolorierter Kupferstich: Von einem Turm in der Mitte gehen fächerförmig Straßen und Alleen in einen Wald, unten liegen die Gärten und Häuser der Stadt."
+          en: "Coloured engraving: avenues fan out from a central tower into a forest; the gardens and houses of the town lie below."
+        caption:
+          de: "Karlsruhe 1721, Kupferstich von Gabriel Bodenehr (gemeinfrei). Straßen laufen wie Strahlen auf das Schloss zu."
+          en: "Karlsruhe in 1721, engraving by Gabriel Bodenehr (public domain). Roads run towards the palace like rays."
+        source: { de: "Wikimedia Commons", en: "Wikimedia Commons" }
+        licence: LicenseRef-PD
+        author: Gabriel Bodenehr
       - type: single-choice
         id: fuersten-einstieg
         text:

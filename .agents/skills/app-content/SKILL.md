@@ -39,7 +39,7 @@ Quelle und Kontext (`quote` plus Kärtchen als `table`, danach `single-choice`);
 
 - `SchaubildAnzeige` (`src/components/`, G-03, Form `sonne`): Ludwig XIV. in der Mitte, Strahlen Hof, Kirche, Adel (Kap. 1), Wirtschaft, Verwaltung, Heer (Kap. 2). Zeigt nur.
 - `ZeitstrahlAnzeige` (G-01) auf den Wiederholungsseiten.
-- Porträt Ludwigs XIV. (Rigaud, 1701) als `labelled-figure`, Nachzeichnung als SVG, wenn das Original nicht erreichbar ist; Versailles-Plan und Kreislauf des Merkantilismus als eigene SVG in `src/images/`. Beschriftung übersetzbar (kein Text im SVG).
+- Originalbilder (gemeinfrei, Nachweis aus `vorgaben/bilder/geschichte-absolutismus/nachweis.yaml`): Rigaud-Porträt Ludwigs XIV. (1701) als `labelled-figure`, Plan von Versailles (Delagrive 1746) als `labelled-figure`, Karlsruhe (Bodenehr 1721) als `figure`, alle in `src/images/` mit `licence: LicenseRef-PD`. Nachzeichnungen sind nicht erlaubt. Eigene SVG nur für das Schaubild und den Kreislauf des Merkantilismus (`merkantilismus-kreislauf.svg`), Beschriftung übersetzbar (kein Text im SVG).
 - Herkunft der kopierten Komponenten steht im Dateikopf.
 
 ## Sources

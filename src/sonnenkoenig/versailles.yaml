@@ -16,42 +16,42 @@ blocks:
           de: |
             **Das kannst du nach dieser Seite:** erklären, wie Schloss und Hofleben die Macht des Königs zeigen sollten. Du hast schon gelernt: Der König ist im Absolutismus der Herrscher über alles. Wie zeigt man das, ohne ein Wort zu sagen?
 
-            Das Bild ist eine **Nachzeichnung** (eine eigene, vereinfachte Zeichnung) nach dem Gemälde von Hyacinthe Rigaud aus dem Jahr 1701. Ludwig XIV. war damals über 60 Jahre alt. Schau dir die Zeichen an.
+            Das Bild ist ein Gemälde des Hofmalers Hyacinthe Rigaud aus dem Jahr 1701. Ludwig XIV. war damals über 60 Jahre alt. Schau dir die Zeichen an.
           en: |
             **After this page you can** explain how the palace and court life were meant to show the king's power. You have learned that in absolutism the king rules over everything. How do you show that without a word?
 
-            The picture is a **tracing** (our own simplified drawing) after the painting by Hyacinthe Rigaud from 1701. Louis XIV was over 60 years old then. Look at the signs.
+            The picture is a painting by the court painter Hyacinthe Rigaud from 1701. Louis XIV was over 60 years old then. Look at the signs.
       - type: labelled-figure
-        image: images/ludwig-xiv-nachzeichnung.svg
+        image: images/ludwig-xiv-rigaud.jpg
         alt:
-          de: "Nachzeichnung eines Porträts: Ein Mann in einem blauen Mantel mit goldenen Lilien steht vor einem roten Vorhang. 1 lange Lockenperücke, 2 Zepter in der Hand, 3 Mantel mit Lilien, 4 Schwert an der Hüfte, 5 Krone auf einem Kissen neben ihm, 6 Strümpfe und Schuhe mit roten Absätzen."
-          en: "Tracing of a portrait: a man in a blue cloak with golden lilies stands in front of a red curtain. 1 long curly wig, 2 sceptre in his hand, 3 cloak with lilies, 4 sword at his hip, 5 crown on a cushion next to him, 6 stockings and shoes with red heels."
+          de: "Gemälde: Ein Mann mit langer dunkler Lockenperücke in weißem Hermelinmantel mit blauem, lilienverziertem Futter steht vor einem roten Vorhang. 1 Perücke, 2 Zepter in seiner Hand, 3 Mantel mit Lilien, 4 Schwert an der Hüfte, 5 Krone auf einem Kissen neben ihm, 6 weiße Strümpfe und Schuhe mit roten Absätzen."
+          en: "Painting: a man with a long dark curled wig in a white ermine cloak lined with blue fleur-de-lis fabric stands in front of a red curtain. 1 wig, 2 sceptre in his hand, 3 cloak with lilies, 4 sword at his hip, 5 crown on a cushion beside him, 6 white stockings and shoes with red heels."
         caption:
-          de: "Nachzeichnung nach Rigauds Porträt Ludwigs XIV. (1701). Das Original ist gemeinfrei; die Zeichnung ist vereinfacht."
-          en: "Tracing after Rigaud's portrait of Louis XIV (1701). The original is in the public domain; the drawing is simplified."
+          de: "Hyacinthe Rigaud: Ludwig XIV., 1701 (Louvre, Paris). Gemeinfrei."
+          en: "Hyacinthe Rigaud: Louis XIV, 1701 (Louvre, Paris). Public domain."
         source:
-          { de: "eigene Nachzeichnung nach Hyacinthe Rigaud (1701)", en: "own tracing after Hyacinthe Rigaud (1701)" }
-        licence: CC-BY-4.0
-        author: Oliver Jägle
+          { de: "Wikimedia Commons, Foto: Google Art Project", en: "Wikimedia Commons, photo: Google Art Project" }
+        licence: LicenseRef-PD
+        author: Hyacinthe Rigaud
         labels:
           - {
               marker: "1",
-              x: 50,
-              y: 12,
+              x: 46,
+              y: 25,
               text: { de: "Lockenperücke: Mode am Hof, nicht natürlich", en: "Curly wig: court fashion, not natural" },
             }
-          - { marker: "2", x: 69, y: 30, text: { de: "Zepter: Zeichen der Herrschaft", en: "Sceptre: sign of rule" } }
+          - { marker: "2", x: 20, y: 52, text: { de: "Zepter: Zeichen der Herrschaft", en: "Sceptre: sign of rule" } }
           - {
               marker: "3",
-              x: 30,
-              y: 52,
+              x: 34,
+              y: 55,
               text:
                 { de: "Mantel mit Lilien: Zeichen des Königshauses", en: "Cloak with lilies: sign of the royal house" },
             }
           - {
               marker: "4",
-              x: 33,
-              y: 64,
+              x: 56,
+              y: 57,
               text:
                 {
                   de: "Schwert: wird als Zeichen für Schutz und Herrscherwürde gedeutet",
@@ -60,8 +60,8 @@ blocks:
             }
           - {
               marker: "5",
-              x: 81,
-              y: 80,
+              x: 21,
+              y: 63,
               text:
                 {
                   de: "Krone auf dem Kissen: Sie gehört ihm, er muss sie nicht tragen",
@@ -70,8 +70,8 @@ blocks:
             }
           - {
               marker: "6",
-              x: 50,
-              y: 92,
+              x: 46,
+              y: 91,
               text:
                 {
                   de: "Rote Absätze und weiße Strümpfe: Mode des Hofes",
@@ -152,32 +152,33 @@ blocks:
 
             The high nobility was to live at Versailles, not on its estates. There it was under the king's eyes. The king decided who could be close to him. Strict rules, the **etiquette**, organised the day: nobles could, for example, watch the king get up. That was an honour.
       - type: labelled-figure
-        image: images/versailles-plan.svg
+        image: images/versailles-plan-delagrive-1746.jpg
         alt:
-          de: "Vereinfachter Plan von Versailles. 1 Die Stadt links, 2 drei Straßen, die auf das Schloss zulaufen, 3 das Schloss, 4 der Garten mit gerader Mittelachse, 5 der Kanal am Ende des Gartens."
-          en: "Simplified plan of Versailles. 1 The town on the left, 2 three roads running towards the palace, 3 the palace, 4 the garden with a straight central axis, 5 the canal at the end of the garden."
+          de: "Historischer Kupferstichplan von Versailles. 1 Das Schloss in der Mitte, 2 breite Straßen der Stadt, die rechts auf das Schloss zulaufen, 3 der Garten mit gerader Mittelachse links vom Schloss, 4 der kreuzförmige Kanal im Garten, 5 die Stadt Versailles rechts unten."
+          en: "Historical engraved plan of Versailles. 1 The palace in the middle, 2 broad roads of the town running towards the palace on the right, 3 the garden with a straight central axis to the left of the palace, 4 the cross-shaped canal in the garden, 5 the town of Versailles at the bottom right."
         caption:
-          de: "Eigene vereinfachte Zeichnung. Drei Straßen der Stadt laufen auf das Schloss zu, dahinter beginnt die Gartenachse. Man kann das als Strahlen der Sonne deuten."
-          en: "Own simplified drawing. Three roads of the town run towards the palace, and the garden axis begins behind it. You can read this as the rays of the sun."
-        source: { de: eigene Zeichnung, en: own drawing }
-        licence: CC-BY-4.0
-        author: Oliver Jägle
+          de: "Plan von Versailles von Jean Delagrive, 1746 (Kupferstich, gemeinfrei). Die Straßen der Stadt laufen auf das Schloss zu, dahinter beginnt die Gartenachse. Man kann das als Strahlen der Sonne deuten."
+          en: "Plan of Versailles by Jean Delagrive, 1746 (engraving, public domain). The roads of the town run towards the palace, and the garden axis begins behind it. You can read this as the rays of the sun."
+        source: { de: "Wikimedia Commons", en: "Wikimedia Commons" }
+        licence: LicenseRef-PD
+        author: Jean Delagrive
         labels:
-          - { marker: "1", x: 11, y: 50, text: { de: Stadt, en: Town } }
+          - { marker: "1", x: 66, y: 53, text: { de: Schloss, en: Palace } }
           - {
               marker: "2",
-              x: 17,
-              y: 30,
-              text: { de: "Drei Straßen führen auf das Schloss", en: "Three roads lead to the palace" },
+              x: 80,
+              y: 52,
+              text:
+                { de: "Straßen der Stadt laufen auf das Schloss zu", en: "Roads of the town run towards the palace" },
             }
-          - { marker: "3", x: 31, y: 50, text: { de: Schloss, en: Palace } }
           - {
-              marker: "4",
-              x: 53,
-              y: 70,
+              marker: "3",
+              x: 52,
+              y: 52,
               text: { de: "Garten mit gerader Mittelachse", en: "Garden with a straight central axis" },
             }
-          - { marker: "5", x: 82, y: 50, text: { de: Kanal, en: Canal } }
+          - { marker: "4", x: 33, y: 52, text: { de: "Kreuzförmiger Kanal", en: "Cross-shaped canal" } }
+          - { marker: "5", x: 88, y: 78, text: { de: Stadt Versailles, en: Town of Versailles } }
       - type: definition
         term: { de: Hof, en: Court }
         explanation:
