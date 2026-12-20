@@ -1,0 +1,290 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Beamte, Steuern und Heer – der Staat wächst
+  en: Officials, taxes and army – the state grows
+description:
+  de: Erklären, wie Beamte, Steuern und ein stehendes Heer den modernen Staat vorbereiteten.
+  en: Explain how officials, taxes and a standing army prepared the modern state.
+competencies: [moderner-staat]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Wer führt den Befehl des Königs aus?, en: Who carries out the king's orders? }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Das kannst du nach dieser Seite:** erklären, wie ein König mit Beamten, Steuern und einem Heer sein Land lenkte. Auf der Seite davor hat der König Geld in die Kasse bekommen. Jetzt geht es darum, wer das Geld einsammelt und wofür es gebraucht wird.
+
+            Ein König kann nicht überall sein. Er braucht Menschen, die seine Befehle im ganzen Land ausführen.
+          en: |
+            **After this page you can** explain how a king ran his country with officials, taxes and an army. On the page before, the king got money into his treasury. Now the question is who collects the money and what it is used for.
+
+            A king cannot be everywhere. He needs people who carry out his orders all over the country.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          form: sonne
+          kaesten:
+            - {
+                id: koenig,
+                art: herrscher,
+                platz: mitte,
+                name: { de: "Ludwig XIV.", en: "Louis XIV" },
+                zeile: { de: König von Frankreich, en: King of France },
+                satzVon: { de: "Der König", en: "The king" },
+                satzNach: { de: "den König", en: "the king" },
+                satzDat: { de: "dem König", en: "the king" },
+              }
+            - {
+                id: verwaltung,
+                art: amt,
+                platz: oben,
+                name: { de: Beamte, en: Officials },
+                zeile: { de: im ganzen Land, en: all over the country },
+                satzVon: { de: "Die Beamten", en: "The officials" },
+                satzNach: { de: "die Beamten", en: "the officials" },
+                mehrzahl: true,
+              }
+            - {
+                id: heer,
+                art: amt,
+                platz: rechts,
+                name: { de: Heer, en: Army },
+                zeile: { de: ständige Soldaten, en: permanent soldiers },
+                satzVon: { de: "Das Heer", en: "The army" },
+                satzNach: { de: "das Heer", en: "the army" },
+              }
+            - {
+                id: wirtschaft,
+                art: volk,
+                platz: unten-rechts,
+                name: { de: Wirtschaft, en: Economy },
+                satzVon: { de: "Die Wirtschaft", en: "The economy" },
+                satzNach: { de: "die Wirtschaft", en: "the economy" },
+              }
+            - {
+                id: volk,
+                art: volk,
+                platz: unten-links,
+                name: { de: Untertanen, en: Subjects },
+                satzVon: { de: "Die Untertanen", en: "The subjects" },
+                satzNach: { de: "die Untertanen", en: "the subjects" },
+                mehrzahl: true,
+              }
+          pfeile:
+            - { von: koenig, nach: verwaltung, verb: ernennt }
+            - { von: koenig, nach: heer, verb: ernennt }
+            - { von: verwaltung, nach: volk, verb: kontrolliert }
+            - { von: heer, nach: koenig, verb: gehorcht }
+            - { von: volk, nach: koenig, verb: zahlt }
+            - { von: wirtschaft, nach: koenig, verb: zahlt }
+          verben:
+            - { id: ernennt, text: { de: ernennt, en: appoints }, mehr: { de: ernennen, en: appoint } }
+            - { id: kontrolliert, text: { de: überwacht, en: supervises }, mehr: { de: überwachen, en: supervise } }
+            - { id: gehorcht, text: { de: gehorcht, en: obeys }, mehr: { de: gehorchen, en: obey }, dativ: true }
+            - {
+                id: zahlt,
+                text: { de: "zahlt Steuern an", en: "pays taxes to" },
+                mehr: { de: "zahlen Steuern an", en: "pay taxes to" },
+              }
+          texte:
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            wegSatz: { de: "{satz}", en: "{satz}" }
+            weg: { de: bis, en: until }
+            titel: { de: "Schaubild: Die ganze Sonne", en: "Diagram: the whole sun" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            volk: { de: Volk und Wirtschaft, en: People and economy }
+            amt: { de: Amt, en: Office }
+            versammlung: { de: Gruppe mit Vorrechten, en: Privileged group }
+            herrscher: { de: Herrscher, en: Ruler }
+        nojs:
+          de: "Schaubild: Der König ernennt die Beamten und das Heer. Die Beamten überwachen die Untertanen. Das Heer gehorcht dem König. Untertanen und Wirtschaft zahlen Steuern an den König."
+          en: "Diagram: The king appoints the officials and the army. The officials supervise the subjects. The army obeys the king. Subjects and economy pay taxes to the king."
+      - type: single-choice
+        id: staat-einstieg
+        text:
+          de: "Im Schaubild überwachen die Beamten die Untertanen. Wofür brauchte der König sie vor allem?"
+          en: "In the diagram the officials supervise the subjects. What did the king need them for most?"
+        options:
+          - text:
+              {
+                de: "Damit seine Befehle und Steuern im ganzen Land ankamen",
+                en: "So that his orders and taxes reached the whole country",
+              }
+            correct: true
+            info:
+              {
+                de: "Beamte arbeiteten für den König, auch dort, wo er nie hinkam.",
+                en: "Officials worked for the king, even where he never went.",
+              }
+          - text:
+              { de: "Damit die Untertanen den König wählen konnten", en: "So that the subjects could elect the king" }
+            correct: false
+            info: { de: "Wahlen gab es im Absolutismus nicht.", en: "There were no elections in absolutism." }
+          - text: { de: "Damit der Adel mehr Macht bekam", en: "So that the nobility gained more power" }
+            correct: false
+            info:
+              {
+                de: "Gerade der Adel sollte Macht verlieren. Beamte des Königs ersetzten ihn in vielen Aufgaben.",
+                en: "The nobility was meant to lose power. The king's officials replaced it in many tasks.",
+              }
+        explanation:
+          de: "Beamte machen aus dem Willen des Königs eine Verwaltung, die im ganzen Land arbeitet."
+          en: "Officials turn the king's will into an administration that works across the country."
+  - type: section
+    id: erklaerung
+    title: { de: "Beamte, Steuern, Heer", en: "Officials, taxes, army" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Beamte** sind Menschen, die für den Staat arbeiten und dafür bezahlt werden. In Frankreich schickte der König Beamte in die Provinzen. Sie zogen Steuern ein, sprachen Recht und sorgten für Ordnung. Früher hatten das oft Adlige vor Ort getan.
+
+            Mit **Steuern** (Geld, das alle an den Staat zahlen müssen) bezahlte der König die Beamten und das Heer. Viele Adlige und Geistliche mussten aber weniger zahlen. Die Hauptlast trugen die Bauern.
+
+            Ein **stehendes Heer** besteht aus Soldaten, die auch im Frieden bezahlt werden. Früher warb man Soldaten nur für einen Krieg an. Ein stehendes Heer kostet viel Geld, ist aber immer bereit. In Preußen hatte der König um 1740 etwa 80 000 Soldaten.
+          en: |
+            **Officials** are people who work for the state and are paid for it. In France the king sent officials into the provinces. They collected taxes, administered justice and kept order. Before, local nobles had often done this.
+
+            With **taxes** (money everyone must pay to the state) the king paid the officials and the army. Many nobles and clergy had to pay less, though. The peasants carried the main burden.
+
+            A **standing army** is made up of soldiers who are paid even in peacetime. Earlier, soldiers were hired for one war only. A standing army costs a lot of money but is always ready. In Prussia the king had about 80,000 soldiers around 1740.
+      - type: definition
+        term: { de: Beamter, en: Official }
+        explanation:
+          de: Eine Person, die für den Staat arbeitet und von ihm bezahlt wird.
+          en: A person who works for the state and is paid by it.
+      - type: definition
+        term: { de: Steuer, en: Tax }
+        explanation:
+          de: Geld, das die Menschen an den Staat zahlen müssen, damit er seine Aufgaben erfüllen kann.
+          en: Money people must pay to the state so that it can do its tasks.
+      - type: definition
+        term: { de: Stehendes Heer, en: Standing army }
+        explanation:
+          de: Ein Heer aus Soldaten, die auch in Friedenszeiten vom Staat bezahlt werden.
+          en: An army of soldiers who are paid by the state even in peacetime.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: matching
+        id: staat-aufgaben
+        text:
+          de: "Ordne jeder Einrichtung des absolutistischen Staates ihre Aufgabe zu."
+          en: "Match each institution of the absolutist state to its task."
+        pairs:
+          - {
+              left: { de: Beamte, en: Officials },
+              right: { de: "Befehle des Königs im Land ausführen", en: "Carry out the king's orders in the country" },
+            }
+          - {
+              left: { de: Steuern, en: Taxes },
+              right: { de: "Beamte und Heer bezahlen", en: "Pay the officials and the army" },
+            }
+          - {
+              left: { de: Stehendes Heer, en: Standing army },
+              right: { de: "Auch im Frieden bereit sein", en: "Be ready even in peacetime" },
+            }
+        distractors:
+          - { de: "Den König wählen", en: "Elect the king" }
+        explanation:
+          de: "Die drei gehören zusammen: Steuern bezahlen Beamte und Heer, Beamte ziehen Steuern ein."
+          en: "The three belong together: taxes pay officials and army, officials collect taxes."
+      - type: ordering
+        id: staat-geld
+        text:
+          de: "Bringe den Weg des Geldes in die richtige Reihenfolge, der Anfang zuerst."
+          en: "Put the path of the money in the right order, the start first."
+        items:
+          - { de: "Die Untertanen zahlen Steuern.", en: "The subjects pay taxes." }
+          - { de: "Beamte ziehen die Steuern ein.", en: "Officials collect the taxes." }
+          - { de: "Der König bezahlt davon das Heer.", en: "The king pays the army with it." }
+          - { de: "Das Heer sichert die Macht des Königs.", en: "The army secures the king's power." }
+        explanation:
+          de: "Das Geld läuft im Kreis: Steuern zahlen das Heer, das Heer sichert die Macht, die wieder Steuern möglich macht."
+          en: "The money runs in a circle: taxes pay the army, the army secures the power, which makes taxes possible."
+      - type: true-false
+        id: staat-steuern
+        text:
+          de: "In Frankreich zahlten alle Untertanen gleich viele Steuern."
+          en: "In France all subjects paid the same amount of tax."
+        answer: false
+        explanation:
+          de: "Viele Adlige und Geistliche zahlten weniger. Die Bauern trugen den größten Teil."
+          en: "Many nobles and clergy paid less. The peasants carried the largest part."
+      - type: single-choice
+        id: staat-heer
+        text:
+          de: "Was unterscheidet ein stehendes Heer von angeworbenen Söldnern?"
+          en: "What is the difference between a standing army and hired mercenaries?"
+        options:
+          - text:
+              {
+                de: "Es wird auch im Frieden bezahlt und ist immer bereit.",
+                en: "It is paid even in peacetime and is always ready.",
+              }
+            correct: true
+            info: { de: "Genau das macht es teuer und mächtig.", en: "That is what makes it expensive and powerful." }
+          - text: { de: "Es wird erst bei Kriegsbeginn gebildet.", en: "It is formed only when a war begins." }
+            correct: false
+            info: { de: "So arbeiteten angeworbene Söldner.", en: "That is how hired mercenaries worked." }
+          - text: { de: "Es besteht nur aus Adligen.", en: "It consists only of nobles." }
+            correct: false
+            info:
+              {
+                de: "Die einfachen Soldaten kamen meist aus anderen Schichten.",
+                en: "The ordinary soldiers mostly came from other groups.",
+              }
+        explanation:
+          de: "Dauer und Bezahlung sind der Kern: Ein stehendes Heer gibt es auch ohne Krieg."
+          en: "Duration and pay are the core: a standing army exists even without a war."
+  - type: section
+    id: urteil
+    title: { de: Urteil und Gegenwart, en: Judgement and the present }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Woher nahm ein König das Geld und die Leute für seine Macht?** Antworte mit Belegen.
+
+            Und heute? Auch heute zahlen wir Steuern. Beamte arbeiten in Ämtern, zum Beispiel im Rathaus oder Finanzamt. Aber wir wählen die Regierung, und Gerichte kontrollieren sie. Der Staat von heute hat vieles vom absolutistischen Staat geerbt, aber nicht seine unbegrenzte Macht.
+          en: |
+            **Key question: Where did a king get the money and the people for his power?** Answer with evidence.
+
+            And today? We still pay taxes. Officials work in offices, for example in the town hall or the tax office. But we elect the government, and courts control it. Today's state inherited much from the absolutist state, but not its unlimited power.
+      - type: multiple-choice
+        id: staat-urteil
+        text:
+          de: "Welche Belege zeigen, woher ein König Geld und Leute für seine Macht nahm? Wähle alle richtigen."
+          en: "Which pieces of evidence show where a king got money and people for his power? Choose all that are right."
+        options:
+          - text:
+              { de: "Zölle und Manufakturen füllten die Kasse.", en: "Duties and manufactories filled the treasury." }
+            correct: true
+            info: { de: "Das ist der Merkantilismus.", en: "That is mercantilism." }
+          - text:
+              {
+                de: "Steuern, die Beamte einzogen, bezahlten das Heer.",
+                en: "Taxes collected by officials paid the army.",
+              }
+            correct: true
+            info: { de: "So wurde aus Geld Macht.", en: "That is how money became power." }
+          - text: { de: "Das Volk schenkte ihm freiwillig alles.", en: "The people gave him everything voluntarily." }
+            correct: false
+            info:
+              {
+                de: "Steuern mussten gezahlt werden. Freiwillig war nichts.",
+                en: "Taxes had to be paid. Nothing was voluntary.",
+              }
+          - text: { de: "Gott zahlte die Soldaten.", en: "God paid the soldiers." }
+            correct: false
+            info:
+              {
+                de: "Gott war die Begründung der Macht, nicht die Kasse.",
+                en: "God was the justification of power, not the treasury.",
+              }
+        explanation:
+          de: "Geld kam aus Wirtschaft und Steuern, Leute aus Beamtenschaft und Heer. Beides hing zusammen."
+          en: "Money came from the economy and taxes, people from the civil service and the army. The two were linked."

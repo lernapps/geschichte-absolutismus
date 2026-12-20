@@ -1,0 +1,359 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Versailles – Macht zeigen
+  en: Versailles – showing power
+description:
+  de: Erklären, wie das Schloss Versailles und das Leben am Hof die Macht des Königs zeigen sollten.
+  en: Explain how the palace of Versailles and life at court were meant to show the king's power.
+competencies: [versailles-und-hof]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Ein Porträt entschlüsseln, en: Decoding a portrait }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Das kannst du nach dieser Seite:** erklären, wie Schloss und Hofleben die Macht des Königs zeigen sollten. Du hast schon gelernt: Der König ist im Absolutismus der Herrscher über alles. Wie zeigt man das, ohne ein Wort zu sagen?
+
+            Das Bild ist eine **Nachzeichnung** (eine eigene, vereinfachte Zeichnung) nach dem Gemälde von Hyacinthe Rigaud aus dem Jahr 1701. Ludwig XIV. war damals über 60 Jahre alt. Schau dir die Zeichen an.
+          en: |
+            **After this page you can** explain how the palace and court life were meant to show the king's power. You have learned that in absolutism the king rules over everything. How do you show that without a word?
+
+            The picture is a **tracing** (our own simplified drawing) after the painting by Hyacinthe Rigaud from 1701. Louis XIV was over 60 years old then. Look at the signs.
+      - type: labelled-figure
+        image: images/ludwig-xiv-nachzeichnung.svg
+        alt:
+          de: "Nachzeichnung eines Porträts: Ein Mann in einem blauen Mantel mit goldenen Lilien steht vor einem roten Vorhang. 1 lange Lockenperücke, 2 Zepter in der Hand, 3 Mantel mit Lilien, 4 Schwert an der Hüfte, 5 Krone auf einem Kissen neben ihm, 6 Strümpfe und Schuhe mit roten Absätzen."
+          en: "Tracing of a portrait: a man in a blue cloak with golden lilies stands in front of a red curtain. 1 long curly wig, 2 sceptre in his hand, 3 cloak with lilies, 4 sword at his hip, 5 crown on a cushion next to him, 6 stockings and shoes with red heels."
+        caption:
+          de: "Nachzeichnung nach Rigauds Porträt Ludwigs XIV. (1701). Das Original ist gemeinfrei; die Zeichnung ist vereinfacht."
+          en: "Tracing after Rigaud's portrait of Louis XIV (1701). The original is in the public domain; the drawing is simplified."
+        source:
+          { de: "eigene Nachzeichnung nach Hyacinthe Rigaud (1701)", en: "own tracing after Hyacinthe Rigaud (1701)" }
+        licence: CC-BY-4.0
+        author: Oliver Jägle
+        labels:
+          - {
+              marker: "1",
+              x: 50,
+              y: 12,
+              text: { de: "Lockenperücke: Mode am Hof, nicht natürlich", en: "Curly wig: court fashion, not natural" },
+            }
+          - { marker: "2", x: 69, y: 30, text: { de: "Zepter: Zeichen der Herrschaft", en: "Sceptre: sign of rule" } }
+          - {
+              marker: "3",
+              x: 30,
+              y: 52,
+              text:
+                { de: "Mantel mit Lilien: Zeichen des Königshauses", en: "Cloak with lilies: sign of the royal house" },
+            }
+          - {
+              marker: "4",
+              x: 33,
+              y: 64,
+              text: { de: "Schwert: Der König schützt das Land", en: "Sword: the king protects the country" },
+            }
+          - {
+              marker: "5",
+              x: 81,
+              y: 80,
+              text:
+                {
+                  de: "Krone auf dem Kissen: Sie gehört ihm, er muss sie nicht tragen",
+                  en: "Crown on the cushion: it is his, he need not wear it",
+                },
+            }
+          - {
+              marker: "6",
+              x: 50,
+              y: 92,
+              text:
+                {
+                  de: "Rote Absätze und weiße Strümpfe: Mode des Hofes",
+                  en: "Red heels and white stockings: court fashion",
+                },
+            }
+      - type: table
+        caption: { de: Quellenkärtchen zum Gemälde, en: Source card for the painting }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Staatsporträt (Gemälde)", en: "A state portrait (painting)" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Hyacinthe Rigaud, Hofmaler", en: "Hyacinthe Rigaud, court painter" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1701", en: "1701" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für den Hof und für ausländische Fürsten", en: "For the court and for foreign rulers" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Es sollte den König als würdevollen, mächtigen Herrscher zeigen.",
+                en: "It was to show the king as a dignified, powerful ruler.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Es wurde absichtlich so gemalt.",
+                en: "Intentional: it was painted like this on purpose.",
+              }
+      - type: matching
+        id: versailles-zeichen
+        text:
+          de: "Das Bild zeigt sechs Zeichen, jedes mit einer Zahl. Ordne jeder Zahl das richtige Zeichen zu."
+          en: "The picture shows six signs, each with a number. Match each number to the right sign."
+        pairsFrom: material
+        material:
+          - type: labelled-figure
+            image: images/ludwig-xiv-nachzeichnung.svg
+            legend: false
+            alt:
+              de: "Nachzeichnung eines Porträts mit sechs Zahlen. 1 Perücke, 2 Zepter, 3 Mantel, 4 Schwert, 5 Krone, 6 Schuhe."
+              en: "Tracing of a portrait with six numbers. 1 wig, 2 sceptre, 3 cloak, 4 sword, 5 crown, 6 shoes."
+            caption:
+              de: "Nachzeichnung nach Rigaud, 1701."
+              en: "Tracing after Rigaud, 1701."
+            source:
+              {
+                de: "eigene Nachzeichnung nach Hyacinthe Rigaud (1701)",
+                en: "own tracing after Hyacinthe Rigaud (1701)",
+              }
+            licence: CC-BY-4.0
+            author: Oliver Jägle
+            labels:
+              - { marker: "1", x: 50, y: 12, text: { de: Perücke, en: Wig } }
+              - { marker: "2", x: 69, y: 30, text: { de: Zepter, en: Sceptre } }
+              - { marker: "3", x: 30, y: 52, text: { de: Mantel, en: Cloak } }
+              - { marker: "4", x: 33, y: 64, text: { de: Schwert, en: Sword } }
+              - { marker: "5", x: 81, y: 80, text: { de: Krone, en: Crown } }
+              - { marker: "6", x: 50, y: 92, text: { de: Schuhe, en: Shoes } }
+        explanation:
+          de: "Jedes Zeichen sagt etwas über Macht: Zepter und Krone für die Herrschaft, das Schwert für den Schutz, der Mantel für die Familie."
+          en: "Every sign says something about power: sceptre and crown for rule, the sword for protection, the cloak for the family."
+  - type: section
+    id: erklaerung
+    title: { de: Das Schloss und der Hof, en: The palace and the court }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ludwig ließ aus einem kleinen Jagdschloss bei Paris das riesige **Schloss Versailles** bauen. Ab 1682 lebte der **Hof** dort, also der König mit seiner Familie, den Adligen und den Dienern. Mehrere tausend Menschen wohnten im Schloss. Im Spiegelsaal empfing der König Gäste aus aller Welt.
+
+            Der Adel sollte in Versailles leben, nicht auf seinen Gütern. Dort war er unter den Augen des Königs. Der König bestimmte, wer ihm nah sein durfte. Strenge Regeln, die **Etikette**, ordneten den Tag: Adlige durften zum Beispiel beim Aufstehen des Königs zusehen. Das war eine Ehre.
+          en: |
+            Louis had a small hunting lodge near Paris turned into the huge **palace of Versailles**. From 1682 the **court** lived there, that is the king with his family, the nobles and the servants. Several thousand people lived in the palace. In the Hall of Mirrors the king received guests from all over the world.
+
+            The nobility was to live at Versailles, not on its estates. There it was under the king's eyes. The king decided who could be close to him. Strict rules, the **etiquette**, organised the day: nobles could, for example, watch the king get up. That was an honour.
+      - type: labelled-figure
+        image: images/versailles-plan.svg
+        alt:
+          de: "Vereinfachter Plan von Versailles. 1 Die Stadt links, 2 drei Straßen, die auf das Schloss zulaufen, 3 das Schloss, 4 der Garten mit gerader Mittelachse, 5 der Kanal am Ende des Gartens."
+          en: "Simplified plan of Versailles. 1 The town on the left, 2 three roads running towards the palace, 3 the palace, 4 the garden with a straight central axis, 5 the canal at the end of the garden."
+        caption:
+          de: "Eigene vereinfachte Zeichnung. Alle Wege und Straßen laufen auf das Schloss zu, wie die Strahlen der Sonne."
+          en: "Own simplified drawing. All paths and roads lead to the palace, like the rays of the sun."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC-BY-4.0
+        author: Oliver Jägle
+        labels:
+          - { marker: "1", x: 11, y: 50, text: { de: Stadt, en: Town } }
+          - {
+              marker: "2",
+              x: 17,
+              y: 30,
+              text: { de: "Drei Straßen führen auf das Schloss", en: "Three roads lead to the palace" },
+            }
+          - { marker: "3", x: 31, y: 50, text: { de: Schloss, en: Palace } }
+          - {
+              marker: "4",
+              x: 53,
+              y: 70,
+              text: { de: "Garten mit gerader Mittelachse", en: "Garden with a straight central axis" },
+            }
+          - { marker: "5", x: 82, y: 50, text: { de: Kanal, en: Canal } }
+      - type: definition
+        term: { de: Hof, en: Court }
+        explanation:
+          de: Der König mit seiner Familie, den Adligen und allen Dienern, die um ihn herum leben.
+          en: The king with his family, the nobles and all the servants who live around him.
+      - type: definition
+        term: { de: Etikette, en: Etiquette }
+        explanation:
+          de: Strenge Regeln, wie man sich am Hof benimmt und wer wo stehen darf.
+          en: Strict rules about how to behave at court and who may stand where.
+  - type: section
+    id: schaubild
+    title: { de: Das Sonnenschaubild wächst, en: The sun diagram grows }
+    blocks:
+      - type: text
+        text:
+          de: "Neu ist der Hof. Er gehorcht dem König, und der König kontrolliert ihn. Das gelingt, weil der Hof um ihn herum lebt."
+          en: "New is the court. It obeys the king, and the king controls it. This works because the court lives around him."
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          form: sonne
+          kaesten:
+            - {
+                id: koenig,
+                art: herrscher,
+                platz: mitte,
+                name: { de: "Ludwig XIV.", en: "Louis XIV" },
+                zeile: { de: König von Frankreich, en: King of France },
+                satzVon: { de: "Der König", en: "The king" },
+                satzNach: { de: "den König", en: "the king" },
+                satzDat: { de: "dem König", en: "the king" },
+              }
+            - {
+                id: minister,
+                art: amt,
+                platz: oben,
+                name: { de: Minister, en: Ministers },
+                satzVon: { de: "Die Minister", en: "The ministers" },
+                satzNach: { de: "die Minister", en: "the ministers" },
+                mehrzahl: true,
+              }
+            - {
+                id: hof,
+                art: versammlung,
+                platz: links,
+                name: { de: Hof, en: Court },
+                zeile: { de: Adlige in Versailles, en: nobles at Versailles },
+                satzVon: { de: "Der Hof", en: "The court" },
+                satzNach: { de: "den Hof", en: "the court" },
+              }
+            - {
+                id: volk,
+                art: volk,
+                platz: rechts,
+                name: { de: Untertanen, en: Subjects },
+                satzVon: { de: "Die Untertanen", en: "The subjects" },
+                satzNach: { de: "die Untertanen", en: "the subjects" },
+                mehrzahl: true,
+              }
+          pfeile:
+            - { von: koenig, nach: minister, verb: ernennt }
+            - { von: koenig, nach: hof, verb: kontrolliert }
+            - { von: hof, nach: koenig, verb: gehorcht }
+            - { von: volk, nach: koenig, verb: zahlt }
+          verben:
+            - { id: ernennt, text: { de: ernennt, en: appoints }, mehr: { de: ernennen, en: appoint } }
+            - { id: kontrolliert, text: { de: kontrolliert, en: controls }, mehr: { de: kontrollieren, en: control } }
+            - { id: gehorcht, text: { de: gehorcht, en: obeys }, mehr: { de: gehorchen, en: obey }, dativ: true }
+            - {
+                id: zahlt,
+                text: { de: "zahlt Steuern an", en: "pays taxes to" },
+                mehr: { de: "zahlen Steuern an", en: "pay taxes to" },
+              }
+          texte:
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            wegSatz: { de: "{satz}", en: "{satz}" }
+            weg: { de: bis, en: until }
+            titel: { de: "Schaubild: Die Sonne mit dem Hof", en: "Diagram: the sun with the court" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            volk: { de: Volk, en: People }
+            amt: { de: Amt, en: Office }
+            versammlung: { de: Gruppe mit Vorrechten, en: Privileged group }
+            herrscher: { de: Herrscher, en: Ruler }
+        nojs:
+          de: "Schaubild: Ludwig XIV. in der Mitte. Er ernennt die Minister und kontrolliert den Hof. Der Hof gehorcht dem König. Die Untertanen zahlen Steuern an den König."
+          en: "Diagram: Louis XIV in the middle. He appoints the ministers and controls the court. The court obeys the king. The subjects pay taxes to the king."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: versailles-zweck
+        text:
+          de: "Warum ließ Ludwig XIV. den Adel in Versailles wohnen? Wähle alle richtigen Gründe."
+          en: "Why did Louis XIV have the nobility live at Versailles? Choose all the right reasons."
+        options:
+          - text: { de: "Er konnte die Adligen im Auge behalten.", en: "He could keep an eye on the nobles." }
+            correct: true
+            info:
+              {
+                de: "Wer am Hof lebt, plant weniger gegen den König.",
+                en: "Whoever lives at court plans less against the king.",
+              }
+          - text:
+              {
+                de: "Wer ihm nah sein durfte, war von seiner Gunst abhängig.",
+                en: "Whoever could be close to him depended on his favour.",
+              }
+            correct: true
+            info: { de: "Der König verteilte Ehren und Ämter.", en: "The king handed out honours and offices." }
+          - text:
+              {
+                de: "Die Adligen sollten dort arbeiten und Steuern eintreiben.",
+                en: "The nobles were to work there and collect taxes.",
+              }
+            correct: false
+            info:
+              {
+                de: "Steuern zogen Beamte ein. Adlige am Hof hatten vor allem Ehrenaufgaben.",
+                en: "Officials collected taxes. Nobles at court mostly had tasks of honour.",
+              }
+          - text: { de: "Der Adel wollte unbedingt in die Stadt ziehen.", en: "The nobility was keen to move to town." }
+            correct: false
+            info:
+              {
+                de: "Der Zug nach Versailles ging vom König aus, nicht vom Adel.",
+                en: "The move to Versailles came from the king, not the nobility.",
+              }
+        explanation:
+          de: "Der Hof war ein Mittel der Macht: Nähe und Abhängigkeit statt Gewalt."
+          en: "The court was a tool of power: closeness and dependence instead of force."
+      - type: ordering
+        id: versailles-tag
+        text:
+          de: "So verlief ein Tag des Königs in groben Zügen, vereinfacht. Bringe die Teile in die richtige Reihenfolge, der Morgen zuerst."
+          en: "This is roughly how a day of the king went, simplified. Put the parts in the right order, the morning first."
+        items:
+          - { de: "Der König steht auf, Adlige sehen zu.", en: "The king gets up, nobles watch." }
+          - { de: "Er besucht die Messe.", en: "He attends mass." }
+          - { de: "Er arbeitet mit den Ministern.", en: "He works with the ministers." }
+          - {
+              de: "Am Abend gibt es Feste und Spiele am Hof.",
+              en: "In the evening there are parties and games at court.",
+            }
+        explanation:
+          de: "Auch die Arbeit mit den Ministern war Teil der Inszenierung: Der Tag des Königs war ein Schauspiel mit festen Regeln."
+          en: "Even the work with the ministers was part of the show: the king's day was a play with fixed rules."
+      - type: true-false
+        id: versailles-quelle
+        text:
+          de: "Das Porträt von Rigaud zeigt den König so, wie er sich am Hof zeigen wollte."
+          en: "Rigaud's portrait shows the king as he wanted to appear at court."
+        answer: true
+        explanation:
+          de: "Das Bild wurde absichtlich so gemalt. Es sagt viel über seinen Anspruch, aber nicht, wie er im Alltag aussah."
+          en: "The picture was painted like this on purpose. It says a lot about his claim, but not how he looked in daily life."
+      - type: single-choice
+        id: versailles-plan
+        text:
+          de: "Im Plan von Versailles laufen alle Straßen auf das Schloss zu. Was soll das ausdrücken?"
+          en: "In the plan of Versailles all roads run towards the palace. What does that express?"
+        options:
+          - text: { de: "Alles richtet sich nach dem König.", en: "Everything is centred on the king." }
+            correct: true
+            info:
+              {
+                de: "Wie bei der Sonne laufen die Strahlen auf eine Mitte zu.",
+                en: "As with the sun, rays meet at a centre.",
+              }
+          - text: { de: "Die Stadt war schlecht geplant.", en: "The town was badly planned." }
+            correct: false
+            info:
+              {
+                de: "Die Anlage war genau geplant, und zwar mit Absicht.",
+                en: "The layout was carefully planned, on purpose.",
+              }
+          - text: { de: "Der Verkehr sollte gut fließen.", en: "Traffic was meant to flow well." }
+            correct: false
+            info:
+              { de: "Der Zweck war die Wirkung, nicht der Verkehr.", en: "The purpose was the effect, not traffic." }
+        explanation:
+          de: "Die Anlage zeigt in Stein dasselbe wie das Porträt: Der König ist die Mitte."
+          en: "The layout shows in stone what the portrait shows: the king is the centre."

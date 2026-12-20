@@ -21,7 +21,7 @@ Kapitel `sonnenkoenig` (Der Sonnenkönig und sein Hof):
 Kapitel `staat-und-wirtschaft`:
 - `merkantilismus`: Ich kann erklären, wie der Staat die Wirtschaft lenkte. (Seite `merkantilismus`)
 - `moderner-staat`: Ich kann erklären, wie Beamte, Steuern und ein stehendes Heer den modernen Staat vorbereiteten. (Seite `moderner-staat`)
-Wiederholungsseiten (`wiederholung`, recap): Kapitel 1 für `herrschaftsformen`, Kapitel 2 für `absolutismus`.
+Wiederholungsseiten (`wiederholung`, recap): nur Kapitel 1 für `herrschaftsformen`.
 
 ## Content structure
 
@@ -49,3 +49,8 @@ Lernlandkarte; Fachliteratur zu Ludwig XIV., Colbert, Versailles; Quellenauszüg
 ## Adding a chapter or round
 
 1. Kompetenz aus der Karte wählen. 2. `src/<kapitel>/chapter.yaml` anlegen, Seiten in `pages`, Kapitel in `src/app.yaml` unter `chapters`. 3. Seite nach dem Muster einer vorhandenen schreiben (Ziel, Material, Übung), beide Sprachen. 4. Neue Strahlen im Schaubild ergänzen. 5. `npx vp check --fix`, `npx --no -- lernapps check`, commit.
+
+## Rules learned from mistakes
+
+- Jede Rückmeldung sagt, warum, und verrät die Lösung nicht. Keine Zahl in den Optionen von `ordering`.
+- Eine Kompetenz, die die App übt, bekommt keine Wiederholungsseite: Kapitel 2 beginnt mit dem Zeitstrahl auf der Seite `merkantilismus`.

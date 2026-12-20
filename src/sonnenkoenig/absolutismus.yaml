@@ -125,6 +125,15 @@ blocks:
             text:
               de: "Von Ludwig XIV. heißt es oft: „Der Staat bin ich.“ Dafür gibt es **keinen sicheren Beleg**. Der Satz ist eine spätere Erzählung. Er passt zur Idee, ist aber keine Quelle."
               en: "People often say that Louis XIV said “I am the state.” There is **no reliable evidence** for this. The sentence is a story told later. It fits the idea, but it is not a source."
+      - type: true-false
+        id: absolutismus-zitat
+        text:
+          de: "Es ist sicher belegt, dass Ludwig XIV. gesagt hat: „Der Staat bin ich.“"
+          en: "It is certain that Louis XIV said: “I am the state.”"
+        answer: false
+        explanation:
+          de: "Der Satz ist nicht sicher belegt. Er wurde später erzählt. Eine echte Quelle ist dagegen Ludwigs Denkschrift."
+          en: "The sentence is not reliably recorded. It was told later. Louis's own memoir, on the other hand, is a real source."
   - type: section
     id: schaubild
     title: { de: Das Sonnenschaubild beginnt, en: The sun diagram begins }
@@ -244,15 +253,6 @@ blocks:
         explanation:
           de: "Ein absoluter Herrscher entscheidet allein und wird nicht kontrolliert. Er beruft sich auf Gott."
           en: "An absolute ruler decides alone and is not controlled. He refers to God."
-      - type: true-false
-        id: absolutismus-zitat
-        text:
-          de: "Es ist sicher belegt, dass Ludwig XIV. gesagt hat: „Der Staat bin ich.“"
-          en: "It is certain that Louis XIV said: “I am the state.”"
-        answer: false
-        explanation:
-          de: "Der Satz ist nicht sicher belegt. Er wurde später erzählt. Eine echte Quelle ist dagegen Ludwigs Denkschrift."
-          en: "The sentence is not reliably recorded. It was told later. Louis's own memoir, on the other hand, is a real source."
       - type: ordering
         id: absolutismus-befehlsweg
         text:

@@ -1,0 +1,290 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Kleine Sonnen – Fürsten in Deutschland
+  en: Little suns – princes in Germany
+description:
+  de: An Beispielen zeigen, wie deutsche Fürsten Ludwig XIV. nachahmten, und ein Schloss in der Region untersuchen.
+  en: Show with examples how German princes copied Louis XIV, and look at a palace in your region.
+competencies: [absolutismus-in-deutschland]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Ein Schloss in deiner Nähe, en: A palace near you }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Das kannst du nach dieser Seite:** an einem Beispiel aus deiner Region zeigen, wie deutsche Fürsten Ludwig XIV. nachahmten. Ein **Fürst** ist ein Herrscher über ein Gebiet, zum Beispiel ein Herzog oder ein Kurfürst. Deutschland bestand damals aus vielen solchen Gebieten.
+
+            Fast jeder Fürst wollte ein „kleines Versailles“: ein großes Schloss, einen Garten, einen Hof mit strengen Regeln. Hier sind vier Beispiele aus verschiedenen Ländern.
+          en: |
+            **After this page you can** show with an example from your region how German princes copied Louis XIV. A **prince** is a ruler over a territory, for example a duke or an elector. Germany then consisted of many such territories.
+
+            Almost every prince wanted a “little Versailles”: a large palace, a garden, a court with strict rules. Here are four examples from different states.
+      - type: table
+        caption: { de: Vier Schlösser deutscher Fürsten, en: Four palaces of German princes }
+        header:
+          - { de: Schloss, en: Palace }
+          - { de: "Fürst und Besonderes", en: "Prince and special feature" }
+        rowHeaders: true
+        rows:
+          - - { de: "Wilhelmshöhe, Kassel (Hessen)", en: "Wilhelmshöhe, Kassel (Hesse)" }
+            - {
+                de: "Landgraf Karl, ab 1696. Riesiger Park mit Wasserspielen.",
+                en: "Landgrave Charles, from 1696. Huge park with water displays.",
+              }
+          - - { de: "Residenz Würzburg (Bayern)", en: "Würzburg Residence (Bavaria)" }
+            - {
+                de: "Fürstbischof Schönborn, ab 1720. Prächtiges Treppenhaus.",
+                en: "Prince-bishop Schönborn, from 1720. Splendid staircase.",
+              }
+          - - { de: "Augustusburg, Brühl (NRW)", en: "Augustusburg, Brühl (NRW)" }
+            - {
+                de: "Kurfürst Clemens August, ab 1725. Schloss und Garten für Feste.",
+                en: "Elector Clemens August, from 1725. Palace and garden for festivities.",
+              }
+          - - { de: "Karlsruhe (Baden-Württemberg)", en: "Karlsruhe (Baden-Württemberg)" }
+            - {
+                de: "Markgraf Karl Wilhelm, ab 1715. Straßen laufen wie Strahlen auf das Schloss zu.",
+                en: "Margrave Charles William, from 1715. Roads run towards the palace like rays.",
+              }
+      - type: single-choice
+        id: fuersten-einstieg
+        text:
+          de: "In Karlsruhe laufen die Straßen wie Strahlen auf das Schloss zu. An welches Bild aus Versailles erinnert das?"
+          en: "In Karlsruhe the roads run towards the palace like rays. Which picture from Versailles does that remind you of?"
+        options:
+          - text: { de: "An die Sonne mit dem König in der Mitte", en: "The sun with the king in the middle" }
+            correct: true
+            info:
+              {
+                de: "Der Fürst ist die Mitte, alles richtet sich nach ihm.",
+                en: "The prince is the centre; everything is centred on him.",
+              }
+          - text: { de: "An einen Marktplatz, auf dem alle gleich sind", en: "A market square where everyone is equal" }
+            correct: false
+            info:
+              {
+                de: "Hier steht einer in der Mitte und nicht alle gleich.",
+                en: "Here one stands in the middle, and not everyone is equal.",
+              }
+          - text: { de: "An ein Rathaus mit Bürgermeister", en: "A town hall with a mayor" }
+            correct: false
+            info:
+              {
+                de: "Ein Rathaus gehört der Stadt, das Schloss dem Fürsten.",
+                en: "A town hall belongs to the town, the palace to the prince.",
+              }
+        explanation:
+          de: "Auch die Anlage der Stadt zeigt: Der Fürst ist die Mitte."
+          en: "The layout of the town also shows that the prince is the centre."
+  - type: section
+    id: erklaerung
+    title: { de: "Nachahmen, aber nicht ganz gleich", en: "Copying, but not quite the same" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Fürsten ahmten Versailles nach, weil es zeigte, wie ein mächtiger Herrscher auftritt. Aber sie waren weniger mächtig als der französische König. Über ihnen stand der **Kaiser** des Heiligen Römischen Reiches, und viele Fürsten mussten die **Landstände** fragen: Das waren Vertreter von Adel, Kirche und Städten, die über Steuern mitbestimmten.
+
+            Außerdem war der Aufwand riesig. Manche Fürsten machten dafür hohe Schulden.
+          en: |
+            The princes copied Versailles because it showed how a powerful ruler appears. But they were less powerful than the French king. Above them stood the **emperor** of the Holy Roman Empire, and many princes had to ask the **estates**: representatives of the nobility, the church and the towns who had a say in taxes.
+
+            The cost was also huge. Some princes ran into heavy debts for it.
+      - type: definition
+        term: { de: Landstände, en: Estates }
+        explanation:
+          de: Vertreter von Adel, Kirche und Städten eines Landes, die bei Steuern mitreden durften.
+          en: Representatives of the nobility, church and towns of a territory who had a say in taxes.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          form: sonne
+          kaesten:
+            - {
+                id: fuerst,
+                art: herrscher,
+                platz: mitte,
+                name: { de: Fürst, en: Prince },
+                zeile: { de: Herrscher eines Landes, en: ruler of a territory },
+                satzVon: { de: "Der Fürst", en: "The prince" },
+                satzNach: { de: "den Fürsten", en: "the prince" },
+                satzDat: { de: "dem Fürsten", en: "the prince" },
+              }
+            - {
+                id: beamte,
+                art: amt,
+                platz: oben,
+                name: { de: Beamte, en: Officials },
+                satzVon: { de: "Die Beamten", en: "The officials" },
+                satzNach: { de: "die Beamten", en: "the officials" },
+                mehrzahl: true,
+              }
+            - {
+                id: kaiser,
+                art: amt,
+                platz: links,
+                name: { de: Kaiser, en: Emperor },
+                zeile: { de: über den Fürsten, en: above the princes },
+                satzVon: { de: "Der Kaiser", en: "The emperor" },
+                satzNach: { de: "den Kaiser", en: "the emperor" },
+              }
+            - {
+                id: staende,
+                art: versammlung,
+                platz: rechts,
+                name: { de: Landstände, en: Estates },
+                zeile: { de: reden bei Steuern mit, en: have a say in taxes },
+                satzVon: { de: "Die Landstände", en: "The estates" },
+                satzNach: { de: "die Landstände", en: "the estates" },
+                mehrzahl: true,
+              }
+            - {
+                id: volk,
+                art: volk,
+                platz: unten,
+                name: { de: Untertanen, en: Subjects },
+                satzVon: { de: "Die Untertanen", en: "The subjects" },
+                satzNach: { de: "die Untertanen", en: "the subjects" },
+                mehrzahl: true,
+              }
+          pfeile:
+            - { von: fuerst, nach: beamte, verb: ernennt }
+            - { von: kaiser, nach: fuerst, verb: kontrolliert }
+            - { von: staende, nach: fuerst, verb: beschliesst }
+            - { von: volk, nach: fuerst, verb: zahlt }
+          verben:
+            - { id: ernennt, text: { de: ernennt, en: appoints }, mehr: { de: ernennen, en: appoint } }
+            - { id: kontrolliert, text: { de: begrenzt, en: limits }, mehr: { de: begrenzen, en: limit } }
+            - {
+                id: beschliesst,
+                text: { de: "bewilligt Steuern für", en: "approves taxes for" },
+                mehr: { de: "bewilligen Steuern für", en: "approve taxes for" },
+              }
+            - {
+                id: zahlt,
+                text: { de: "zahlt Steuern an", en: "pays taxes to" },
+                mehr: { de: "zahlen Steuern an", en: "pay taxes to" },
+              }
+          texte:
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            wegSatz: { de: "{satz}", en: "{satz}" }
+            weg: { de: bis, en: until }
+            titel: { de: "Schaubild: Eine kleine Sonne in Deutschland", en: "Diagram: a little sun in Germany" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            volk: { de: Volk, en: People }
+            amt: { de: Amt, en: Office }
+            versammlung: { de: Gruppe mit Vorrechten, en: Privileged group }
+            herrscher: { de: Herrscher, en: Ruler }
+        nojs:
+          de: "Schaubild: Der Fürst ernennt Beamte. Der Kaiser begrenzt den Fürsten. Die Landstände bewilligen Steuern für den Fürsten. Die Untertanen zahlen Steuern an den Fürsten."
+          en: "Diagram: The prince appoints officials. The emperor limits the prince. The estates approve taxes for the prince. The subjects pay taxes to the prince."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: true-false
+        id: fuersten-macht
+        text:
+          de: "Jeder deutsche Fürst hatte genau so viel Macht wie Ludwig XIV."
+          en: "Every German prince had exactly as much power as Louis XIV."
+        answer: false
+        explanation:
+          de: "Der Kaiser und die Landstände begrenzten die Fürsten. Sie ahmten Ludwig nach, erreichten aber seine Macht oft nicht."
+          en: "The emperor and the estates limited the princes. They copied Louis but often did not reach his power."
+      - type: multiple-choice
+        id: fuersten-merkmale
+        text:
+          de: "Du besuchst ein Schloss aus dieser Zeit in deiner Region. Woran erkennst du, dass der Fürst Ludwig XIV. nachahmte? Wähle alle richtigen."
+          en: "You visit a palace from this time in your region. How can you tell the prince was copying Louis XIV? Choose all that are right."
+        options:
+          - text: { de: "Ein Garten mit einer geraden Mittelachse", en: "A garden with a straight central axis" }
+            correct: true
+            info:
+              {
+                de: "Das war in Versailles so und gehörte zur Inszenierung.",
+                en: "That was so at Versailles and part of the show.",
+              }
+          - text: { de: "Prunkvolle Säle für Feste und Empfänge", en: "Splendid halls for festivities and receptions" }
+            correct: true
+            info:
+              {
+                de: "Der Hof zeigte so seinen Reichtum und seine Macht.",
+                en: "The court showed its wealth and power this way.",
+              }
+          - text:
+              {
+                de: "Ein Rathaus mitten im Schloss, in dem Bürger abstimmen",
+                en: "A town hall in the middle of the palace where citizens vote",
+              }
+            correct: false
+            info:
+              {
+                de: "Bürger stimmten im Absolutismus nicht über den Fürsten ab.",
+                en: "Citizens did not vote on the prince in absolutism.",
+              }
+          - text: { de: "Straßen, die auf das Schloss zulaufen", en: "Roads that run towards the palace" }
+            correct: true
+            info:
+              { de: "Wie in Karlsruhe: Das Schloss ist die Mitte.", en: "As in Karlsruhe: the palace is the centre." }
+        explanation:
+          de: "Achte beim eigenen Schloss auf Garten, Säle und Straßen. Dein Schloss kann auch weniger davon haben, denn nicht alle Fürsten konnten sich Versailles leisten."
+          en: "Look at the garden, halls and roads of your own palace. It may have fewer of them, since not every prince could afford Versailles."
+      - type: single-choice
+        id: fuersten-grenze
+        text:
+          de: "Wer begrenzte in vielen deutschen Ländern die Macht des Fürsten, wenn es um Steuern ging?"
+          en: "Who limited the prince's power over taxes in many German territories?"
+        options:
+          - text: { de: "Die Landstände", en: "The estates" }
+            correct: true
+            info: { de: "Sie bewilligten Steuern und redeten mit.", en: "They approved taxes and had a say." }
+          - text: { de: "Alle Bürger durch eine Wahl", en: "All citizens by an election" }
+            correct: false
+            info: { de: "Wahlen für alle gab es noch nicht.", en: "There were no elections for everyone yet." }
+          - text: { de: "Die Soldaten des Fürsten", en: "The prince's soldiers" }
+            correct: false
+            info: { de: "Die Soldaten gehorchten dem Fürsten.", en: "The soldiers obeyed the prince." }
+        explanation:
+          de: "Die Landstände waren eine Grenze, die es in Frankreich fast nicht mehr gab."
+          en: "The estates were a limit that hardly existed in France any more."
+  - type: section
+    id: urteil
+    title: { de: Urteil und Gegenwart, en: Judgement and the present }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie zeigte Ludwig XIV., dass er der Mächtigste im Land war?** Antworte mit Belegen von den drei Seiten.
+
+            Was bleibt heute? Viele Schlösser sind Museen oder Parks, die du besuchen kannst. Suche eines in deiner Nähe. Frage: Wo steht das Schloss, und welche Zeichen der Macht findest du?
+          en: |
+            **Key question: How did Louis XIV show that he was the most powerful man in the country?** Answer with evidence from the three pages.
+
+            What is left today? Many palaces are museums or parks that you can visit. Find one near you. Ask: where does the palace stand, and which signs of power can you find?
+      - type: multiple-choice
+        id: fuersten-urteil
+        text:
+          de: "Womit zeigte Ludwig XIV., dass er der Mächtigste im Land war? Wähle alle richtigen Belege."
+          en: "How did Louis XIV show he was the most powerful man in the country? Choose all right pieces of evidence."
+        options:
+          - text:
+              {
+                de: "Er ließ sich mit Krone, Zepter und Mantel malen.",
+                en: "He had himself painted with crown, sceptre and cloak.",
+              }
+            correct: true
+            info: { de: "Das Porträt zeigt Herrschaftszeichen.", en: "The portrait shows signs of rule." }
+          - text: { de: "Er ließ den Adel in Versailles leben.", en: "He had the nobility live at Versailles." }
+            correct: true
+            info: { de: "So konnte er sie überwachen.", en: "That way he could watch them." }
+          - text: { de: "Er schrieb, nur Gott dürfe ihn prüfen.", en: "He wrote that only God may examine him." }
+            correct: true
+            info: { de: "Das ist das Gottesgnadentum.", en: "That is the divine right of kings." }
+          - text: { de: "Er ließ sich vom Volk wählen.", en: "He had himself elected by the people." }
+            correct: false
+            info: { de: "Gewählt wurde er nicht.", en: "He was not elected." }
+        explanation:
+          de: "Bild, Schloss, Hof und Worte zeigten dasselbe: Der König ist die Mitte und steht über allen."
+          en: "Picture, palace, court and words showed the same: the king is the centre and stands above all."

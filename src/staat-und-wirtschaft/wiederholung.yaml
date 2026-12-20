@@ -1,9 +1,0 @@
-title: { de: x, en: x }
-recap: geschichte/absolutismus
-blocks:
-  - type: text
-    text:
-      {
-        de: "Ich kann am Beispiel Ludwigs XIV. erklären, was Absolutismus ist.",
-        en: "I can use Louis XIV as an example to explain what absolutism is.",
-      }
