@@ -52,7 +52,11 @@ blocks:
               marker: "4",
               x: 33,
               y: 64,
-              text: { de: "Schwert: Der König schützt das Land", en: "Sword: the king protects the country" },
+              text:
+                {
+                  de: "Schwert: wird als Zeichen für Schutz und Herrscherwürde gedeutet",
+                  en: "Sword: read as a sign of protection and royal dignity",
+                },
             }
           - {
               marker: "5",
@@ -88,7 +92,10 @@ blocks:
           - - { de: "Wann?", en: "When?" }
             - { de: "1701", en: "1701" }
           - - { de: "Für wen?", en: "For whom?" }
-            - { de: "Für den Hof und für ausländische Fürsten", en: "For the court and for foreign rulers" }
+            - {
+                de: "Als Geschenk für den Enkel, König Philipp V. von Spanien, bestellt. Ludwig behielt es; das Original hängt heute im Louvre.",
+                en: "Ordered as a gift for his grandson, King Philip V of Spain. Louis kept it; the original hangs in the Louvre today.",
+              }
           - - { de: "Warum?", en: "Why?" }
             - {
                 de: "Es sollte den König als würdevollen, mächtigen Herrscher zeigen.",
@@ -96,7 +103,7 @@ blocks:
               }
           - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
             - {
-                de: "Tradition: Es wurde absichtlich so gemalt.",
+                de: "Tradition (absichtlich gemacht, nicht zufällig erhalten): Es wurde so gemalt, wie der König gesehen werden wollte.",
                 en: "Intentional: it was painted like this on purpose.",
               }
       - type: matching
@@ -141,19 +148,19 @@ blocks:
           de: |
             Ludwig ließ aus einem kleinen Jagdschloss bei Paris das riesige **Schloss Versailles** bauen. Ab 1682 lebte der **Hof** dort, also der König mit seiner Familie, den Adligen und den Dienern. Mehrere tausend Menschen wohnten im Schloss. Im Spiegelsaal empfing der König Gäste aus aller Welt.
 
-            Der Adel sollte in Versailles leben, nicht auf seinen Gütern. Dort war er unter den Augen des Königs. Der König bestimmte, wer ihm nah sein durfte. Strenge Regeln, die **Etikette**, ordneten den Tag: Adlige durften zum Beispiel beim Aufstehen des Königs zusehen. Das war eine Ehre.
+            Der hohe Adel sollte in Versailles leben, nicht auf seinen Gütern. Dort war er unter den Augen des Königs. Der König bestimmte, wer ihm nah sein durfte. Strenge Regeln, die **Etikette**, ordneten den Tag: Adlige durften zum Beispiel beim Aufstehen des Königs zusehen. Das war eine Ehre.
           en: |
             Louis had a small hunting lodge near Paris turned into the huge **palace of Versailles**. From 1682 the **court** lived there, that is the king with his family, the nobles and the servants. Several thousand people lived in the palace. In the Hall of Mirrors the king received guests from all over the world.
 
-            The nobility was to live at Versailles, not on its estates. There it was under the king's eyes. The king decided who could be close to him. Strict rules, the **etiquette**, organised the day: nobles could, for example, watch the king get up. That was an honour.
+            The high nobility was to live at Versailles, not on its estates. There it was under the king's eyes. The king decided who could be close to him. Strict rules, the **etiquette**, organised the day: nobles could, for example, watch the king get up. That was an honour.
       - type: labelled-figure
         image: images/versailles-plan.svg
         alt:
           de: "Vereinfachter Plan von Versailles. 1 Die Stadt links, 2 drei Straßen, die auf das Schloss zulaufen, 3 das Schloss, 4 der Garten mit gerader Mittelachse, 5 der Kanal am Ende des Gartens."
           en: "Simplified plan of Versailles. 1 The town on the left, 2 three roads running towards the palace, 3 the palace, 4 the garden with a straight central axis, 5 the canal at the end of the garden."
         caption:
-          de: "Eigene vereinfachte Zeichnung. Alle Wege und Straßen laufen auf das Schloss zu, wie die Strahlen der Sonne."
-          en: "Own simplified drawing. All paths and roads lead to the palace, like the rays of the sun."
+          de: "Eigene vereinfachte Zeichnung. Drei Straßen der Stadt laufen auf das Schloss zu, dahinter beginnt die Gartenachse. Man kann das als Strahlen der Sonne deuten."
+          en: "Own simplified drawing. Three roads of the town run towards the palace, and the garden axis begins behind it. You can read this as the rays of the sun."
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC-BY-4.0
         author: Oliver Jägle
@@ -295,11 +302,15 @@ blocks:
                 de: "Steuern zogen Beamte ein. Adlige am Hof hatten vor allem Ehrenaufgaben.",
                 en: "Officials collected taxes. Nobles at court mostly had tasks of honour.",
               }
-          - text: { de: "Der Adel wollte unbedingt in die Stadt ziehen.", en: "The nobility was keen to move to town." }
+          - text:
+              {
+                de: "Der König wollte, dass die Adligen ihre Güter besser verwalten.",
+                en: "The nobility was keen to move to town.",
+              }
             correct: false
             info:
               {
-                de: "Der Zug nach Versailles ging vom König aus, nicht vom Adel.",
+                de: "Die Adligen sollten gerade weg von ihren Gütern, nicht dorthin.",
                 en: "The move to Versailles came from the king, not the nobility.",
               }
         explanation:
@@ -312,7 +323,7 @@ blocks:
           en: "This is roughly how a day of the king went, simplified. Put the parts in the right order, the morning first."
         items:
           - { de: "Der König steht auf, Adlige sehen zu.", en: "The king gets up, nobles watch." }
-          - { de: "Er besucht die Messe.", en: "He attends mass." }
+          - { de: "Er geht zum Gottesdienst (zur Messe).", en: "He attends mass." }
           - { de: "Er arbeitet mit den Ministern.", en: "He works with the ministers." }
           - {
               de: "Am Abend gibt es Feste und Spiele am Hof.",

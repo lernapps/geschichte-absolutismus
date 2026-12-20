@@ -16,14 +16,14 @@ blocks:
           de: |
             **Das kannst du nach dieser Seite:** erklären, was Absolutismus bedeutet. Du baust auch den Anfang eines Schaubilds: der König als Sonne.
 
-            Ludwig XIV. war von 1643 bis 1715 König von Frankreich. Für seinen Sohn schrieb er auf, wie er seine Aufgabe sah. Hier steht ein Satz daraus, sinngemäß übersetzt.
+            Ludwig XIV. war von 1643 bis 1715 König von Frankreich. Mit fünf Jahren wurde er König, bis 1661 regierte ein Minister für ihn. Für seinen Sohn ließ er von Sekretären aufschreiben, wie er seine Aufgabe sah. Hier steht ein Satz daraus, sinngemäß übersetzt.
           en: |
             **After this page you can** explain what absolutism means. You also start a diagram: the king as a sun.
 
-            Louis XIV was king of France from 1643 to 1715. For his son he wrote down how he saw his job. Here is one sentence from it, translated by meaning.
+            Louis XIV was king of France from 1643 to 1715. For his son he had secretaries write down how he saw his job. Here is one sentence from it, translated by meaning.
       - type: quote
         text:
-          de: "Gott hat den Menschen Könige gegeben. Er wollte, dass man sie wie seine Stellvertreter achtet. Nur er allein darf prüfen, wie sie sich verhalten."
+          de: "Gott hat den Menschen Könige gegeben. Gott wollte, dass man sie wie seine Stellvertreter (Vertreter an seiner Stelle) achtet. Nur Gott allein darf prüfen, wie sie sich verhalten."
           en: "God gave kings to people. He wanted them to be respected as his deputies. He alone may examine how they behave."
         origin:
           author: Ludwig XIV.
@@ -32,7 +32,7 @@ blocks:
               de: "Mémoires pour l'instruction du dauphin (Denkschrift für den Thronfolger)",
               en: "Mémoires pour l'instruction du dauphin (memoir for the heir)",
             }
-          year: { de: "um 1666", en: "about 1666" }
+          year: { de: "um 1666 (erste Entwürfe)", en: "about 1666" }
         source:
           {
             de: "eigene Übersetzung nach dem französischen Text, sinngemäß",
@@ -47,11 +47,14 @@ blocks:
         rowHeaders: true
         rows:
           - - { de: "Was?", en: "What?" }
-            - { de: "Ein Satz aus einer Denkschrift des Königs", en: "A sentence from a memoir by the king" }
+            - {
+                de: "Ein Satz aus einer Denkschrift, die Sekretäre für den König aufschrieben",
+                en: "A sentence from a memoir that secretaries wrote down for the king",
+              }
           - - { de: "Wer?", en: "Who?" }
             - { de: "Ludwig XIV., König von Frankreich", en: "Louis XIV, king of France" }
           - - { de: "Wann?", en: "When?" }
-            - { de: "um 1666", en: "about 1666" }
+            - { de: "um 1666 (erste Entwürfe)", en: "about 1666" }
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Für seinen Sohn, den späteren König", en: "For his son, the future king" }
           - - { de: "Warum?", en: "Why?" }
@@ -61,7 +64,7 @@ blocks:
               }
           - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
             - {
-                de: "Tradition: absichtlich für die Nachwelt geschrieben",
+                de: "Tradition (absichtlich für spätere Leser geschrieben, nicht zufällig erhalten)",
                 en: "Intentional: written on purpose for later readers",
               }
       - type: single-choice
@@ -101,11 +104,11 @@ blocks:
       - type: text
         text:
           de: |
-            In einer **Monarchie** herrscht ein König. Im Absolutismus ist der Herrscher dazu **nicht an Gesetze und Kontrolle gebunden**: Das Wort kommt vom lateinischen „absolutus“, losgelöst. Der König macht die Gesetze, er führt sie aus und er richtet. Niemand im Land darf ihn kontrollieren.
+            In einer **Monarchie** herrscht ein König. Im Absolutismus ist der Herrscher dazu **kaum an Gesetze und Kontrolle gebunden**: Das Wort kommt vom lateinischen „absolutus“, losgelöst. Der König macht die Gesetze, er führt sie aus und er richtet. Nach dem Anspruch darf ihn niemand im Land kontrollieren. In der Praxis brauchte der König aber Adel und Beamte.
 
             Die Könige begründeten das mit ihrem Glauben: Gott selbst hat sie eingesetzt. Das nennt man **Gottesgnadentum**. Wer dem König widersprach, widersprach nach dieser Idee auch Gott.
           en: |
-            In a **monarchy** a king rules. In **absolutism** the ruler is also **not bound by laws or control**. The word comes from the Latin “absolutus”, free from. The king makes the laws, carries them out and judges. Nobody in the country may control him.
+            In a **monarchy** a king rules. In **absolutism** the ruler is also **hardly bound by laws or control**. The word comes from the Latin “absolutus”, free from. The king makes the laws, carries them out and judges. By his claim nobody in the country may control him. In practice the king still needed the nobility and officials.
 
             Kings explained this with their faith: God himself put them there. This is called **divine right of kings**. Anyone who contradicted the king contradicted God as well, said this idea.
       - type: definition
@@ -118,13 +121,6 @@ blocks:
         explanation:
           de: Der Glaube, dass Gott den König eingesetzt hat und nur Gott ihn richten darf.
           en: The belief that God put the king on the throne and that only God may judge him.
-      - type: note
-        title: { de: Merke, en: Remember }
-        blocks:
-          - type: text
-            text:
-              de: "Von Ludwig XIV. heißt es oft: „Der Staat bin ich.“ Dafür gibt es **keinen sicheren Beleg**. Der Satz ist eine spätere Erzählung. Er passt zur Idee, ist aber keine Quelle."
-              en: "People often say that Louis XIV said “I am the state.” There is **no reliable evidence** for this. The sentence is a story told later. It fits the idea, but it is not a source."
       - type: true-false
         id: absolutismus-zitat
         text:
@@ -134,14 +130,21 @@ blocks:
         explanation:
           de: "Der Satz ist nicht sicher belegt. Er wurde später erzählt. Eine echte Quelle ist dagegen Ludwigs Denkschrift."
           en: "The sentence is not reliably recorded. It was told later. Louis's own memoir, on the other hand, is a real source."
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: "Von Ludwig XIV. heißt es oft: „Der Staat bin ich.“ Dafür gibt es **keinen sicheren Beleg**. Der Satz ist eine spätere Erzählung. Er passt zur Idee, ist aber keine Quelle."
+              en: "People often say that Louis XIV said “I am the state.” There is **no reliable evidence** for this. The sentence is a story told later. It fits the idea, but it is not a source."
   - type: section
     id: schaubild
     title: { de: Das Sonnenschaubild beginnt, en: The sun diagram begins }
     blocks:
       - type: text
         text:
-          de: "Ludwig XIV. nannte sich bald „Sonnenkönig“: Alles dreht sich um ihn wie um die Sonne. Das Schaubild zeigt ihn in der Mitte. Die Strahlen zeigen, wer mit ihm zu tun hat. Lies zuerst die Sätze unter dem Bild, sie sagen, was jeder Pfeil bedeutet."
-          en: "Louis XIV soon called himself the “Sun King”: everything turns around him like around the sun. The diagram shows him in the middle. The rays show who deals with him. First read the sentences under the picture; they say what each arrow means."
+          de: "Ludwig XIV. wählte die Sonne als sein Zeichen, später nannte man ihn „Sonnenkönig“: Alles dreht sich um ihn wie um die Sonne. Das Schaubild zeigt ihn in der Mitte. Die Strahlen zeigen, wer mit ihm zu tun hat. Lies zuerst die Sätze unter dem Bild, sie sagen, was jeder Pfeil bedeutet."
+          en: "Louis XIV chose the sun as his emblem and was later called the “Sun King”: everything turns around him like around the sun. The diagram shows him in the middle. The rays show who deals with him. First read the sentences under the picture; they say what each arrow means."
       - type: vue-component
         component: SchaubildAnzeige
         props:

@@ -14,29 +14,29 @@ blocks:
       - type: text
         text:
           de: |
-            **Das kannst du nach dieser Seite:** an einem Beispiel aus deiner Region zeigen, wie deutsche Fürsten Ludwig XIV. nachahmten. Ein **Fürst** ist ein Herrscher über ein Gebiet, zum Beispiel ein Herzog oder ein Kurfürst. Deutschland bestand damals aus vielen solchen Gebieten.
+            **Das kannst du nach dieser Seite:** an einem Beispiel aus deiner Region zeigen, wie deutsche Fürsten Ludwig XIV. nachahmten. Ein **Fürst** ist ein Herrscher über ein Gebiet. Herzog, Landgraf, Markgraf und Kurfürst sind Arten von Fürsten. Deutschland bestand damals aus vielen solchen Gebieten.
 
             Fast jeder Fürst wollte ein „kleines Versailles“: ein großes Schloss, einen Garten, einen Hof mit strengen Regeln. Hier sind vier Beispiele aus verschiedenen Ländern.
           en: |
-            **After this page you can** show with an example from your region how German princes copied Louis XIV. A **prince** is a ruler over a territory, for example a duke or an elector. Germany then consisted of many such territories.
+            **After this page you can** show with an example from your region how German princes copied Louis XIV. A **prince** is a ruler over a territory. Duke, landgrave, margrave and elector are kinds of prince. Germany then consisted of many such territories.
 
             Almost every prince wanted a “little Versailles”: a large palace, a garden, a court with strict rules. Here are four examples from different states.
       - type: table
         caption: { de: Vier Schlösser deutscher Fürsten, en: Four palaces of German princes }
         header:
-          - { de: Schloss, en: Palace }
+          - { de: "Schloss oder Anlage", en: "Palace or grounds" }
           - { de: "Fürst und Besonderes", en: "Prince and special feature" }
         rowHeaders: true
         rows:
-          - - { de: "Wilhelmshöhe, Kassel (Hessen)", en: "Wilhelmshöhe, Kassel (Hesse)" }
+          - - { de: "Bergpark Wilhelmshöhe, Kassel (Hessen)", en: "Bergpark Wilhelmshöhe, Kassel (Hesse)" }
             - {
-                de: "Landgraf Karl, ab 1696. Riesiger Park mit Wasserspielen.",
-                en: "Landgrave Charles, from 1696. Huge park with water displays.",
+                de: "Landgraf Karl, ab 1696: Herkules und Wasserkaskaden im Park.",
+                en: "Landgrave Charles, from 1696: Hercules statue and water cascades in the park.",
               }
           - - { de: "Residenz Würzburg (Bayern)", en: "Würzburg Residence (Bavaria)" }
             - {
-                de: "Fürstbischof Schönborn, ab 1720. Prächtiges Treppenhaus.",
-                en: "Prince-bishop Schönborn, from 1720. Splendid staircase.",
+                de: "Fürstbischof Schönborn, ab 1720. Prächtiges Treppenhaus (Deckenbild später, um 1750).",
+                en: "Prince-bishop Schönborn, from 1720. Splendid staircase (ceiling painting later, about 1750).",
               }
           - - { de: "Augustusburg, Brühl (NRW)", en: "Augustusburg, Brühl (NRW)" }
             - {
@@ -51,10 +51,14 @@ blocks:
       - type: single-choice
         id: fuersten-einstieg
         text:
-          de: "In Karlsruhe laufen die Straßen wie Strahlen auf das Schloss zu. An welches Bild aus Versailles erinnert das?"
-          en: "In Karlsruhe the roads run towards the palace like rays. Which picture from Versailles does that remind you of?"
+          de: "In Karlsruhe laufen alle Straßen auf das Schloss zu. Was sagt diese Anordnung über den Fürsten?"
+          en: "In Karlsruhe all roads run towards the palace. What does this layout say about the prince?"
         options:
-          - text: { de: "An die Sonne mit dem König in der Mitte", en: "The sun with the king in the middle" }
+          - text:
+              {
+                de: "Er ist die Mitte, alles richtet sich nach ihm.",
+                en: "He is the centre; everything is centred on him.",
+              }
             correct: true
             info:
               {
@@ -85,7 +89,7 @@ blocks:
       - type: text
         text:
           de: |
-            Die Fürsten ahmten Versailles nach, weil es zeigte, wie ein mächtiger Herrscher auftritt. Aber sie waren weniger mächtig als der französische König. Über ihnen stand der **Kaiser** des Heiligen Römischen Reiches, und viele Fürsten mussten die **Landstände** fragen: Das waren Vertreter von Adel, Kirche und Städten, die über Steuern mitbestimmten.
+            Die Fürsten ahmten Versailles nach, weil es zeigte, wie ein mächtiger Herrscher auftritt. Aber sie waren weniger mächtig als der französische König. Über ihnen stand der **Kaiser** des Heiligen Römischen Reiches (so hieß das Reich, zu dem die deutschen Länder gehörten), und viele Fürsten mussten die **Landstände** fragen: Das waren Vertreter von Adel, Kirche und Städten, die über Steuern mitbestimmten.
 
             Außerdem war der Aufwand riesig. Manche Fürsten machten dafür hohe Schulden.
           en: |
@@ -187,8 +191,8 @@ blocks:
       - type: true-false
         id: fuersten-macht
         text:
-          de: "Jeder deutsche Fürst hatte genau so viel Macht wie Ludwig XIV."
-          en: "Every German prince had exactly as much power as Louis XIV."
+          de: "Deutsche Fürsten konnten ganz allein bestimmen, genau wie Ludwig XIV."
+          en: "German princes could decide everything alone, just like Louis XIV."
         answer: false
         explanation:
           de: "Der Kaiser und die Landstände begrenzten die Fürsten. Sie ahmten Ludwig nach, erreichten aber seine Macht oft nicht."
@@ -247,8 +251,8 @@ blocks:
             correct: false
             info: { de: "Die Soldaten gehorchten dem Fürsten.", en: "The soldiers obeyed the prince." }
         explanation:
-          de: "Die Landstände waren eine Grenze, die es in Frankreich fast nicht mehr gab."
-          en: "The estates were a limit that hardly existed in France any more."
+          de: "Die Landstände waren eine Grenze, die in Frankreich viel schwächer war."
+          en: "The estates were a limit that was much weaker in France."
   - type: section
     id: urteil
     title: { de: Urteil und Gegenwart, en: Judgement and the present }
@@ -256,11 +260,11 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: Wie zeigte Ludwig XIV., dass er der Mächtigste im Land war?** Antworte mit Belegen von den drei Seiten.
+            **Leitfrage: Wie zeigte Ludwig XIV., dass er der Mächtigste im Land war?** Überlege dir Belege von den drei Seiten.
 
             Was bleibt heute? Viele Schlösser sind Museen oder Parks, die du besuchen kannst. Suche eines in deiner Nähe. Frage: Wo steht das Schloss, und welche Zeichen der Macht findest du?
           en: |
-            **Key question: How did Louis XIV show that he was the most powerful man in the country?** Answer with evidence from the three pages.
+            **Key question: How did Louis XIV show that he was the most powerful man in the country?** Think of evidence from the three pages.
 
             What is left today? Many palaces are museums or parks that you can visit. Find one near you. Ask: where does the palace stand, and which signs of power can you find?
       - type: multiple-choice

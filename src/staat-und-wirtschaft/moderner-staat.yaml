@@ -139,17 +139,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Beamte** sind Menschen, die für den Staat arbeiten und dafür bezahlt werden. In Frankreich schickte der König Beamte in die Provinzen. Sie zogen Steuern ein, sprachen Recht und sorgten für Ordnung. Früher hatten das oft Adlige vor Ort getan.
+            **Beamte** sind Menschen, die für den Staat arbeiten und dafür bezahlt werden. In Frankreich schickte der König Beamte in die Provinzen. Sie zogen Steuern ein, sprachen Recht und sorgten für Ordnung. Früher hatten das oft Adlige vor Ort getan. Viele Ämter wurden auch verkauft, die Beamten des Königs in den Provinzen aber waren seine Vertrauten.
 
-            Mit **Steuern** (Geld, das alle an den Staat zahlen müssen) bezahlte der König die Beamten und das Heer. Viele Adlige und Geistliche mussten aber weniger zahlen. Die Hauptlast trugen die Bauern.
+            Mit **Steuern** (Geld, das alle an den Staat zahlen müssen) bezahlte der König die Beamten und das Heer. Adlige und Geistliche zahlten die wichtigste Steuer, die Taille, meist nicht. Die Hauptlast trugen die Bauern und die Städter.
 
-            Ein **stehendes Heer** besteht aus Soldaten, die auch im Frieden bezahlt werden. Früher warb man Soldaten nur für einen Krieg an. Ein stehendes Heer kostet viel Geld, ist aber immer bereit. In Preußen hatte der König um 1740 etwa 80 000 Soldaten.
+            Ein **stehendes Heer** besteht aus Soldaten, die auch im Frieden bezahlt werden. Früher warb man Söldner (Soldaten, die für Bezahlung kämpfen) nur für einen Krieg an. Ein stehendes Heer kostet viel Geld, ist aber immer bereit. In Preußen, einem deutschen Land, hatte der König um 1740 etwa 80 000 Soldaten.
           en: |
-            **Officials** are people who work for the state and are paid for it. In France the king sent officials into the provinces. They collected taxes, administered justice and kept order. Before, local nobles had often done this.
+            **Officials** are people who work for the state and are paid for it. In France the king sent officials into the provinces. They collected taxes, administered justice and kept order. Before, local nobles had often done this. Many offices were also sold, but the king's officials in the provinces were his trusted men.
 
-            With **taxes** (money everyone must pay to the state) the king paid the officials and the army. Many nobles and clergy had to pay less, though. The peasants carried the main burden.
+            With **taxes** (money everyone must pay to the state) the king paid the officials and the army. Nobles and clergy mostly did not pay the main tax, the taille. The peasants and townspeople carried the main burden.
 
-            A **standing army** is made up of soldiers who are paid even in peacetime. Earlier, soldiers were hired for one war only. A standing army costs a lot of money but is always ready. In Prussia the king had about 80,000 soldiers around 1740.
+            A **standing army** is made up of soldiers who are paid even in peacetime. Earlier, mercenaries (soldiers who fight for pay) were hired for one war only. A standing army costs a lot of money but is always ready. In Prussia, a German state, the king had about 80,000 soldiers around 1740.
       - type: definition
         term: { de: Beamter, en: Official }
         explanation:
@@ -212,24 +212,24 @@ blocks:
           en: "In France all subjects paid the same amount of tax."
         answer: false
         explanation:
-          de: "Viele Adlige und Geistliche zahlten weniger. Die Bauern trugen den größten Teil."
-          en: "Many nobles and clergy paid less. The peasants carried the largest part."
+          de: "Adlige und Geistliche zahlten die Hauptsteuer meist nicht. Bauern und Städter trugen den größten Teil."
+          en: "Nobles and clergy mostly did not pay the main tax. Peasants and townspeople carried the largest part."
       - type: single-choice
         id: staat-heer
         text:
-          de: "Was unterscheidet ein stehendes Heer von angeworbenen Söldnern?"
-          en: "What is the difference between a standing army and hired mercenaries?"
+          de: "Was unterscheidet ein stehendes Heer von einem Heer, das nur für einen Krieg angeworben wird?"
+          en: "What is the difference between a standing army and an army hired for one war only?"
         options:
           - text:
               {
-                de: "Es wird auch im Frieden bezahlt und ist immer bereit.",
-                en: "It is paid even in peacetime and is always ready.",
+                de: "Es bleibt auch im Frieden bezahlt unter Waffen.",
+                en: "It stays under arms and paid even in peacetime.",
               }
             correct: true
             info: { de: "Genau das macht es teuer und mächtig.", en: "That is what makes it expensive and powerful." }
           - text: { de: "Es wird erst bei Kriegsbeginn gebildet.", en: "It is formed only when a war begins." }
             correct: false
-            info: { de: "So arbeiteten angeworbene Söldner.", en: "That is how hired mercenaries worked." }
+            info: { de: "So arbeiteten Söldnerheere.", en: "That is how mercenary armies worked." }
           - text: { de: "Es besteht nur aus Adligen.", en: "It consists only of nobles." }
             correct: false
             info:
