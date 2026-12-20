@@ -45,9 +45,9 @@ Explain how the palace of Versailles and life at court were meant to show the ki
 
 **After this page you can** explain how the palace and court life were meant to show the king's power. You have learned that in absolutism the king rules over everything. How do you show that without a word?
 
-The picture is a **tracing** (our own simplified drawing) after the painting by Hyacinthe Rigaud from 1701. Louis XIV was over 60 years old then. Look at the signs.
+The picture is a painting by the court painter Hyacinthe Rigaud from 1701. Louis XIV was over 60 years old then. Look at the signs.
 
-Picture: Tracing of a portrait: a man in a blue cloak with golden lilies stands in front of a red curtain. 1 long curly wig, 2 sceptre in his hand, 3 cloak with lilies, 4 sword at his hip, 5 crown on a cushion next to him, 6 stockings and shoes with red heels. Caption: Tracing after Rigaud's portrait of Louis XIV (1701). The original is in the public domain; the drawing is simplified. Labels: 1 Curly wig: court fashion, not natural, 2 Sceptre: sign of rule, 3 Cloak with lilies: sign of the royal house, 4 Sword: read as a sign of protection and royal dignity, 5 Crown on the cushion: it is his, he need not wear it, 6 Red heels and white stockings: court fashion
+Picture: Painting: a man with a long dark curled wig in a white ermine cloak lined with blue fleur-de-lis fabric stands in front of a red curtain. 1 wig, 2 sceptre in his hand, 3 cloak with lilies, 4 sword at his hip, 5 crown on a cushion beside him, 6 white stockings and shoes with red heels. Caption: Hyacinthe Rigaud: Louis XIV, 1701 (Louvre, Paris). Public domain. Labels: 1 Curly wig: court fashion, not natural, 2 Sceptre: sign of rule, 3 Cloak with lilies: sign of the royal house, 4 Sword: read as a sign of protection and royal dignity, 5 Crown on the cushion: it is his, he need not wear it, 6 Red heels and white stockings: court fashion
 
 Source card for the painting:
 - Question | Answer
@@ -66,7 +66,7 @@ Louis had a small hunting lodge near Paris turned into the huge **palace of Vers
 
 The high nobility was to live at Versailles, not on its estates. There it was under the king's eyes. The king decided who could be close to him. Strict rules, the **etiquette**, organised the day: nobles could, for example, watch the king get up. That was an honour.
 
-Picture: Simplified plan of Versailles. 1 The town on the left, 2 three roads running towards the palace, 3 the palace, 4 the garden with a straight central axis, 5 the canal at the end of the garden. Caption: Own simplified drawing. Three roads of the town run towards the palace, and the garden axis begins behind it. You can read this as the rays of the sun. Labels: 1 Town, 2 Three roads lead to the palace, 3 Palace, 4 Garden with a straight central axis, 5 Canal
+Picture: Historical engraved plan of Versailles. 1 The palace in the middle, 2 broad roads of the town running towards the palace on the right, 3 the garden with a straight central axis to the left of the palace, 4 the cross-shaped canal in the garden, 5 the town of Versailles at the bottom right. Caption: Plan of Versailles by Jean Delagrive, 1746 (engraving, public domain). The roads of the town run towards the palace, and the garden axis begins behind it. You can read this as the rays of the sun. Labels: 1 Palace, 2 Roads of the town run towards the palace, 3 Garden with a straight central axis, 4 Cross-shaped canal, 5 Town of Versailles
 
 - **Court**: The king with his family, the nobles and all the servants who live around him.
 

@@ -45,9 +45,9 @@ Erklären, wie das Schloss Versailles und das Leben am Hof die Macht des Königs
 
 **Das kannst du nach dieser Seite:** erklären, wie Schloss und Hofleben die Macht des Königs zeigen sollten. Du hast schon gelernt: Der König ist im Absolutismus der Herrscher über alles. Wie zeigt man das, ohne ein Wort zu sagen?
 
-Das Bild ist eine **Nachzeichnung** (eine eigene, vereinfachte Zeichnung) nach dem Gemälde von Hyacinthe Rigaud aus dem Jahr 1701. Ludwig XIV. war damals über 60 Jahre alt. Schau dir die Zeichen an.
+Das Bild ist ein Gemälde des Hofmalers Hyacinthe Rigaud aus dem Jahr 1701. Ludwig XIV. war damals über 60 Jahre alt. Schau dir die Zeichen an.
 
-Bild: Nachzeichnung eines Porträts: Ein Mann in einem blauen Mantel mit goldenen Lilien steht vor einem roten Vorhang. 1 lange Lockenperücke, 2 Zepter in der Hand, 3 Mantel mit Lilien, 4 Schwert an der Hüfte, 5 Krone auf einem Kissen neben ihm, 6 Strümpfe und Schuhe mit roten Absätzen. Bildunterschrift: Nachzeichnung nach Rigauds Porträt Ludwigs XIV. (1701). Das Original ist gemeinfrei; die Zeichnung ist vereinfacht. Beschriftungen: 1 Lockenperücke: Mode am Hof, nicht natürlich, 2 Zepter: Zeichen der Herrschaft, 3 Mantel mit Lilien: Zeichen des Königshauses, 4 Schwert: wird als Zeichen für Schutz und Herrscherwürde gedeutet, 5 Krone auf dem Kissen: Sie gehört ihm, er muss sie nicht tragen, 6 Rote Absätze und weiße Strümpfe: Mode des Hofes
+Bild: Gemälde: Ein Mann mit langer dunkler Lockenperücke in weißem Hermelinmantel mit blauem, lilienverziertem Futter steht vor einem roten Vorhang. 1 Perücke, 2 Zepter in seiner Hand, 3 Mantel mit Lilien, 4 Schwert an der Hüfte, 5 Krone auf einem Kissen neben ihm, 6 weiße Strümpfe und Schuhe mit roten Absätzen. Bildunterschrift: Hyacinthe Rigaud: Ludwig XIV., 1701 (Louvre, Paris). Gemeinfrei. Beschriftungen: 1 Lockenperücke: Mode am Hof, nicht natürlich, 2 Zepter: Zeichen der Herrschaft, 3 Mantel mit Lilien: Zeichen des Königshauses, 4 Schwert: wird als Zeichen für Schutz und Herrscherwürde gedeutet, 5 Krone auf dem Kissen: Sie gehört ihm, er muss sie nicht tragen, 6 Rote Absätze und weiße Strümpfe: Mode des Hofes
 
 Quellenkärtchen zum Gemälde:
 - Frage | Antwort
@@ -66,7 +66,7 @@ Ludwig ließ aus einem kleinen Jagdschloss bei Paris das riesige **Schloss Versa
 
 Der hohe Adel sollte in Versailles leben, nicht auf seinen Gütern. Dort war er unter den Augen des Königs. Der König bestimmte, wer ihm nah sein durfte. Strenge Regeln, die **Etikette**, ordneten den Tag: Adlige durften zum Beispiel beim Aufstehen des Königs zusehen. Das war eine Ehre.
 
-Bild: Vereinfachter Plan von Versailles. 1 Die Stadt links, 2 drei Straßen, die auf das Schloss zulaufen, 3 das Schloss, 4 der Garten mit gerader Mittelachse, 5 der Kanal am Ende des Gartens. Bildunterschrift: Eigene vereinfachte Zeichnung. Drei Straßen der Stadt laufen auf das Schloss zu, dahinter beginnt die Gartenachse. Man kann das als Strahlen der Sonne deuten. Beschriftungen: 1 Stadt, 2 Drei Straßen führen auf das Schloss, 3 Schloss, 4 Garten mit gerader Mittelachse, 5 Kanal
+Bild: Historischer Kupferstichplan von Versailles. 1 Das Schloss in der Mitte, 2 breite Straßen der Stadt, die rechts auf das Schloss zulaufen, 3 der Garten mit gerader Mittelachse links vom Schloss, 4 der kreuzförmige Kanal im Garten, 5 die Stadt Versailles rechts unten. Bildunterschrift: Plan von Versailles von Jean Delagrive, 1746 (Kupferstich, gemeinfrei). Die Straßen der Stadt laufen auf das Schloss zu, dahinter beginnt die Gartenachse. Man kann das als Strahlen der Sonne deuten. Beschriftungen: 1 Schloss, 2 Straßen der Stadt laufen auf das Schloss zu, 3 Garten mit gerader Mittelachse, 4 Kreuzförmiger Kanal, 5 Stadt Versailles
 
 - **Hof**: Der König mit seiner Familie, den Adligen und allen Dienern, die um ihn herum leben.
 

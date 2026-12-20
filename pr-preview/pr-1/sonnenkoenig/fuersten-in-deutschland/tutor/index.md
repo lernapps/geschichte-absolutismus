@@ -54,6 +54,8 @@ Vier Schlösser deutscher Fürsten:
 - Augustusburg, Brühl (NRW) | Kurfürst Clemens August, ab 1725. Schloss und Garten für Feste.
 - Karlsruhe (Baden-Württemberg) | Markgraf Karl Wilhelm, ab 1715. Straßen laufen wie Strahlen auf das Schloss zu.
 
+Bild: Kolorierter Kupferstich: Von einem Turm in der Mitte gehen fächerförmig Straßen und Alleen in einen Wald, unten liegen die Gärten und Häuser der Stadt. Bildunterschrift: Karlsruhe 1721, Kupferstich von Gabriel Bodenehr (gemeinfrei). Straßen laufen wie Strahlen auf das Schloss zu.
+
 - Aufgabe `fuersten-einstieg` (unten)
 
 ### Nachahmen, aber nicht ganz gleich

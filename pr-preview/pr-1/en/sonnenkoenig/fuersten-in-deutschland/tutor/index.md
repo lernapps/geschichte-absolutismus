@@ -54,6 +54,8 @@ Four palaces of German princes:
 - Augustusburg, Brühl (NRW) | Elector Clemens August, from 1725. Palace and garden for festivities.
 - Karlsruhe (Baden-Württemberg) | Margrave Charles William, from 1715. Roads run towards the palace like rays.
 
+Picture: Coloured engraving: avenues fan out from a central tower into a forest; the gardens and houses of the town lie below. Caption: Karlsruhe in 1721, engraving by Gabriel Bodenehr (public domain). Roads run towards the palace like rays.
+
 - Exercise `fuersten-einstieg` (below)
 
 ### Copying, but not quite the same
