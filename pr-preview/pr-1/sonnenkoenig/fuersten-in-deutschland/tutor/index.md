@@ -117,13 +117,14 @@ Was bleibt heute? Viele Schlösser sind Museen oder Parks, die du besuchen kanns
 
 ### Aufgabe fuersten-grenze
 
-- Aufgabe: Wer begrenzte in vielen deutschen Ländern die Macht des Fürsten, wenn es um Steuern ging?
+- Aufgabe: Ein Fürst will eine neue Steuer einführen. Was musste er in vielen deutschen Ländern tun?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Landstände – Sie bewilligten Steuern und redeten mit.
-  - ✗ Alle Bürger durch eine Wahl – Wahlen für alle gab es noch nicht.
-  - ✗ Die Soldaten des Fürsten – Die Soldaten gehorchten dem Fürsten.
-- Lösung: Die Landstände
+  - ✓ Die Landstände um Zustimmung bitten – Die Landstände bewilligten Steuern und redeten mit.
+  - ✗ Den Kaiser bitten, die Steuer selbst einzuziehen – Der Kaiser begrenzte die Fürsten, zog aber keine Steuern für sie ein.
+  - ✗ Die Bürger in einer Wahl abstimmen lassen – Wahlen für alle gab es noch nicht.
+  - ✗ Die Steuer erst ein Jahr lang erproben – Eine Probezeit war keine Regel. Es ging um Zustimmung.
+- Lösung: Die Landstände um Zustimmung bitten
 - Erklärung: Die Landstände waren eine Grenze, die in Frankreich viel schwächer war.
 - Link: [../?via=tutor#fuersten-grenze](../?via=tutor#fuersten-grenze)
 

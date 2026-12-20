@@ -89,8 +89,9 @@ Und heute? Auch heute zahlen wir Steuern. Beamte arbeiten in Ämtern, zum Beispi
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Damit seine Befehle und Steuern im ganzen Land ankamen – Beamte arbeiteten für den König, auch dort, wo er nie hinkam.
-  - ✗ Damit die Untertanen den König wählen konnten – Wahlen gab es im Absolutismus nicht.
-  - ✗ Damit der Adel mehr Macht bekam – Gerade der Adel sollte Macht verlieren. Beamte des Königs ersetzten ihn in vielen Aufgaben.
+  - ✗ Damit er erfuhr, was die Untertanen gern ändern würden – Die Meinung der Untertanen sollte nicht zählen. Beamte setzten durch, was der König wollte.
+  - ✗ Damit Streit zwischen Adligen vor Gericht gelöst wurde – Das war nur ein Teil ihrer Arbeit, nicht der wichtigste Grund.
+  - ✗ Damit der Adel mehr Macht in den Provinzen bekam – Beamte ersetzten den Adel in vielen Aufgaben.
 - Lösung: Damit seine Befehle und Steuern im ganzen Land ankamen
 - Erklärung: Beamte machen aus dem Willen des Königs eine Verwaltung, die im ganzen Land arbeitet.
 - Link: [../?via=tutor#staat-einstieg](../?via=tutor#staat-einstieg)
@@ -105,10 +106,15 @@ Und heute? Auch heute zahlen wir Steuern. Beamte arbeiten in Ämtern, zum Beispi
 
 ### Aufgabe staat-geld
 
-- Aufgabe: Bringe den Weg des Geldes in die richtige Reihenfolge, der Anfang zuerst.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Untertanen zahlen Steuern., 2. Beamte ziehen die Steuern ein., 3. Der König bezahlt davon das Heer., 4. Das Heer sichert die Macht des Königs.
-- Erklärung: Das Geld läuft im Kreis: Steuern zahlen das Heer, das Heer sichert die Macht, die wieder Steuern möglich macht.
+- Aufgabe: Ein stehendes Heer kostet auch im Frieden viel Geld. Welche Folge hat das für den König?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er braucht dauerhaft sichere Einnahmen und Beamte, die sie einziehen. – Darum hängen Heer, Steuern und Beamte zusammen.
+  - ✗ Er kann das Heer im Frieden auflösen und im Krieg neu anwerben. – So arbeiteten Söldnerheere. Ein stehendes Heer bleibt bestehen.
+  - ✗ Er muss den Adel fragen, wie viel Heer er bezahlen darf. – Im Absolutismus entschied der König selbst über sein Heer.
+  - ✗ Er kann die Steuern senken, weil das Heer eigenes Geld verdient. – Ein Heer im Frieden verdient kein Geld, es kostet.
+- Lösung: Er braucht dauerhaft sichere Einnahmen und Beamte, die sie einziehen.
+- Erklärung: Ein ständiges Heer verlangt ständige Einnahmen. Das trieb den Aufbau der Verwaltung voran.
 - Link: [../?via=tutor#staat-geld](../?via=tutor#staat-geld)
 
 ### Aufgabe staat-steuern
@@ -138,8 +144,8 @@ Und heute? Auch heute zahlen wir Steuern. Beamte arbeiten in Ämtern, zum Beispi
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zölle und Manufakturen füllten die Kasse. – Das ist der Merkantilismus.
   - ✓ Steuern, die Beamte einzogen, bezahlten das Heer. – So wurde aus Geld Macht.
-  - ✗ Das Volk schenkte ihm freiwillig alles. – Steuern mussten gezahlt werden. Freiwillig war nichts.
-  - ✗ Gott zahlte die Soldaten. – Gott war die Begründung der Macht, nicht die Kasse.
+  - ✗ Der Adel zahlte die meisten Steuern. – Adel und Geistliche zahlten die Hauptsteuer meist nicht.
+  - ✗ Die Soldaten dienten ohne Sold. – Ein stehendes Heer wurde bezahlt, sonst wäre es nicht ständig bereit.
 - Lösung: Zölle und Manufakturen füllten die Kasse.; Steuern, die Beamte einzogen, bezahlten das Heer.
 - Erklärung: Geld kam aus Wirtschaft und Steuern, Leute aus Beamtenschaft und Heer. Beides hing zusammen.
 - Link: [../?via=tutor#staat-urteil](../?via=tutor#staat-urteil)

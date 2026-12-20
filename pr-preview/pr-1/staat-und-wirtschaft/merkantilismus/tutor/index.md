@@ -95,10 +95,15 @@ Interaktiv: Schaubild: Der König ernennt Colbert. Colbert lenkt die Wirtschaft.
 
 ### Aufgabe merkantilismus-kreislauf
 
-- Aufgabe: Bringe den Kreislauf des Merkantilismus in die richtige Reihenfolge, der Anfang zuerst.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Rohstoffe aus dem Land gehen an die Manufakturen., 2. Die Manufakturen stellen Waren her., 3. Händler verkaufen die Waren ins Ausland., 4. Geld und Zölle fließen in die Kasse des Königs., 5. Der König fördert damit neue Manufakturen.
-- Erklärung: Der Kreislauf schließt sich: Aus Geld werden neue Werkstätten, daraus wieder Waren und Geld.
+- Aufgabe: Colbert erhöht den Zoll auf englisches Tuch. Was erwartet er davon?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Französisches Tuch wird billiger als englisches, die Manufakturen verkaufen mehr. – Mehr Verkauf im Land heißt mehr Geld im Land und in der Kasse.
+  - ✗ Mehr englisches Tuch wird gekauft, weil es dann teurer und vornehmer ist. – Teurere Waren werden meist weniger gekauft, besonders wenn es eine Alternative gibt.
+  - ✗ Die Händler behalten den Zoll, der Staat hat nichts davon. – Zölle gehen an den Staat. Das war ein Ziel.
+  - ✗ Die Manufakturen brauchen weniger Rohstoffe aus dem eigenen Land. – Verkaufen sie mehr, brauchen sie eher mehr Rohstoffe.
+- Lösung: Französisches Tuch wird billiger als englisches, die Manufakturen verkaufen mehr.
+- Erklärung: Zölle schützen die eigene Wirtschaft und bringen dem Staat Geld.
 - Link: [../?via=tutor#merkantilismus-kreislauf](../?via=tutor#merkantilismus-kreislauf)
 
 ### Aufgabe merkantilismus-ziele
@@ -124,8 +129,8 @@ Interaktiv: Schaubild: Der König ernennt Colbert. Colbert lenkt die Wirtschaft.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er gründete und förderte Manufakturen. – Zum Beispiel für Teppiche und Spiegel, die man verkaufen konnte.
   - ✓ Er erhöhte Zölle auf fremde Waren. – So wurden fremde Waren teurer und eigene verkauften sich besser.
-  - ✗ Er schaffte alle Zölle ab. – Das wäre freier Handel. Der Merkantilismus wollte das Gegenteil.
-  - ✗ Er verbot den Verkauf ins Ausland. – Der Verkauf ins Ausland brachte Geld. Er wurde gefördert.
+  - ✗ Er ließ den Staat alle Waren selbst verkaufen. – Der Staat lenkte den Handel, verkaufte aber nicht selbst. Das taten Händler.
+  - ✗ Er senkte die Steuern der Bauern, damit sie mehr kaufen. – Der Staat brauchte Einnahmen und senkte Steuern nicht. Ziel war Geld von außen.
 - Lösung: Er gründete und förderte Manufakturen.; Er erhöhte Zölle auf fremde Waren.
 - Erklärung: Colbert lenkte die Wirtschaft: fördern, was Geld bringt, und schützen vor fremden Waren.
 - Link: [../?via=tutor#merkantilismus-colbert](../?via=tutor#merkantilismus-colbert)

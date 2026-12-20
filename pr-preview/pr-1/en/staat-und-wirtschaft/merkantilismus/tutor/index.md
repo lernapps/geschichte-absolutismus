@@ -95,10 +95,15 @@ Interactive: Diagram: The king appoints Colbert. Colbert steers the economy. The
 
 ### Exercise merkantilismus-kreislauf
 
-- Task: Put the mercantilist cycle in the right order, the start first.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Raw materials from the country go to the manufactories., 2. The manufactories make goods., 3. Traders sell the goods abroad., 4. Money and duties flow into the king's treasury., 5. The king uses it to support new manufactories.
-- Explanation: The cycle closes: money becomes new workshops, these make goods and money again.
+- Task: Colbert raises the duty on English cloth. What does he expect from it?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ French cloth becomes cheaper than English cloth, and the manufactories sell more. – More sales at home means more money in the country and in the treasury.
+  - ✗ More English cloth is bought, because it is then dearer and finer. – Dearer goods are usually bought less, especially if there is an alternative.
+  - ✗ The traders keep the duty, the state gets nothing from it. – Duties go to the state. That was one aim.
+  - ✗ The manufactories need fewer raw materials from the home country. – If they sell more, they need more raw materials, if anything.
+- Solution: French cloth becomes cheaper than English cloth, and the manufactories sell more.
+- Explanation: Duties protect the home economy and bring the state money.
 - Link: [../?via=tutor#merkantilismus-kreislauf](../?via=tutor#merkantilismus-kreislauf)
 
 ### Exercise merkantilismus-ziele
@@ -124,8 +129,8 @@ Interactive: Diagram: The king appoints Colbert. Colbert steers the economy. The
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ He founded and supported manufactories. – For example for carpets and mirrors that could be sold.
   - ✓ He raised duties on foreign goods. – That made foreign goods dearer and home goods sold better.
-  - ✗ He abolished all duties. – That would be free trade. Mercantilism wanted the opposite.
-  - ✗ He banned selling abroad. – Selling abroad brought money. It was supported.
+  - ✗ He had the state sell all goods itself. – The state steered trade but did not sell itself. Traders did that.
+  - ✗ He cut the peasants' taxes so that they would buy more. – The state needed income and did not cut taxes. The aim was money from abroad.
 - Solution: He founded and supported manufactories.; He raised duties on foreign goods.
 - Explanation: Colbert steered the economy: support what brings money and protect against foreign goods.
 - Link: [../?via=tutor#merkantilismus-colbert](../?via=tutor#merkantilismus-colbert)

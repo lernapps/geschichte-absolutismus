@@ -88,20 +88,19 @@ Interaktiv: Schaubild: Ludwig XIV. steht in der Mitte. Er ernennt die Minister, 
 
 - Aufgabe `absolutismus-merkmale` (unten)
 
-- Aufgabe `absolutismus-befehlsweg` (unten)
-
 - Aufgabe `absolutismus-schaubild` (unten)
 
 ### Aufgabe absolutismus-quelle
 
-- Aufgabe: Wer darf nach Ludwigs Satz prüfen, was ein König tut?
+- Aufgabe: Ludwig schreibt, nur Gott dürfe einen König prüfen. Was folgt daraus für einen Adligen, der eine Entscheidung des Königs falsch findet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nur Gott – So steht es im Satz: „Nur er allein darf prüfen“. Er meint Gott.
-  - ✗ Die Adligen am Hof – Der Satz nennt keine Adligen. Gerade sie sollten dem König gehorchen.
-  - ✗ Das Volk durch eine Wahl – Eine Wahl kommt im Satz nicht vor. Das Volk hatte dabei keine Stimme.
-- Lösung: Nur Gott
-- Erklärung: Der König sagt: Kein Mensch darf ihn prüfen. Das ist der Kern der Idee, um die es auf dieser Seite geht.
+  - ✓ Nach dieser Sicht darf er sie nicht rechtlich angreifen, denn der König muss sich nur vor Gott verantworten. – Wer nur Gott Rechenschaft schuldet, kann von Menschen nicht überprüft werden.
+  - ✗ Nach dieser Sicht kann er den König vor einem Gericht verklagen, weil Gesetze für alle gelten. – Dann würde ein Gericht den König prüfen. Genau das schließt der Satz aus.
+  - ✗ Nach dieser Sicht kann er mit den anderen Adligen abstimmen, weil der Adel mitherrscht. – Der Satz kennt keine Mitherrschaft des Adels. Das wäre eine Aristokratie.
+  - ✗ Nach dieser Sicht muss der König das Volk fragen, weil er in dessen Namen handelt. – Der König beruft sich auf Gott, nicht auf das Volk.
+- Lösung: Nach dieser Sicht darf er sie nicht rechtlich angreifen, denn der König muss sich nur vor Gott verantworten.
+- Erklärung: Wer nur Gott verantwortlich ist, kann von keinem Menschen kontrolliert werden. Daraus folgt: Widerspruch ist kein Recht.
 - Link: [../?via=tutor#absolutismus-quelle](../?via=tutor#absolutismus-quelle)
 
 ### Aufgabe absolutismus-zitat
@@ -125,22 +124,15 @@ Interaktiv: Schaubild: Ludwig XIV. steht in der Mitte. Er ernennt die Minister, 
 - Erklärung: Ein absoluter Herrscher entscheidet allein und wird nicht kontrolliert. Er beruft sich auf Gott.
 - Link: [../?via=tutor#absolutismus-merkmale](../?via=tutor#absolutismus-merkmale)
 
-### Aufgabe absolutismus-befehlsweg
-
-- Aufgabe: Der König will etwas im Land ändern. Bringe den Weg des Befehls in die richtige Reihenfolge, der Anfang zuerst.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der König entscheidet., 2. Ein Minister gibt den Befehl weiter., 3. Ein Beamter führt ihn im Land aus., 4. Die Untertanen gehorchen.
-- Erklärung: Im Absolutismus gehen Befehle von oben nach unten. Der Weg endet bei den Untertanen, sie sind nicht gefragt.
-- Link: [../?via=tutor#absolutismus-befehlsweg](../?via=tutor#absolutismus-befehlsweg)
-
 ### Aufgabe absolutismus-schaubild
 
-- Aufgabe: Im Sonnenschaubild stehen Minister und Untertanen anders zum König. Was ist richtig?
+- Aufgabe: Ein Minister rät dem König von einem Krieg ab. Der König führt ihn trotzdem. Was zeigt das über den Absolutismus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Minister beraten, entscheiden aber nicht. – Die Entscheidung bleibt beim König. Er ernennt die Minister und kann sie ersetzen.
-  - ✗ Die Minister entscheiden gegen den König. – Dann wäre der König nicht der Herrscher. Das widerspricht dem Absolutismus.
-  - ✗ Die Untertanen wählen die Minister. – Die Minister wurden vom König ausgewählt, nicht gewählt.
-- Lösung: Die Minister beraten, entscheiden aber nicht.
-- Erklärung: Wer berät, entscheidet nicht. Im Absolutismus fällt der König die Entscheidung.
+  - ✓ Ein Rat bindet den König nicht, denn die Entscheidung liegt allein bei ihm. – Das zeigt das Schaubild: Die Minister beraten, der König entscheidet.
+  - ✗ Der Minister hat einen Fehler gemacht, weil Minister nie widersprechen dürfen. – Raten war ihre Aufgabe. Der König hörte sie an und entschied dann selbst.
+  - ✗ Der König musste dem Minister folgen, weil Berater mehr wissen als er. – Niemand konnte den König zwingen, einem Rat zu folgen.
+  - ✗ Der Krieg galt erst, wenn der Adel zugestimmt hatte. – Der Adel gehorchte dem König, er stimmte nicht über ihn ab.
+- Lösung: Ein Rat bindet den König nicht, denn die Entscheidung liegt allein bei ihm.
+- Erklärung: Im Sonnenschaubild haben Minister Pfeile zum König, die ihn beraten, aber nicht binden.
 - Link: [../?via=tutor#absolutismus-schaubild](../?via=tutor#absolutismus-schaubild)

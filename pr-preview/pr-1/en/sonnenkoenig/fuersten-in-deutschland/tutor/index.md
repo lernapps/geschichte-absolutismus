@@ -117,13 +117,14 @@ What is left today? Many palaces are museums or parks that you can visit. Find o
 
 ### Exercise fuersten-grenze
 
-- Task: Who limited the prince's power over taxes in many German territories?
+- Task: A prince wants to introduce a new tax. What did he have to do in many German territories?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The estates – They approved taxes and had a say.
-  - ✗ All citizens by an election – There were no elections for everyone yet.
-  - ✗ The prince's soldiers – The soldiers obeyed the prince.
-- Solution: The estates
+  - ✓ Ask the estates for their consent – The estates approved taxes and had a say.
+  - ✗ Ask the emperor to collect the tax himself – The emperor limited the princes but did not collect taxes for them.
+  - ✗ Let the citizens vote in an election – There were no elections for everyone yet.
+  - ✗ Try the tax out for a year first – A trial period was not a rule. It was about consent.
+- Solution: Ask the estates for their consent
 - Explanation: The estates were a limit that was much weaker in France.
 - Link: [../?via=tutor#fuersten-grenze](../?via=tutor#fuersten-grenze)
 

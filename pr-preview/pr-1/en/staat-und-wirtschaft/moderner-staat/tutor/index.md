@@ -89,8 +89,9 @@ And today? We still pay taxes. Officials work in offices, for example in the tow
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ So that his orders and taxes reached the whole country – Officials worked for the king, even where he never went.
-  - ✗ So that the subjects could elect the king – There were no elections in absolutism.
-  - ✗ So that the nobility gained more power – The nobility was meant to lose power. The king's officials replaced it in many tasks.
+  - ✗ So that he learned what the subjects would like to change – The subjects' opinion was not meant to count. Officials enforced what the king wanted.
+  - ✗ So that disputes between nobles were settled in court – That was only part of their work, not the main reason.
+  - ✗ So that the nobility gained more power in the provinces – Officials replaced the nobility in many tasks.
 - Solution: So that his orders and taxes reached the whole country
 - Explanation: Officials turn the king's will into an administration that works across the country.
 - Link: [../?via=tutor#staat-einstieg](../?via=tutor#staat-einstieg)
@@ -105,10 +106,15 @@ And today? We still pay taxes. Officials work in offices, for example in the tow
 
 ### Exercise staat-geld
 
-- Task: Put the path of the money in the right order, the start first.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The subjects pay taxes., 2. Officials collect the taxes., 3. The king pays the army with it., 4. The army secures the king's power.
-- Explanation: The money runs in a circle: taxes pay the army, the army secures the power, which makes taxes possible.
+- Task: A standing army costs a lot of money even in peacetime. What follows for the king?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ He needs permanent, secure income and officials to collect it. – That is why army, taxes and officials belong together.
+  - ✗ He can disband the army in peacetime and hire it again in war. – That is how mercenary armies worked. A standing army stays.
+  - ✗ He must ask the nobility how much army he may pay for. – In absolutism the king decided on his army himself.
+  - ✗ He can cut taxes, because the army earns its own money. – An army in peacetime earns no money; it costs.
+- Solution: He needs permanent, secure income and officials to collect it.
+- Explanation: A permanent army demands permanent income. That drove the building of administration.
 - Link: [../?via=tutor#staat-geld](../?via=tutor#staat-geld)
 
 ### Exercise staat-steuern
@@ -138,8 +144,8 @@ And today? We still pay taxes. Officials work in offices, for example in the tow
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Duties and manufactories filled the treasury. – That is mercantilism.
   - ✓ Taxes collected by officials paid the army. – That is how money became power.
-  - ✗ The people gave him everything voluntarily. – Taxes had to be paid. Nothing was voluntary.
-  - ✗ God paid the soldiers. – God was the justification of power, not the treasury.
+  - ✗ The nobility paid most of the taxes. – Nobles and clergy mostly did not pay the main tax.
+  - ✗ The soldiers served without pay. – A standing army was paid; otherwise it would not be always ready.
 - Solution: Duties and manufactories filled the treasury.; Taxes collected by officials paid the army.
 - Explanation: Money came from the economy and taxes, people from the civil service and the army. The two were linked.
 - Link: [../?via=tutor#staat-urteil](../?via=tutor#staat-urteil)

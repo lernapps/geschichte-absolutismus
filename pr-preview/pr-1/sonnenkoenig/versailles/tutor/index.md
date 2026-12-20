@@ -90,10 +90,10 @@ Interaktiv: Schaubild: Ludwig XIV. in der Mitte. Er ernennt die Minister und kon
 
 ### Aufgabe versailles-zeichen
 
-- Aufgabe: Das Bild zeigt sechs Zeichen, jedes mit einer Zahl. Ordne jeder Zahl das richtige Zeichen zu.
+- Aufgabe: Ordne jedem Zeichen auf Ludwigs Porträt zu, was es nach der Deutung des Bildes ausdrücken soll.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: 1 – Perücke; 2 – Zepter; 3 – Mantel; 4 – Schwert; 5 – Krone; 6 – Schuhe
-- Erklärung: Jedes Zeichen sagt etwas über Macht: Zepter und Krone für die Herrschaft, das Schwert für den Schutz, der Mantel für die Familie.
+- Lösung: Krone auf dem Kissen neben ihm – Er ist König, auch ohne sie zu tragen; Mantel mit goldenen Lilien – Er gehört zur Königsfamilie der Bourbonen; Schwert an der Hüfte – Er schützt sein Land und hat Würde; Rote Absätze und weiße Strümpfe – Er trägt die Mode der vornehmen Hofgesellschaft
+- Erklärung: Jedes Zeichen sagt etwas über seine Stellung. Es sind Deutungen: Der Maler wollte den König würdevoll zeigen.
 - Link: [../?via=tutor#versailles-zeichen](../?via=tutor#versailles-zeichen)
 
 ### Aufgabe versailles-zweck
@@ -111,10 +111,15 @@ Interaktiv: Schaubild: Ludwig XIV. in der Mitte. Er ernennt die Minister und kon
 
 ### Aufgabe versailles-tag
 
-- Aufgabe: So verlief ein Tag des Königs in groben Zügen, vereinfacht. Bringe die Teile in die richtige Reihenfolge, der Morgen zuerst.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der König steht auf, Adlige sehen zu., 2. Er geht zum Gottesdienst (zur Messe)., 3. Er arbeitet mit den Ministern., 4. Am Abend gibt es Feste und Spiele am Hof.
-- Erklärung: Auch die Arbeit mit den Ministern war Teil der Inszenierung: Der Tag des Königs war ein Schauspiel mit festen Regeln.
+- Aufgabe: Adlige durften zusehen, wenn der König aufstand. Warum war das für den König nützlich?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wer zusehen durfte, zeigte seine Nähe zum König und blieb von dessen Gunst abhängig. – Der König verteilte diese Ehre selbst.
+  - ✗ Die Adligen halfen dem König bei den Aufgaben im Land. – Das taten Minister und Beamte. Beim Aufstehen ging es um Ehre.
+  - ✗ Die Adligen konnten so den König gemeinsam kontrollieren. – Kontrolle gab es im Absolutismus nicht. Das Zusehen war eine Gunst, kein Recht.
+  - ✗ Der König wollte alle Untertanen in Versailles zeigen, wie er lebte. – Zusehen durfte nur ein kleiner Kreis ausgewählter Adliger.
+- Lösung: Wer zusehen durfte, zeigte seine Nähe zum König und blieb von dessen Gunst abhängig.
+- Erklärung: Eine Ehre, die der König verteilt, bindet den Adel an ihn. Nähe ersetzt Gewalt.
 - Link: [../?via=tutor#versailles-tag](../?via=tutor#versailles-tag)
 
 ### Aufgabe versailles-quelle
@@ -127,12 +132,13 @@ Interaktiv: Schaubild: Ludwig XIV. in der Mitte. Er ernennt die Minister und kon
 
 ### Aufgabe versailles-plan
 
-- Aufgabe: Im Plan von Versailles laufen alle Straßen auf das Schloss zu. Was soll das ausdrücken?
+- Aufgabe: Im Plan laufen drei Straßen der Stadt auf das Schloss zu. Wie kann man das deuten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Alles richtet sich nach dem König. – Wie bei der Sonne laufen die Strahlen auf eine Mitte zu.
-  - ✗ Die Stadt war schlecht geplant. – Die Anlage war genau geplant, und zwar mit Absicht.
-  - ✗ Der Verkehr sollte gut fließen. – Der Zweck war die Wirkung, nicht der Verkehr.
-- Lösung: Alles richtet sich nach dem König.
-- Erklärung: Die Anlage zeigt in Stein dasselbe wie das Porträt: Der König ist die Mitte.
+  - ✓ Die Anlage richtet alles auf den König aus, wie Strahlen auf eine Mitte. – Das ist eine Deutung. Sie passt zur Sonne als Zeichen des Königs.
+  - ✗ Die Stadt und das Schloss sollten gleich wichtig wirken. – Das Schloss steht am Ende der Straßen, die Stadt tritt zurück.
+  - ✗ Die Straßen sollten Soldaten schnelle Wege zum Schloss geben. – Dafür gibt es keinen Beleg. Der Plan wirkt durch seine Form.
+  - ✗ Die Straßen waren einfach Reste älterer Wege ohne Plan. – Die Anlage wurde genau geplant, auch wenn manche Wege älter waren.
+- Lösung: Die Anlage richtet alles auf den König aus, wie Strahlen auf eine Mitte.
+- Erklärung: Der Plan wirkt wie das Porträt: Er zeigt, dass der König die Mitte sein soll.
 - Link: [../?via=tutor#versailles-plan](../?via=tutor#versailles-plan)

@@ -90,10 +90,10 @@ Interactive: Diagram: Louis XIV in the middle. He appoints the ministers and con
 
 ### Exercise versailles-zeichen
 
-- Task: The picture shows six signs, each with a number. Match each number to the right sign.
+- Task: Match each sign on Louis's portrait to what, by the reading of the picture, it is meant to express.
 - Answer format: match each item on the left with one on the right
-- Solution: 1 – Wig; 2 – Sceptre; 3 – Cloak; 4 – Sword; 5 – Crown; 6 – Shoes
-- Explanation: Every sign says something about power: sceptre and crown for rule, the sword for protection, the cloak for the family.
+- Solution: Crown on the cushion next to him – He is king even without wearing it; Cloak with golden lilies – He belongs to the Bourbon royal family; Sword at his hip – He protects his country and has dignity; Red heels and white stockings – He wears the fashion of fine court society
+- Explanation: Every sign says something about his position. These are readings: the painter wanted to show the king as dignified.
 - Link: [../?via=tutor#versailles-zeichen](../?via=tutor#versailles-zeichen)
 
 ### Exercise versailles-zweck
@@ -111,10 +111,15 @@ Interactive: Diagram: Louis XIV in the middle. He appoints the ministers and con
 
 ### Exercise versailles-tag
 
-- Task: This is roughly how a day of the king went, simplified. Put the parts in the right order, the morning first.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The king gets up, nobles watch., 2. He attends mass., 3. He works with the ministers., 4. In the evening there are parties and games at court.
-- Explanation: Even the work with the ministers was part of the show: the king's day was a play with fixed rules.
+- Task: Nobles were allowed to watch when the king got up. Why was that useful for the king?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Whoever could watch showed closeness to the king and stayed dependent on his favour. – The king handed out this honour himself.
+  - ✗ The nobles helped the king with the tasks in the country. – Ministers and officials did that. Getting up was about honour.
+  - ✗ This way the nobles could control the king together. – There was no control in absolutism. Watching was a favour, not a right.
+  - ✗ The king wanted to show all subjects at Versailles how he lived. – Only a small circle of chosen nobles could watch.
+- Solution: Whoever could watch showed closeness to the king and stayed dependent on his favour.
+- Explanation: An honour the king hands out binds the nobility to him. Closeness replaces force.
 - Link: [../?via=tutor#versailles-tag](../?via=tutor#versailles-tag)
 
 ### Exercise versailles-quelle
@@ -127,12 +132,13 @@ Interactive: Diagram: Louis XIV in the middle. He appoints the ministers and con
 
 ### Exercise versailles-plan
 
-- Task: In the plan of Versailles all roads run towards the palace. What does that express?
+- Task: In the plan three roads of the town run towards the palace. How can you read that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Everything is centred on the king. – As with the sun, rays meet at a centre.
-  - ✗ The town was badly planned. – The layout was carefully planned, on purpose.
-  - ✗ Traffic was meant to flow well. – The purpose was the effect, not traffic.
-- Solution: Everything is centred on the king.
-- Explanation: The layout shows in stone what the portrait shows: the king is the centre.
+  - ✓ The layout centres everything on the king, like rays on a middle. – This is a reading. It fits the sun as the king's emblem.
+  - ✗ The town and the palace were meant to look equally important. – The palace stands at the end of the roads; the town steps back.
+  - ✗ The roads were meant to give soldiers quick routes to the palace. – There is no evidence for that. The plan works through its shape.
+  - ✗ The roads were simply remains of older paths without a plan. – The layout was carefully planned, even if some paths were older.
+- Solution: The layout centres everything on the king, like rays on a middle.
+- Explanation: The plan works like the portrait: it shows that the king is meant to be the centre.
 - Link: [../?via=tutor#versailles-plan](../?via=tutor#versailles-plan)

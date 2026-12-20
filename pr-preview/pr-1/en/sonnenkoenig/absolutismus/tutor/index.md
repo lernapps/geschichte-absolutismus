@@ -88,20 +88,19 @@ Interactive: Diagram: Louis XIV stands in the middle. He appoints the ministers,
 
 - Exercise `absolutismus-merkmale` (below)
 
-- Exercise `absolutismus-befehlsweg` (below)
-
 - Exercise `absolutismus-schaubild` (below)
 
 ### Exercise absolutismus-quelle
 
-- Task: According to Louis's sentence, who may examine what a king does?
+- Task: Louis writes that only God may examine a king. What follows for a noble who thinks a decision of the king is wrong?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ God alone – That is what the sentence says: “He alone may examine”. He means God.
-  - ✗ The nobles at court – The sentence names no nobles. They were supposed to obey the king.
-  - ✗ The people in an election – An election does not appear in the sentence. The people had no say.
-- Solution: God alone
-- Explanation: The king says that no human may examine him. That is the heart of the idea this page is about.
+  - ✓ By this view he may not challenge it legally, because the king answers only to God. – Whoever answers only to God cannot be checked by humans.
+  - ✗ By this view he can sue the king in court, because laws apply to everyone. – Then a court would examine the king. That is exactly what the sentence rules out.
+  - ✗ By this view he can vote with the other nobles, because the nobility co-rules. – The sentence knows no co-rule by the nobility. That would be an aristocracy.
+  - ✗ By this view the king must ask the people, because he acts in their name. – The king refers to God, not to the people.
+- Solution: By this view he may not challenge it legally, because the king answers only to God.
+- Explanation: Whoever is answerable only to God cannot be controlled by any human. It follows that objecting is not a right.
 - Link: [../?via=tutor#absolutismus-quelle](../?via=tutor#absolutismus-quelle)
 
 ### Exercise absolutismus-zitat
@@ -125,22 +124,15 @@ Interactive: Diagram: Louis XIV stands in the middle. He appoints the ministers,
 - Explanation: An absolute ruler decides alone and is not controlled. He refers to God.
 - Link: [../?via=tutor#absolutismus-merkmale](../?via=tutor#absolutismus-merkmale)
 
-### Exercise absolutismus-befehlsweg
-
-- Task: The king wants to change something in the country. Put the path of the order in the right order, the start first.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The king decides., 2. A minister passes on the order., 3. An official carries it out in the country., 4. The subjects obey.
-- Explanation: In absolutism orders go from the top down. The path ends with the subjects; nobody asks them.
-- Link: [../?via=tutor#absolutismus-befehlsweg](../?via=tutor#absolutismus-befehlsweg)
-
 ### Exercise absolutismus-schaubild
 
-- Task: In the sun diagram, ministers and subjects stand differently towards the king. What is right?
+- Task: A minister advises the king against a war. The king fights it anyway. What does this show about absolutism?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The ministers advise but do not decide. – The decision stays with the king. He appoints the ministers and can replace them.
-  - ✗ The ministers decide against the king. – Then the king would not be the ruler. That contradicts absolutism.
-  - ✗ The subjects elect the ministers. – The ministers were chosen by the king, not elected.
-- Solution: The ministers advise but do not decide.
-- Explanation: Whoever advises does not decide. In absolutism the king takes the decision.
+  - ✓ Advice does not bind the king, because the decision lies with him alone. – The diagram shows it: the ministers advise, the king decides.
+  - ✗ The minister made a mistake, because ministers may never object. – Advising was their job. The king listened and then decided himself.
+  - ✗ The king had to follow the minister, because advisers know more than he does. – Nobody could force the king to follow advice.
+  - ✗ The war only counted once the nobility had agreed. – The nobility obeyed the king; it did not vote on him.
+- Solution: Advice does not bind the king, because the decision lies with him alone.
+- Explanation: In the sun diagram ministers have arrows to the king that advise but do not bind.
 - Link: [../?via=tutor#absolutismus-schaubild](../?via=tutor#absolutismus-schaubild)
