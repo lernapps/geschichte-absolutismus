@@ -119,15 +119,37 @@ blocks:
                 en: "Officials worked for the king, even where he never went.",
               }
           - text:
-              { de: "Damit die Untertanen den König wählen konnten", en: "So that the subjects could elect the king" }
-            correct: false
-            info: { de: "Wahlen gab es im Absolutismus nicht.", en: "There were no elections in absolutism." }
-          - text: { de: "Damit der Adel mehr Macht bekam", en: "So that the nobility gained more power" }
+              {
+                de: "Damit er erfuhr, was die Untertanen gern ändern würden",
+                en: "So that he learned what the subjects would like to change",
+              }
             correct: false
             info:
               {
-                de: "Gerade der Adel sollte Macht verlieren. Beamte des Königs ersetzten ihn in vielen Aufgaben.",
-                en: "The nobility was meant to lose power. The king's officials replaced it in many tasks.",
+                de: "Die Meinung der Untertanen sollte nicht zählen. Beamte setzten durch, was der König wollte.",
+                en: "The subjects' opinion was not meant to count. Officials enforced what the king wanted.",
+              }
+          - text:
+              {
+                de: "Damit Streit zwischen Adligen vor Gericht gelöst wurde",
+                en: "So that disputes between nobles were settled in court",
+              }
+            correct: false
+            info:
+              {
+                de: "Das war nur ein Teil ihrer Arbeit, nicht der wichtigste Grund.",
+                en: "That was only part of their work, not the main reason.",
+              }
+          - text:
+              {
+                de: "Damit der Adel mehr Macht in den Provinzen bekam",
+                en: "So that the nobility gained more power in the provinces",
+              }
+            correct: false
+            info:
+              {
+                de: "Beamte ersetzten den Adel in vielen Aufgaben.",
+                en: "Officials replaced the nobility in many tasks.",
               }
         explanation:
           de: "Beamte machen aus dem Willen des Königs eine Verwaltung, die im ganzen Land arbeitet."
@@ -188,23 +210,63 @@ blocks:
               right: { de: "Auch im Frieden bereit sein", en: "Be ready even in peacetime" },
             }
         distractors:
-          - { de: "Den König wählen", en: "Elect the king" }
+          - { de: "Gesetze beschließen", en: "Pass laws" }
         explanation:
           de: "Die drei gehören zusammen: Steuern bezahlen Beamte und Heer, Beamte ziehen Steuern ein."
           en: "The three belong together: taxes pay officials and army, officials collect taxes."
-      - type: ordering
+      - type: single-choice
         id: staat-geld
         text:
-          de: "Bringe den Weg des Geldes in die richtige Reihenfolge, der Anfang zuerst."
-          en: "Put the path of the money in the right order, the start first."
-        items:
-          - { de: "Die Untertanen zahlen Steuern.", en: "The subjects pay taxes." }
-          - { de: "Beamte ziehen die Steuern ein.", en: "Officials collect the taxes." }
-          - { de: "Der König bezahlt davon das Heer.", en: "The king pays the army with it." }
-          - { de: "Das Heer sichert die Macht des Königs.", en: "The army secures the king's power." }
+          de: "Ein stehendes Heer kostet auch im Frieden viel Geld. Welche Folge hat das für den König?"
+          en: "A standing army costs a lot of money even in peacetime. What follows for the king?"
+        options:
+          - text:
+              {
+                de: "Er braucht dauerhaft sichere Einnahmen und Beamte, die sie einziehen.",
+                en: "He needs permanent, secure income and officials to collect it.",
+              }
+            correct: true
+            info:
+              {
+                de: "Darum hängen Heer, Steuern und Beamte zusammen.",
+                en: "That is why army, taxes and officials belong together.",
+              }
+          - text:
+              {
+                de: "Er kann das Heer im Frieden auflösen und im Krieg neu anwerben.",
+                en: "He can disband the army in peacetime and hire it again in war.",
+              }
+            correct: false
+            info:
+              {
+                de: "So arbeiteten Söldnerheere. Ein stehendes Heer bleibt bestehen.",
+                en: "That is how mercenary armies worked. A standing army stays.",
+              }
+          - text:
+              {
+                de: "Er muss den Adel fragen, wie viel Heer er bezahlen darf.",
+                en: "He must ask the nobility how much army he may pay for.",
+              }
+            correct: false
+            info:
+              {
+                de: "Im Absolutismus entschied der König selbst über sein Heer.",
+                en: "In absolutism the king decided on his army himself.",
+              }
+          - text:
+              {
+                de: "Er kann die Steuern senken, weil das Heer eigenes Geld verdient.",
+                en: "He can cut taxes, because the army earns its own money.",
+              }
+            correct: false
+            info:
+              {
+                de: "Ein Heer im Frieden verdient kein Geld, es kostet.",
+                en: "An army in peacetime earns no money; it costs.",
+              }
         explanation:
-          de: "Das Geld läuft im Kreis: Steuern zahlen das Heer, das Heer sichert die Macht, die wieder Steuern möglich macht."
-          en: "The money runs in a circle: taxes pay the army, the army secures the power, which makes taxes possible."
+          de: "Ein ständiges Heer verlangt ständige Einnahmen. Das trieb den Aufbau der Verwaltung voran."
+          en: "A permanent army demands permanent income. That drove the building of administration."
       - type: true-false
         id: staat-steuern
         text:
@@ -271,19 +333,19 @@ blocks:
               }
             correct: true
             info: { de: "So wurde aus Geld Macht.", en: "That is how money became power." }
-          - text: { de: "Das Volk schenkte ihm freiwillig alles.", en: "The people gave him everything voluntarily." }
+          - text: { de: "Der Adel zahlte die meisten Steuern.", en: "The nobility paid most of the taxes." }
             correct: false
             info:
               {
-                de: "Steuern mussten gezahlt werden. Freiwillig war nichts.",
-                en: "Taxes had to be paid. Nothing was voluntary.",
+                de: "Adel und Geistliche zahlten die Hauptsteuer meist nicht.",
+                en: "Nobles and clergy mostly did not pay the main tax.",
               }
-          - text: { de: "Gott zahlte die Soldaten.", en: "God paid the soldiers." }
+          - text: { de: "Die Soldaten dienten ohne Sold.", en: "The soldiers served without pay." }
             correct: false
             info:
               {
-                de: "Gott war die Begründung der Macht, nicht die Kasse.",
-                en: "God was the justification of power, not the treasury.",
+                de: "Ein stehendes Heer wurde bezahlt, sonst wäre es nicht ständig bereit.",
+                en: "A standing army was paid; otherwise it would not be always ready.",
               }
         explanation:
           de: "Geld kam aus Wirtschaft und Steuern, Leute aus Beamtenschaft und Heer. Beides hing zusammen."

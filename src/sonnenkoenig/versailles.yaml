@@ -109,36 +109,34 @@ blocks:
       - type: matching
         id: versailles-zeichen
         text:
-          de: "Das Bild zeigt sechs Zeichen, jedes mit einer Zahl. Ordne jeder Zahl das richtige Zeichen zu."
-          en: "The picture shows six signs, each with a number. Match each number to the right sign."
-        pairsFrom: material
-        material:
-          - type: labelled-figure
-            image: images/ludwig-xiv-nachzeichnung.svg
-            legend: false
-            alt:
-              de: "Nachzeichnung eines Porträts mit sechs Zahlen. 1 Perücke, 2 Zepter, 3 Mantel, 4 Schwert, 5 Krone, 6 Schuhe."
-              en: "Tracing of a portrait with six numbers. 1 wig, 2 sceptre, 3 cloak, 4 sword, 5 crown, 6 shoes."
-            caption:
-              de: "Nachzeichnung nach Rigaud, 1701."
-              en: "Tracing after Rigaud, 1701."
-            source:
-              {
-                de: "eigene Nachzeichnung nach Hyacinthe Rigaud (1701)",
-                en: "own tracing after Hyacinthe Rigaud (1701)",
-              }
-            licence: CC-BY-4.0
-            author: Oliver Jägle
-            labels:
-              - { marker: "1", x: 50, y: 12, text: { de: Perücke, en: Wig } }
-              - { marker: "2", x: 69, y: 30, text: { de: Zepter, en: Sceptre } }
-              - { marker: "3", x: 30, y: 52, text: { de: Mantel, en: Cloak } }
-              - { marker: "4", x: 33, y: 64, text: { de: Schwert, en: Sword } }
-              - { marker: "5", x: 81, y: 80, text: { de: Krone, en: Crown } }
-              - { marker: "6", x: 50, y: 92, text: { de: Schuhe, en: Shoes } }
+          de: "Ordne jedem Zeichen auf Ludwigs Porträt zu, was es nach der Deutung des Bildes ausdrücken soll."
+          en: "Match each sign on Louis's portrait to what, by the reading of the picture, it is meant to express."
+        pairs:
+          - {
+              left: { de: "Krone auf dem Kissen neben ihm", en: "Crown on the cushion next to him" },
+              right: { de: "Er ist König, auch ohne sie zu tragen", en: "He is king even without wearing it" },
+            }
+          - {
+              left: { de: "Mantel mit goldenen Lilien", en: "Cloak with golden lilies" },
+              right: { de: "Er gehört zur Königsfamilie der Bourbonen", en: "He belongs to the Bourbon royal family" },
+            }
+          - {
+              left: { de: "Schwert an der Hüfte", en: "Sword at his hip" },
+              right: { de: "Er schützt sein Land und hat Würde", en: "He protects his country and has dignity" },
+            }
+          - {
+              left: { de: "Rote Absätze und weiße Strümpfe", en: "Red heels and white stockings" },
+              right:
+                {
+                  de: "Er trägt die Mode der vornehmen Hofgesellschaft",
+                  en: "He wears the fashion of fine court society",
+                },
+            }
+        distractors:
+          - { de: "Er ist im Krieg verwundet worden", en: "He was wounded in war" }
         explanation:
-          de: "Jedes Zeichen sagt etwas über Macht: Zepter und Krone für die Herrschaft, das Schwert für den Schutz, der Mantel für die Familie."
-          en: "Every sign says something about power: sceptre and crown for rule, the sword for protection, the cloak for the family."
+          de: "Jedes Zeichen sagt etwas über seine Stellung. Es sind Deutungen: Der Maler wollte den König würdevoll zeigen."
+          en: "Every sign says something about his position. These are readings: the painter wanted to show the king as dignified."
   - type: section
     id: erklaerung
     title: { de: Das Schloss und der Hof, en: The palace and the court }
@@ -316,22 +314,55 @@ blocks:
         explanation:
           de: "Der Hof war ein Mittel der Macht: Nähe und Abhängigkeit statt Gewalt."
           en: "The court was a tool of power: closeness and dependence instead of force."
-      - type: ordering
+      - type: single-choice
         id: versailles-tag
         text:
-          de: "So verlief ein Tag des Königs in groben Zügen, vereinfacht. Bringe die Teile in die richtige Reihenfolge, der Morgen zuerst."
-          en: "This is roughly how a day of the king went, simplified. Put the parts in the right order, the morning first."
-        items:
-          - { de: "Der König steht auf, Adlige sehen zu.", en: "The king gets up, nobles watch." }
-          - { de: "Er geht zum Gottesdienst (zur Messe).", en: "He attends mass." }
-          - { de: "Er arbeitet mit den Ministern.", en: "He works with the ministers." }
-          - {
-              de: "Am Abend gibt es Feste und Spiele am Hof.",
-              en: "In the evening there are parties and games at court.",
-            }
+          de: "Adlige durften zusehen, wenn der König aufstand. Warum war das für den König nützlich?"
+          en: "Nobles were allowed to watch when the king got up. Why was that useful for the king?"
+        options:
+          - text:
+              {
+                de: "Wer zusehen durfte, zeigte seine Nähe zum König und blieb von dessen Gunst abhängig.",
+                en: "Whoever could watch showed closeness to the king and stayed dependent on his favour.",
+              }
+            correct: true
+            info: { de: "Der König verteilte diese Ehre selbst.", en: "The king handed out this honour himself." }
+          - text:
+              {
+                de: "Die Adligen halfen dem König bei den Aufgaben im Land.",
+                en: "The nobles helped the king with the tasks in the country.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das taten Minister und Beamte. Beim Aufstehen ging es um Ehre.",
+                en: "Ministers and officials did that. Getting up was about honour.",
+              }
+          - text:
+              {
+                de: "Die Adligen konnten so den König gemeinsam kontrollieren.",
+                en: "This way the nobles could control the king together.",
+              }
+            correct: false
+            info:
+              {
+                de: "Kontrolle gab es im Absolutismus nicht. Das Zusehen war eine Gunst, kein Recht.",
+                en: "There was no control in absolutism. Watching was a favour, not a right.",
+              }
+          - text:
+              {
+                de: "Der König wollte alle Untertanen in Versailles zeigen, wie er lebte.",
+                en: "The king wanted to show all subjects at Versailles how he lived.",
+              }
+            correct: false
+            info:
+              {
+                de: "Zusehen durfte nur ein kleiner Kreis ausgewählter Adliger.",
+                en: "Only a small circle of chosen nobles could watch.",
+              }
         explanation:
-          de: "Auch die Arbeit mit den Ministern war Teil der Inszenierung: Der Tag des Königs war ein Schauspiel mit festen Regeln."
-          en: "Even the work with the ministers was part of the show: the king's day was a play with fixed rules."
+          de: "Eine Ehre, die der König verteilt, bindet den Adel an ihn. Nähe ersetzt Gewalt."
+          en: "An honour the king hands out binds the nobility to him. Closeness replaces force."
       - type: true-false
         id: versailles-quelle
         text:
@@ -344,27 +375,53 @@ blocks:
       - type: single-choice
         id: versailles-plan
         text:
-          de: "Im Plan von Versailles laufen alle Straßen auf das Schloss zu. Was soll das ausdrücken?"
-          en: "In the plan of Versailles all roads run towards the palace. What does that express?"
+          de: "Im Plan laufen drei Straßen der Stadt auf das Schloss zu. Wie kann man das deuten?"
+          en: "In the plan three roads of the town run towards the palace. How can you read that?"
         options:
-          - text: { de: "Alles richtet sich nach dem König.", en: "Everything is centred on the king." }
+          - text:
+              {
+                de: "Die Anlage richtet alles auf den König aus, wie Strahlen auf eine Mitte.",
+                en: "The layout centres everything on the king, like rays on a middle.",
+              }
             correct: true
             info:
               {
-                de: "Wie bei der Sonne laufen die Strahlen auf eine Mitte zu.",
-                en: "As with the sun, rays meet at a centre.",
+                de: "Das ist eine Deutung. Sie passt zur Sonne als Zeichen des Königs.",
+                en: "This is a reading. It fits the sun as the king's emblem.",
               }
-          - text: { de: "Die Stadt war schlecht geplant.", en: "The town was badly planned." }
+          - text:
+              {
+                de: "Die Stadt und das Schloss sollten gleich wichtig wirken.",
+                en: "The town and the palace were meant to look equally important.",
+              }
             correct: false
             info:
               {
-                de: "Die Anlage war genau geplant, und zwar mit Absicht.",
-                en: "The layout was carefully planned, on purpose.",
+                de: "Das Schloss steht am Ende der Straßen, die Stadt tritt zurück.",
+                en: "The palace stands at the end of the roads; the town steps back.",
               }
-          - text: { de: "Der Verkehr sollte gut fließen.", en: "Traffic was meant to flow well." }
+          - text:
+              {
+                de: "Die Straßen sollten Soldaten schnelle Wege zum Schloss geben.",
+                en: "The roads were meant to give soldiers quick routes to the palace.",
+              }
             correct: false
             info:
-              { de: "Der Zweck war die Wirkung, nicht der Verkehr.", en: "The purpose was the effect, not traffic." }
+              {
+                de: "Dafür gibt es keinen Beleg. Der Plan wirkt durch seine Form.",
+                en: "There is no evidence for that. The plan works through its shape.",
+              }
+          - text:
+              {
+                de: "Die Straßen waren einfach Reste älterer Wege ohne Plan.",
+                en: "The roads were simply remains of older paths without a plan.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Anlage wurde genau geplant, auch wenn manche Wege älter waren.",
+                en: "The layout was carefully planned, even if some paths were older.",
+              }
         explanation:
-          de: "Die Anlage zeigt in Stein dasselbe wie das Porträt: Der König ist die Mitte."
-          en: "The layout shows in stone what the portrait shows: the king is the centre."
+          de: "Der Plan wirkt wie das Porträt: Er zeigt, dass der König die Mitte sein soll."
+          en: "The plan works like the portrait: it shows that the king is meant to be the centre."

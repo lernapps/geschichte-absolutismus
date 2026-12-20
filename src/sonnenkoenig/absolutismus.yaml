@@ -70,33 +70,56 @@ blocks:
       - type: single-choice
         id: absolutismus-quelle
         text:
-          de: "Wer darf nach Ludwigs Satz prüfen, was ein König tut?"
-          en: "According to Louis's sentence, who may examine what a king does?"
+          de: "Ludwig schreibt, nur Gott dürfe einen König prüfen. Was folgt daraus für einen Adligen, der eine Entscheidung des Königs falsch findet?"
+          en: "Louis writes that only God may examine a king. What follows for a noble who thinks a decision of the king is wrong?"
         options:
-          - text: { de: "Nur Gott", en: "God alone" }
+          - text:
+              {
+                de: "Nach dieser Sicht darf er sie nicht rechtlich angreifen, denn der König muss sich nur vor Gott verantworten.",
+                en: "By this view he may not challenge it legally, because the king answers only to God.",
+              }
             correct: true
             info:
               {
-                de: "So steht es im Satz: „Nur er allein darf prüfen“. Er meint Gott.",
-                en: "That is what the sentence says: “He alone may examine”. He means God.",
+                de: "Wer nur Gott Rechenschaft schuldet, kann von Menschen nicht überprüft werden.",
+                en: "Whoever answers only to God cannot be checked by humans.",
               }
-          - text: { de: "Die Adligen am Hof", en: "The nobles at court" }
+          - text:
+              {
+                de: "Nach dieser Sicht kann er den König vor einem Gericht verklagen, weil Gesetze für alle gelten.",
+                en: "By this view he can sue the king in court, because laws apply to everyone.",
+              }
             correct: false
             info:
               {
-                de: "Der Satz nennt keine Adligen. Gerade sie sollten dem König gehorchen.",
-                en: "The sentence names no nobles. They were supposed to obey the king.",
+                de: "Dann würde ein Gericht den König prüfen. Genau das schließt der Satz aus.",
+                en: "Then a court would examine the king. That is exactly what the sentence rules out.",
               }
-          - text: { de: "Das Volk durch eine Wahl", en: "The people in an election" }
+          - text:
+              {
+                de: "Nach dieser Sicht kann er mit den anderen Adligen abstimmen, weil der Adel mitherrscht.",
+                en: "By this view he can vote with the other nobles, because the nobility co-rules.",
+              }
             correct: false
             info:
               {
-                de: "Eine Wahl kommt im Satz nicht vor. Das Volk hatte dabei keine Stimme.",
-                en: "An election does not appear in the sentence. The people had no say.",
+                de: "Der Satz kennt keine Mitherrschaft des Adels. Das wäre eine Aristokratie.",
+                en: "The sentence knows no co-rule by the nobility. That would be an aristocracy.",
+              }
+          - text:
+              {
+                de: "Nach dieser Sicht muss der König das Volk fragen, weil er in dessen Namen handelt.",
+                en: "By this view the king must ask the people, because he acts in their name.",
+              }
+            correct: false
+            info:
+              {
+                de: "Der König beruft sich auf Gott, nicht auf das Volk.",
+                en: "The king refers to God, not to the people.",
               }
         explanation:
-          de: "Der König sagt: Kein Mensch darf ihn prüfen. Das ist der Kern der Idee, um die es auf dieser Seite geht."
-          en: "The king says that no human may examine him. That is the heart of the idea this page is about."
+          de: "Wer nur Gott verantwortlich ist, kann von keinem Menschen kontrolliert werden. Daraus folgt: Widerspruch ist kein Recht."
+          en: "Whoever is answerable only to God cannot be controlled by any human. It follows that objecting is not a right."
   - type: section
     id: erklaerung
     title: { de: Was ist Absolutismus?, en: What is absolutism? }
@@ -256,51 +279,56 @@ blocks:
         explanation:
           de: "Ein absoluter Herrscher entscheidet allein und wird nicht kontrolliert. Er beruft sich auf Gott."
           en: "An absolute ruler decides alone and is not controlled. He refers to God."
-      - type: ordering
-        id: absolutismus-befehlsweg
-        text:
-          de: "Der König will etwas im Land ändern. Bringe den Weg des Befehls in die richtige Reihenfolge, der Anfang zuerst."
-          en: "The king wants to change something in the country. Put the path of the order in the right order, the start first."
-        items:
-          - { de: "Der König entscheidet.", en: "The king decides." }
-          - { de: "Ein Minister gibt den Befehl weiter.", en: "A minister passes on the order." }
-          - { de: "Ein Beamter führt ihn im Land aus.", en: "An official carries it out in the country." }
-          - { de: "Die Untertanen gehorchen.", en: "The subjects obey." }
-        explanation:
-          de: "Im Absolutismus gehen Befehle von oben nach unten. Der Weg endet bei den Untertanen, sie sind nicht gefragt."
-          en: "In absolutism orders go from the top down. The path ends with the subjects; nobody asks them."
       - type: single-choice
         id: absolutismus-schaubild
         text:
-          de: "Im Sonnenschaubild stehen Minister und Untertanen anders zum König. Was ist richtig?"
-          en: "In the sun diagram, ministers and subjects stand differently towards the king. What is right?"
-        material:
-          - type: text
-            text:
-              de: "Die Minister beraten den König. Die Untertanen gehorchen dem König und zahlen Steuern an ihn."
-              en: "The ministers advise the king. The subjects obey the king and pay taxes to him."
+          de: "Ein Minister rät dem König von einem Krieg ab. Der König führt ihn trotzdem. Was zeigt das über den Absolutismus?"
+          en: "A minister advises the king against a war. The king fights it anyway. What does this show about absolutism?"
         options:
-          - text: { de: "Die Minister beraten, entscheiden aber nicht.", en: "The ministers advise but do not decide." }
+          - text:
+              {
+                de: "Ein Rat bindet den König nicht, denn die Entscheidung liegt allein bei ihm.",
+                en: "Advice does not bind the king, because the decision lies with him alone.",
+              }
             correct: true
             info:
               {
-                de: "Die Entscheidung bleibt beim König. Er ernennt die Minister und kann sie ersetzen.",
-                en: "The decision stays with the king. He appoints the ministers and can replace them.",
+                de: "Das zeigt das Schaubild: Die Minister beraten, der König entscheidet.",
+                en: "The diagram shows it: the ministers advise, the king decides.",
               }
-          - text: { de: "Die Minister entscheiden gegen den König.", en: "The ministers decide against the king." }
+          - text:
+              {
+                de: "Der Minister hat einen Fehler gemacht, weil Minister nie widersprechen dürfen.",
+                en: "The minister made a mistake, because ministers may never object.",
+              }
             correct: false
             info:
               {
-                de: "Dann wäre der König nicht der Herrscher. Das widerspricht dem Absolutismus.",
-                en: "Then the king would not be the ruler. That contradicts absolutism.",
+                de: "Raten war ihre Aufgabe. Der König hörte sie an und entschied dann selbst.",
+                en: "Advising was their job. The king listened and then decided himself.",
               }
-          - text: { de: "Die Untertanen wählen die Minister.", en: "The subjects elect the ministers." }
+          - text:
+              {
+                de: "Der König musste dem Minister folgen, weil Berater mehr wissen als er.",
+                en: "The king had to follow the minister, because advisers know more than he does.",
+              }
             correct: false
             info:
               {
-                de: "Die Minister wurden vom König ausgewählt, nicht gewählt.",
-                en: "The ministers were chosen by the king, not elected.",
+                de: "Niemand konnte den König zwingen, einem Rat zu folgen.",
+                en: "Nobody could force the king to follow advice.",
+              }
+          - text:
+              {
+                de: "Der Krieg galt erst, wenn der Adel zugestimmt hatte.",
+                en: "The war only counted once the nobility had agreed.",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Adel gehorchte dem König, er stimmte nicht über ihn ab.",
+                en: "The nobility obeyed the king; it did not vote on him.",
               }
         explanation:
-          de: "Wer berät, entscheidet nicht. Im Absolutismus fällt der König die Entscheidung."
-          en: "Whoever advises does not decide. In absolutism the king takes the decision."
+          de: "Im Sonnenschaubild haben Minister Pfeile zum König, die ihn beraten, aber nicht binden."
+          en: "In the sun diagram ministers have arrows to the king that advise but do not bind."

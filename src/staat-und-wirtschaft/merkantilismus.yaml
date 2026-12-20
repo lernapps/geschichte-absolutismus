@@ -237,26 +237,55 @@ blocks:
     id: uebung
     title: { de: Übung, en: Practice }
     blocks:
-      - type: ordering
+      - type: single-choice
         id: merkantilismus-kreislauf
         text:
-          de: "Bringe den Kreislauf des Merkantilismus in die richtige Reihenfolge, der Anfang zuerst."
-          en: "Put the mercantilist cycle in the right order, the start first."
-        items:
-          - {
-              de: "Rohstoffe aus dem Land gehen an die Manufakturen.",
-              en: "Raw materials from the country go to the manufactories.",
-            }
-          - { de: "Die Manufakturen stellen Waren her.", en: "The manufactories make goods." }
-          - { de: "Händler verkaufen die Waren ins Ausland.", en: "Traders sell the goods abroad." }
-          - {
-              de: "Geld und Zölle fließen in die Kasse des Königs.",
-              en: "Money and duties flow into the king's treasury.",
-            }
-          - { de: "Der König fördert damit neue Manufakturen.", en: "The king uses it to support new manufactories." }
+          de: "Colbert erhöht den Zoll auf englisches Tuch. Was erwartet er davon?"
+          en: "Colbert raises the duty on English cloth. What does he expect from it?"
+        options:
+          - text:
+              {
+                de: "Französisches Tuch wird billiger als englisches, die Manufakturen verkaufen mehr.",
+                en: "French cloth becomes cheaper than English cloth, and the manufactories sell more.",
+              }
+            correct: true
+            info:
+              {
+                de: "Mehr Verkauf im Land heißt mehr Geld im Land und in der Kasse.",
+                en: "More sales at home means more money in the country and in the treasury.",
+              }
+          - text:
+              {
+                de: "Mehr englisches Tuch wird gekauft, weil es dann teurer und vornehmer ist.",
+                en: "More English cloth is bought, because it is then dearer and finer.",
+              }
+            correct: false
+            info:
+              {
+                de: "Teurere Waren werden meist weniger gekauft, besonders wenn es eine Alternative gibt.",
+                en: "Dearer goods are usually bought less, especially if there is an alternative.",
+              }
+          - text:
+              {
+                de: "Die Händler behalten den Zoll, der Staat hat nichts davon.",
+                en: "The traders keep the duty, the state gets nothing from it.",
+              }
+            correct: false
+            info: { de: "Zölle gehen an den Staat. Das war ein Ziel.", en: "Duties go to the state. That was one aim." }
+          - text:
+              {
+                de: "Die Manufakturen brauchen weniger Rohstoffe aus dem eigenen Land.",
+                en: "The manufactories need fewer raw materials from the home country.",
+              }
+            correct: false
+            info:
+              {
+                de: "Verkaufen sie mehr, brauchen sie eher mehr Rohstoffe.",
+                en: "If they sell more, they need more raw materials, if anything.",
+              }
         explanation:
-          de: "Der Kreislauf schließt sich: Aus Geld werden neue Werkstätten, daraus wieder Waren und Geld."
-          en: "The cycle closes: money becomes new workshops, these make goods and money again."
+          de: "Zölle schützen die eigene Wirtschaft und bringen dem Staat Geld."
+          en: "Duties protect the home economy and bring the state money."
       - type: matching
         id: merkantilismus-ziele
         text:
@@ -280,7 +309,7 @@ blocks:
               right: { de: "Geld aus dem Ausland ins Land holen", en: "Bring money in from abroad" },
             }
         distractors:
-          - { de: "Die Untertanen sollen mehr Freizeit haben", en: "The subjects should have more free time" }
+          - { de: "Die Untertanen sollen weniger Steuern zahlen", en: "The subjects should pay fewer taxes" }
         explanation:
           de: "Jede Maßnahme dient dem einen Ziel: mehr Geld im Land und in der Kasse des Königs."
           en: "Every measure serves one aim: more money in the country and in the king's treasury."
@@ -313,19 +342,24 @@ blocks:
                 de: "So wurden fremde Waren teurer und eigene verkauften sich besser.",
                 en: "That made foreign goods dearer and home goods sold better.",
               }
-          - text: { de: "Er schaffte alle Zölle ab.", en: "He abolished all duties." }
+          - text:
+              { de: "Er ließ den Staat alle Waren selbst verkaufen.", en: "He had the state sell all goods itself." }
             correct: false
             info:
               {
-                de: "Das wäre freier Handel. Der Merkantilismus wollte das Gegenteil.",
-                en: "That would be free trade. Mercantilism wanted the opposite.",
+                de: "Der Staat lenkte den Handel, verkaufte aber nicht selbst. Das taten Händler.",
+                en: "The state steered trade but did not sell itself. Traders did that.",
               }
-          - text: { de: "Er verbot den Verkauf ins Ausland.", en: "He banned selling abroad." }
+          - text:
+              {
+                de: "Er senkte die Steuern der Bauern, damit sie mehr kaufen.",
+                en: "He cut the peasants' taxes so that they would buy more.",
+              }
             correct: false
             info:
               {
-                de: "Der Verkauf ins Ausland brachte Geld. Er wurde gefördert.",
-                en: "Selling abroad brought money. It was supported.",
+                de: "Der Staat brauchte Einnahmen und senkte Steuern nicht. Ziel war Geld von außen.",
+                en: "The state needed income and did not cut taxes. The aim was money from abroad.",
               }
         explanation:
           de: "Colbert lenkte die Wirtschaft: fördern, was Geld bringt, und schützen vor fremden Waren."

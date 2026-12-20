@@ -238,18 +238,37 @@ blocks:
       - type: single-choice
         id: fuersten-grenze
         text:
-          de: "Wer begrenzte in vielen deutschen Ländern die Macht des Fürsten, wenn es um Steuern ging?"
-          en: "Who limited the prince's power over taxes in many German territories?"
+          de: "Ein Fürst will eine neue Steuer einführen. Was musste er in vielen deutschen Ländern tun?"
+          en: "A prince wants to introduce a new tax. What did he have to do in many German territories?"
         options:
-          - text: { de: "Die Landstände", en: "The estates" }
+          - text: { de: "Die Landstände um Zustimmung bitten", en: "Ask the estates for their consent" }
             correct: true
-            info: { de: "Sie bewilligten Steuern und redeten mit.", en: "They approved taxes and had a say." }
-          - text: { de: "Alle Bürger durch eine Wahl", en: "All citizens by an election" }
+            info:
+              {
+                de: "Die Landstände bewilligten Steuern und redeten mit.",
+                en: "The estates approved taxes and had a say.",
+              }
+          - text:
+              {
+                de: "Den Kaiser bitten, die Steuer selbst einzuziehen",
+                en: "Ask the emperor to collect the tax himself",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Kaiser begrenzte die Fürsten, zog aber keine Steuern für sie ein.",
+                en: "The emperor limited the princes but did not collect taxes for them.",
+              }
+          - text: { de: "Die Bürger in einer Wahl abstimmen lassen", en: "Let the citizens vote in an election" }
             correct: false
             info: { de: "Wahlen für alle gab es noch nicht.", en: "There were no elections for everyone yet." }
-          - text: { de: "Die Soldaten des Fürsten", en: "The prince's soldiers" }
+          - text: { de: "Die Steuer erst ein Jahr lang erproben", en: "Try the tax out for a year first" }
             correct: false
-            info: { de: "Die Soldaten gehorchten dem Fürsten.", en: "The soldiers obeyed the prince." }
+            info:
+              {
+                de: "Eine Probezeit war keine Regel. Es ging um Zustimmung.",
+                en: "A trial period was not a rule. It was about consent.",
+              }
         explanation:
           de: "Die Landstände waren eine Grenze, die in Frankreich viel schwächer war."
           en: "The estates were a limit that was much weaker in France."
