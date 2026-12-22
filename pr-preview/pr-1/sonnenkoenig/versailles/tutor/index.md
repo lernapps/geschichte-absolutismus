@@ -66,6 +66,8 @@ Quellenkärtchen zum Gemälde:
 - Warum? | Es sollte den König als würdevollen, mächtigen Herrscher zeigen.
 - Überrest oder Tradition? | Tradition (absichtlich gemacht, nicht zufällig erhalten): Es wurde so gemalt, wie der König gesehen werden wollte.
 
+Das Bild zeigt also einen feierlichen Auftritt. Es sagt, wie der König wirken wollte, aber wenig über seinen Alltag oder darüber, was andere dachten und taten.
+
 - Aufgabe `versailles-zeichen` (unten)
 
 ### Das Schloss und der Hof
@@ -78,9 +80,11 @@ Quellenkärtchen zum Gemälde:
 
 **Was wollten die Adligen?** Sie wollten Ansehen, Ehren und Ämter. Die verteilte der König, und er bestimmte, wer ihm nah sein durfte. Wer etwas erreichen wollte, suchte deshalb seine Nähe. So wurden die Adligen vom König abhängig: Ohne seine Gunst (sein Wohlwollen) bekamen sie weder Ehren noch Ämter. Genau das wollte der König.
 
-**Regeln am Hof.** Strenge Regeln, die **Etikette**, ordneten den Tag. Adlige durften zum Beispiel zusehen, wenn der König aufstand. Das galt als große Ehre.
+**Regeln am Hof.** Strenge Regeln, die **Etikette**, ordneten den Tag. Ausgewählte Adlige durften zum Beispiel zusehen, wenn der König aufstand. Wer das durfte, bestimmte er selbst. Deshalb galt es als große Ehre.
 
-Wie sind Schloss, Garten und Stadt angeordnet? Das zeigt der Plan.
+**Ehre statt Arbeit.** Die Adligen am Hof hatten vor allem Ehrenaufgaben. Für die Arbeit im Land, zum Beispiel für das Einziehen der Steuern, hatte der König Minister und Beamte (Menschen, die für den Staat arbeiten).
+
+Wie sind Schloss, Garten und Stadt angeordnet? Das zeigt der Plan. Ein Plan zeigt Gebäude und Wege, aber nicht, wie Menschen zueinander standen.
 
 Bild: Historischer Kupferstichplan von Versailles. 1 Das Schloss in der Mitte, 2 breite Straßen der Stadt, die rechts auf das Schloss zulaufen, 3 der Garten mit gerader Mittelachse links vom Schloss, 4 der kreuzförmige Kanal im Garten, 5 die Stadt Versailles rechts unten. Bildunterschrift: Plan von Versailles von Jean Delagrive, 1746 (Kupferstich, gemeinfrei). Die Straßen der Stadt laufen auf das Schloss zu, dahinter beginnt die Gartenachse. Man kann das als Strahlen der Sonne deuten. Beschriftungen: 1 Schloss, 2 Straßen der Stadt laufen auf das Schloss zu, 3 Garten mit gerader Mittelachse, 4 Kreuzförmiger Kanal, 5 Stadt Versailles
 
@@ -90,7 +94,7 @@ Bild: Historischer Kupferstichplan von Versailles. 1 Das Schloss in der Mitte, 2
 
 ### Das Sonnenschaubild wächst
 
-Wie hängt der Hof mit dem König zusammen? Das zeigt das Schaubild. Du kennst die Sonne schon von der Seite über den Absolutismus.
+Wie hängt der Hof mit dem König zusammen? Lies es an den Pfeilen im Schaubild ab.
 
 Jetzt steht statt „Adel“ der Hof im Schaubild, denn viele Adlige lebten in Versailles. Der Hof gehorcht dem König, und der König kontrolliert ihn.
 

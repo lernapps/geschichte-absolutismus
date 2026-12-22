@@ -70,7 +70,7 @@ Bild: Kolorierter Kupferstich: Von einem Turm in der Mitte gehen fächerförmig 
 
 **Trotzdem waren sie weniger mächtig als der französische König.** Über ihnen stand der **Kaiser** des Heiligen Römischen Reiches. So hieß das Reich, zu dem die deutschen Länder gehörten.
 
-**Außerdem mussten viele Fürsten ihre Landstände fragen.** Die **Landstände** vertraten den Adel, die Kirche und die Städte eines Landes. Neue Steuern mussten die Menschen dieses Landes bezahlen. Deshalb wollten die Landstände mitbestimmen, und der Fürst brauchte ihre Zustimmung.
+**Außerdem mussten viele Fürsten ihre Landstände fragen.** Die **Landstände** vertraten den Adel, die Kirche und die Städte eines Landes. Neue Steuern mussten die Menschen dieses Landes bezahlen. Deshalb wollten die Landstände mitbestimmen, und der Fürst brauchte ihre Zustimmung. Wahlen, bei denen alle abstimmen, gab es damals nicht.
 
 **Der Preis.** Schlösser und Feste kosteten sehr viel Geld. Manche Fürsten machten deshalb hohe Schulden.
 

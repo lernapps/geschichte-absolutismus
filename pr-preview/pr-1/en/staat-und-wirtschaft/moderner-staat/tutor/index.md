@@ -55,8 +55,6 @@ Who helped the king to use his power? The sun shows it. The officials and the ar
 
 Interactive: Diagram: The king appoints the officials and pays the army. The officials supervise the subjects. The army and the nobility obey the king. Subjects and economy pay taxes to the king.
 
-- Exercise `staat-einstieg` (below)
-
 ### Officials, taxes, army
 
 **Officials carry out the orders.** **Officials** work for the state and are paid for it. In France the king sent officials into the provinces, the parts of the country. They collected taxes, administered justice and kept order.
@@ -76,6 +74,8 @@ Interactive: Diagram: The king appoints the officials and pays the army. The off
 - **Standing army**: An army of soldiers who are paid by the state even in peacetime.
 
 ### Practice
+
+- Exercise `staat-einstieg` (below)
 
 - Exercise `staat-aufgaben` (below)
 

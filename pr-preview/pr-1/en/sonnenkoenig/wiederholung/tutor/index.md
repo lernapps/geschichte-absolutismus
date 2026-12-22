@@ -55,6 +55,8 @@ In a **democracy** (rule by the people) citizens have a say.
 
 Louis XIV was a monarch: he ruled as king of France. He wanted to decide everything alone. This way of ruling is called **absolutism**.
 
-When was that? The timeline shows the age of absolutism. Louis was king from 1643 to 1715.
+When was that? The **timeline** shows it. It runs from left (earlier) to right (today). The coloured fields are great ages. The sign ≈ means that prehistory is strongly shortened.
 
-Interactive: Timeline: Absolutism lies in modern times, from about 1650 to 1789. Before it come the Frankish Empire (800) and the Reformation (1517).
+The dark bar below marks the age of absolutism. There is nothing to click, you just read it. Louis was king from 1643 to 1715.
+
+Interactive: Timeline: Absolutism lies in modern times, from about 1650 to 1789.

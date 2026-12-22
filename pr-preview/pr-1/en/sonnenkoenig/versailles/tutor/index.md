@@ -66,6 +66,8 @@ Source card for the painting:
 - Why? | It was to show the king as a dignified, powerful ruler.
 - Unintentional or intentional? | Intentional: it was painted like this on purpose.
 
+So the picture shows a ceremonial appearance. It tells how the king wanted to seem, but little about his daily life or what others thought and did.
+
 - Exercise `versailles-zeichen` (below)
 
 ### The palace and the court
@@ -78,9 +80,11 @@ Source card for the painting:
 
 **What did the nobles want?** They wanted respect, honours and offices. The king handed these out, and he decided who could be close to him. So anyone who wanted to get ahead tried to be near him. So the nobles became dependent on the king: without his favour (goodwill) they got neither honours nor offices. That is exactly what the king wanted.
 
-**Rules at court.** Strict rules, the **etiquette**, organised the day. Nobles could, for example, watch when the king got up. That counted as a great honour.
+**Rules at court.** Strict rules, the **etiquette**, organised the day. Chosen nobles could, for example, watch when the king got up. He decided himself who could. So it counted as a great honour.
 
-How are the palace, garden and town arranged? The plan shows you.
+**Honour instead of work.** The nobles at court mainly had tasks of honour. For the work in the country, such as collecting taxes, the king had ministers and officials (people who work for the state).
+
+How are the palace, garden and town arranged? The plan shows you. A plan shows buildings and roads, but not how people stood to each other.
 
 Picture: Historical engraved plan of Versailles. 1 The palace in the middle, 2 broad roads of the town running towards the palace on the right, 3 the garden with a straight central axis to the left of the palace, 4 the cross-shaped canal in the garden, 5 the town of Versailles at the bottom right. Caption: Plan of Versailles by Jean Delagrive, 1746 (engraving, public domain). The roads of the town run towards the palace, and the garden axis begins behind it. You can read this as the rays of the sun. Labels: 1 Palace, 2 Roads of the town run towards the palace, 3 Garden with a straight central axis, 4 Cross-shaped canal, 5 Town of Versailles
 
@@ -90,7 +94,7 @@ Picture: Historical engraved plan of Versailles. 1 The palace in the middle, 2 b
 
 ### The sun diagram grows
 
-How are the court and the king connected? The diagram shows this. You know the sun from the page about absolutism.
+How are the court and the king connected? Read it from the arrows in the diagram.
 
 The diagram now shows the court instead of "nobility", because many nobles lived at Versailles. The court obeys the king, and the king controls it.
 

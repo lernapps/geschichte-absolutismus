@@ -51,11 +51,9 @@ Explain how the state steered the economy under mercantilism to become rich and 
 
 The king wanted to be powerful. That is why he built palaces and fought wars. Both cost a great deal of money.
 
-When was this? The timeline shows it.
+When was this? Read from the timeline when Colbert became finance minister (the minister for the state's money). The bar shows the years in which Louis governed himself. The close-up below enlarges them, and the 1 stands for the event in the list.
 
 Interactive: Timeline: Louis XIV rules himself from 1661 to 1715. In 1665 Colbert becomes finance minister.
-
-- Exercise `merkantilismus-einstieg` (below)
 
 ### The mercantilist cycle
 
@@ -63,11 +61,11 @@ Interactive: Timeline: Louis XIV rules himself from 1661 to 1715. In 1665 Colber
 
 **The state steps in itself.** To do this, it helped in three ways:
 
-- It supported **manufactories**. These are large workshops where many people make goods. So there were more goods to sell.
+- It supported **manufactories**. These are large workshops where many people make goods. So there were more goods to sell. Traders sold them, not the state.
 - It charged high **customs duties** on foreign goods. A customs duty is a fee paid at the border. This made foreign goods dearer, and people were more likely to buy home goods.
 - It helped **exports**, the sale of its own goods abroad. So money came into the country from outside.
 
-**From the country to the treasury.** Money in the country does not yet belong to the king. But when workshops and traders earn well, they can pay more tax. The king also receives the duties. So his treasury fills up.
+**From the country to the treasury.** Money in the country does not yet belong to the king. But when workshops and traders earn well, they can pay more tax. The king also receives the duties. So his treasury fills up. The state did not cut taxes, because the king needed the money.
 
 Which way does the money go? The picture shows it. The list below explains the numbers.
 
@@ -83,9 +81,11 @@ Picture: Five boxes in a circle with arrows. 1 raw materials, arrow to 2 manufac
 
 Who steers the economy, and what does the king get from it? The sun diagram answers this. It has a new ray: the economy. Colbert steers it for the king, and duties and taxes come from it.
 
-Interactive: Diagram: The king appoints Colbert. Colbert steers the economy. The economy brings in taxes and duties for the king. The nobility and the subjects obey the king.
+Interactive: Diagram: The king appoints Colbert. Colbert steers the economy. The economy pays taxes to the king. The nobility and the subjects obey the king.
 
 ### Practice
+
+- Exercise `merkantilismus-einstieg` (below)
 
 - Exercise `merkantilismus-kreislauf` (below)
 

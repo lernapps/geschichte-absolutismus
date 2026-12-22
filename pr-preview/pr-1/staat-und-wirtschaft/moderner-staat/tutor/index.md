@@ -55,8 +55,6 @@ Wer half dem König, seine Macht auszuüben? Das zeigt die Sonne. Neu sind die B
 
 Interaktiv: Schaubild: Der König ernennt die Beamten und bezahlt das Heer. Die Beamten überwachen die Untertanen. Das Heer und der Adel gehorchen dem König. Untertanen und Wirtschaft zahlen Steuern an den König.
 
-- Aufgabe `staat-einstieg` (unten)
-
 ### Beamte, Steuern, Heer
 
 **Beamte führen die Befehle aus.** **Beamte** arbeiten für den Staat und werden dafür bezahlt. In Frankreich schickte der König Beamte in die Provinzen, also in die Teile des Landes. Sie zogen Steuern ein, sprachen Recht und sorgten für Ordnung.
@@ -76,6 +74,8 @@ Interaktiv: Schaubild: Der König ernennt die Beamten und bezahlt das Heer. Die 
 - **Stehendes Heer**: Ein Heer aus Soldaten, die auch in Friedenszeiten vom Staat bezahlt werden.
 
 ### Übung
+
+- Aufgabe `staat-einstieg` (unten)
 
 - Aufgabe `staat-aufgaben` (unten)
 

@@ -68,6 +68,8 @@ Source card for Louis's sentence:
 - Why? | The son was to learn how a king thinks and rules.
 - Unintentional or intentional? | Intentional: written on purpose for later readers
 
+Louis's sentence stands for an idea called the **divine right of kings**: God put the king there. So the king answers only to God and to no human being, not to a judge, the church or the people.
+
 - Exercise `absolutismus-quelle` (below)
 
 ### What is absolutism?
@@ -84,19 +86,21 @@ Source card for Louis's sentence:
 
 - **Divine right of kings**: The belief that God put the king on the throne and that only God may judge him.
 
-- Exercise `absolutismus-zitat` (below)
-
 **Remember: Remember**
 
 People often say that Louis XIV said "I am the state." There is **no reliable evidence** for this. The sentence is a story told later.
+
+- Exercise `absolutismus-zitat` (below)
 
 ### The sun diagram begins
 
 Louis chose the sun as his emblem: everything was to revolve around him. That is why he was later called the "Sun King".
 
-Who dealt with the king, and how? The diagram shows this.
+Who dealt with the king, and how? The **diagram** shows this. The king is in the middle, because everything was to revolve around him. The other boxes are around him. The colour and border of a box show what it is; the key below names the kinds.
 
-Why did the others go along? The king chose the **ministers** himself. The **nobility** hoped for honours and offices from the king. The **subjects** (everyone the king ruled, for example townspeople and peasants) had to obey and pay taxes. Many also believed that God had put the king there.
+Each arrow is also written below as a sentence. On a wide screen you see the arrows and the sun, on a phone the boxes stand one below the other. There is nothing to click, you just read.
+
+Why did the others go along? The king chose the **ministers** himself. They could advise him, but only he could decide. The **nobility** hoped for honours and offices from the king. The **subjects** (everyone the king ruled, for example townspeople and peasants) had to obey and pay taxes. Many also believed that God had put the king there.
 
 Interactive: Diagram: Louis XIV stands in the middle. He appoints the ministers, who advise him. The nobility and the subjects obey him. The subjects pay taxes to the king.
 

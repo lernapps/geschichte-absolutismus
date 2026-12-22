@@ -70,7 +70,7 @@ Picture: Coloured engraving: avenues fan out from a central tower into a forest;
 
 **Even so, they were less powerful than the French king.** Above them stood the **emperor** of the Holy Roman Empire. That was the name of the empire the German territories belonged to.
 
-**Many princes also had to ask their estates.** The **estates** represented the nobility, the church and the towns of a territory. The people of that territory had to pay any new tax. So the estates wanted a say, and the prince needed their consent.
+**Many princes also had to ask their estates.** The **estates** represented the nobility, the church and the towns of a territory. The people of that territory had to pay any new tax. So the estates wanted a say, and the prince needed their consent. There were no elections in which everyone voted.
 
 **The price.** Palaces and festivities cost a great deal of money. So some princes ran into heavy debts.
 

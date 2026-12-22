@@ -51,11 +51,9 @@ Erklären, wie der Staat im Merkantilismus die Wirtschaft lenkte, um reich und m
 
 Der König wollte mächtig sein. Deshalb baute er Schlösser und führte Kriege. Beides kostete sehr viel Geld.
 
-Wann war das? Der Zeitstrahl zeigt es.
+Wann war das? Lies am Zeitstrahl ab, wann Colbert Finanzminister (Minister für das Geld des Staates) wurde. Der Balken zeigt die Jahre, in denen Ludwig selbst regierte. Der Ausschnitt darunter vergrößert sie, und die 1 steht für das Ereignis in der Liste.
 
 Interaktiv: Zeitstrahl: Ludwig XIV. regiert selbst von 1661 bis 1715. 1665 wird Colbert Finanzminister.
-
-- Aufgabe `merkantilismus-einstieg` (unten)
 
 ### Der Kreislauf des Merkantilismus
 
@@ -63,11 +61,11 @@ Interaktiv: Zeitstrahl: Ludwig XIV. regiert selbst von 1661 bis 1715. 1665 wird 
 
 **Der Staat greift selbst ein.** Dafür half er auf drei Wegen:
 
-- Er förderte **Manufakturen**. Das sind große Werkstätten, in denen viele Menschen Waren herstellen. So gab es mehr Waren zu verkaufen.
+- Er förderte **Manufakturen**. Das sind große Werkstätten, in denen viele Menschen Waren herstellen. So gab es mehr Waren zu verkaufen. Die Händler verkauften sie, nicht der Staat.
 - Er erhob hohe **Zölle** auf Waren aus dem Ausland. Ein Zoll ist eine Abgabe an der Grenze. Fremde Waren wurden dadurch teurer, und die Leute kauften eher die eigenen.
 - Er half beim **Export**, also beim Verkauf eigener Waren ins Ausland. So kam Geld von außen ins Land.
 
-**Vom Land in die Kasse.** Geld im Land gehört noch nicht dem König. Aber wenn Werkstätten und Händler gut verdienen, können sie mehr Steuern zahlen. Außerdem bekommt der König den Zoll. So füllt sich seine Kasse.
+**Vom Land in die Kasse.** Geld im Land gehört noch nicht dem König. Aber wenn Werkstätten und Händler gut verdienen, können sie mehr Steuern zahlen. Außerdem bekommt der König den Zoll. So füllt sich seine Kasse. Die Steuern senkte der Staat nicht, denn der König brauchte das Geld.
 
 Welchen Weg nimmt das Geld? Das zeigt das Bild. Die Liste darunter erklärt die Zahlen.
 
@@ -83,9 +81,11 @@ Bild: Fünf Kästen im Kreis mit Pfeilen. 1 Rohstoffe, Pfeil zu 2 Manufakturen, 
 
 Wer lenkt die Wirtschaft, und was bekommt der König von ihr? Darauf antwortet das Schaubild mit der Sonne. Sie hat einen neuen Strahl: die Wirtschaft. Colbert lenkt sie im Auftrag des Königs, und von ihr kommen Zölle und Steuern.
 
-Interaktiv: Schaubild: Der König ernennt Colbert. Colbert lenkt die Wirtschaft. Die Wirtschaft bringt Steuern und Zölle für den König. Adel und Untertanen gehorchen dem König.
+Interaktiv: Schaubild: Der König ernennt Colbert. Colbert lenkt die Wirtschaft. Die Wirtschaft zahlt Steuern an den König. Adel und Untertanen gehorchen dem König.
 
 ### Übung
+
+- Aufgabe `merkantilismus-einstieg` (unten)
 
 - Aufgabe `merkantilismus-kreislauf` (unten)
 

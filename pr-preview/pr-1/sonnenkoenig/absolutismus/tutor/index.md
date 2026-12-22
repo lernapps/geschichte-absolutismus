@@ -68,6 +68,8 @@ Quellenkärtchen zu Ludwigs Satz:
 - Warum? | Der Sohn sollte lernen, wie ein König denkt und regiert.
 - Überrest oder Tradition? | Tradition (absichtlich für spätere Leser geschrieben, nicht zufällig erhalten)
 
+Ludwigs Satz steht für eine Idee, die **Gottesgnadentum** heißt: Gott hat den König eingesetzt. Deshalb schuldet der König nur Gott Rechenschaft und keinem Menschen, auch keinem Richter und nicht der Kirche oder dem Volk.
+
 - Aufgabe `absolutismus-quelle` (unten)
 
 ### Was ist Absolutismus?
@@ -84,19 +86,21 @@ Quellenkärtchen zu Ludwigs Satz:
 
 - **Gottesgnadentum**: Der Glaube, dass Gott den König eingesetzt hat und nur Gott ihn richten darf.
 
-- Aufgabe `absolutismus-zitat` (unten)
-
 **Merke: Merke**
 
 Von Ludwig XIV. heißt es oft, er habe gesagt: „Der Staat bin ich.“ Dafür gibt es **keinen sicheren Beleg**. Der Satz ist eine spätere Erzählung.
+
+- Aufgabe `absolutismus-zitat` (unten)
 
 ### Das Sonnenschaubild beginnt
 
 Ludwig wählte die Sonne als Zeichen: Alles sollte sich um ihn drehen. Deshalb nannte man ihn später „Sonnenkönig“.
 
-Wer hatte mit dem König zu tun, und wie? Das zeigt das Schaubild.
+Wer hatte mit dem König zu tun, und wie? Das zeigt das **Schaubild**. Der König steht in der Mitte, weil sich alles um ihn drehen sollte. Die anderen Kästen sind um ihn herum. Farbe und Rand eines Kastens zeigen, was er ist; die Zeichenerklärung darunter nennt die Arten.
 
-Warum machten die anderen mit? Die **Minister** wählte der König selbst aus. Der **Adel** hoffte auf Ehren und Ämter vom König. Die **Untertanen** (alle, über die der König herrschte, zum Beispiel Bürger und Bauern) mussten gehorchen und Steuern zahlen. Viele glaubten auch, dass Gott den König eingesetzt hatte.
+Jeder Pfeil steht unten auch als Satz. Auf einem breiten Bildschirm siehst du die Pfeile und die Sonne, auf dem Handy stehen die Kästen untereinander. Anklicken musst du nichts, du liest nur.
+
+Warum machten die anderen mit? Die **Minister** wählte der König selbst aus. Sie durften ihn beraten, aber entscheiden durfte nur er. Der **Adel** hoffte auf Ehren und Ämter vom König. Die **Untertanen** (alle, über die der König herrschte, zum Beispiel Bürger und Bauern) mussten gehorchen und Steuern zahlen. Viele glaubten auch, dass Gott den König eingesetzt hatte.
 
 Interaktiv: Schaubild: Ludwig XIV. steht in der Mitte. Er ernennt die Minister, die ihn beraten. Der Adel und die Untertanen gehorchen ihm. Die Untertanen zahlen Steuern an den König.
 

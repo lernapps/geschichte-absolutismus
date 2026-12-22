@@ -55,6 +55,8 @@ In einer **Demokratie** (Herrschaft des Volkes) bestimmen die Bürger mit.
 
 Ludwig XIV. war ein Monarch: Er herrschte als König von Frankreich. Er wollte dabei ganz allein bestimmen. Diese Art zu herrschen heißt **Absolutismus**.
 
-Wann war das? Der Zeitstrahl zeigt die Zeit des Absolutismus. Ludwig war von 1643 bis 1715 König.
+Wann war das? Das zeigt der **Zeitstrahl**. Er läuft von links (früher) nach rechts (heute). Die farbigen Felder sind große Zeitalter. Das Zeichen ≈ heißt: Die Urgeschichte ist stark verkürzt.
 
-Interaktiv: Zeitstrahl: Der Absolutismus liegt in der Neuzeit, von etwa 1650 bis 1789. Davor liegen das Frankenreich (800) und die Reformation (1517).
+Der dunkle Balken darunter markiert die Zeit des Absolutismus. Anklicken kannst du nichts, du liest nur ab. Ludwig war von 1643 bis 1715 König.
+
+Interaktiv: Zeitstrahl: Der Absolutismus liegt in der Neuzeit, von etwa 1650 bis 1789.
