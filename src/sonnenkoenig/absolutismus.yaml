@@ -6,6 +6,9 @@ description:
   de: Erklären, was Absolutismus bedeutet, am Beispiel Ludwigs XIV. von Frankreich.
   en: Explain what absolutism means, using the example of Louis XIV of France.
 competencies: [absolutismus]
+scope:
+  de: "Ludwig XIV. trug die französische Krone von 1643 bis 1715. Weil er anfangs ein Kind war, führte bis 1661 ein Minister die Regierung. Absolutismus heißt: Der Herrscher will frei von Gesetzen anderer und von Kontrolle sein, er gibt Gesetze, lässt sie ausführen und richtet. Ohne Adel und Beamte ging es dennoch nicht. Gottesgnadentum: Der König sieht sich von Gott eingesetzt und nur ihm Rechenschaft schuldig; das hält er in einer Denkschrift für seinen Sohn fest (um 1666, von Sekretären aufgeschrieben, eine Tradition). Der Ausspruch „Der Staat bin ich“ ist nicht sicher belegt. Im Sonnenschaubild steht der König in der Mitte: Er ernennt Minister, die nur raten; Adel und Untertanen gehorchen; die Untertanen zahlen Steuern. Der Adel hofft auf Ehren und Ämter."
+  en: 'Louis XIV wore the French crown from 1643 to 1715. As he was a child at first, a minister ran the government until 1661. Absolutism means: the ruler wants to be free from other people''s laws and from control; he makes laws, has them carried out and judges. Even so he could not manage without the nobility and officials. Divine right of kings: the king sees himself as put there by God and answerable only to God; he had this recorded in a memoir for his son (about 1666, written down by secretaries, an intentional source). The saying "I am the state" is not reliably recorded. In the sun diagram the king is in the middle: he appoints ministers, who only advise; nobility and subjects obey; the subjects pay taxes. The nobility hopes for honours and offices.'
 blocks:
   - type: section
     id: einstieg
@@ -14,13 +17,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Das kannst du nach dieser Seite:** erklären, was Absolutismus bedeutet. Du baust auch den Anfang eines Schaubilds: der König als Sonne.
+            **Das kannst du nach dieser Seite:** erklären, was Absolutismus bedeutet.
 
-            Ludwig XIV. war von 1643 bis 1715 König von Frankreich. Mit fünf Jahren wurde er König, bis 1661 regierte ein Minister für ihn. Für seinen Sohn ließ er von Sekretären aufschreiben, wie er seine Aufgabe sah. Hier steht ein Satz daraus, sinngemäß übersetzt.
+            Ludwig XIV. war von 1643 bis 1715 König von Frankreich. Er wurde schon mit fünf Jahren König. Deshalb regierte zuerst ein Minister (ein oberster Helfer) für ihn.
+
+            Ab 1661 regierte Ludwig selbst. Sein Sohn sollte später wissen, wie ein König regiert. Deshalb ließ Ludwig seine Gedanken dazu von Sekretären (Schreibern) aufschreiben. Ein Satz daraus zeigt, wie Ludwig sich selbst sah.
           en: |
-            **After this page you can** explain what absolutism means. You also start a diagram: the king as a sun.
+            **After this page you can** explain what absolutism means.
 
-            Louis XIV was king of France from 1643 to 1715. For his son he had secretaries write down how he saw his job. Here is one sentence from it, translated by meaning.
+            Louis XIV was king of France from 1643 to 1715. He became king when he was only five. So at first a minister (a chief helper) governed for him.
+
+            From 1661 Louis governed himself. His son was to know later how a king rules. So Louis had secretaries (writers) write down his thoughts about this. One sentence shows how Louis saw himself.
       - type: quote
         text:
           de: "Gott hat den Menschen Könige gegeben. Gott wollte, dass man sie wie seine Stellvertreter (Vertreter an seiner Stelle) achtet. Nur Gott allein darf prüfen, wie sie sich verhalten."
@@ -39,6 +46,16 @@ blocks:
             en: "own translation of the French text, by meaning",
           }
         licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wer hat diesen Satz aufgeschrieben, für wen und warum? Das zeigt das Quellenkärtchen.
+
+            Die letzte Zeile unterscheidet zwei Arten von Quellen. Eine **Tradition** wurde absichtlich gemacht, damit andere etwas erfahren. Ein **Überrest** ist zufällig erhalten, zum Beispiel ein alter Einkaufszettel.
+          en: |
+            Who had this sentence written down, for whom and why? The source card shows you.
+
+            The last row tells two kinds of source apart. An **intentional** source was made so that others would learn something. An **unintentional** source has survived by chance, for example an old shopping list.
       - type: table
         caption: { de: Quellenkärtchen zu Ludwigs Satz, en: Source card for Louis's sentence }
         header:
@@ -70,56 +87,40 @@ blocks:
       - type: single-choice
         id: absolutismus-quelle
         text:
-          de: "Ludwig schreibt, nur Gott dürfe einen König prüfen. Was folgt daraus für einen Adligen, der eine Entscheidung des Königs falsch findet?"
-          en: "Louis writes that only God may examine a king. What follows for a noble who thinks a decision of the king is wrong?"
+          de: "Ein Gericht will ein neues Gesetz König Ludwigs XIV. ablehnen. Was würde der König nach seiner Idee vom Gottesgnadentum antworten?"
+          en: "A court wants to reject a new law of King Louis XIV. What would the king answer, according to the divine right of kings?"
         options:
           - text:
-              {
-                de: "Nach dieser Sicht darf er sie nicht rechtlich angreifen, denn der König muss sich nur vor Gott verantworten.",
-                en: "By this view he may not challenge it legally, because the king answers only to God.",
-              }
+              de: "„Gott hat mich eingesetzt, aber Richter dürfen in seinem Namen über mich urteilen.“"
+              en: '"God put me here, but judges may judge me in his name."'
+            correct: false
+            info:
+              de: "Ludwig schreibt, dass Gott allein prüfen darf. Er gibt dieses Recht nicht an Richter weiter."
+              en: "Louis writes that God alone may examine. He does not pass this right on to judges."
+          - text:
+              de: "„Gott hat mich eingesetzt, deshalb muss die Kirche jedes meiner Gesetze erlauben.“"
+              en: '"God put me here, so the church must allow every one of my laws."'
+            correct: false
+            info:
+              de: "Auch die Kirche soll den König nach diesem Satz nicht prüfen."
+              en: "By this sentence the church is not to examine the king either."
+          - text:
+              de: "„Gott hat mich eingesetzt, deshalb dürfen Menschen mein Handeln nicht prüfen.“"
+              en: '"God put me here, so people may not examine what I do."'
             correct: true
             info:
-              {
-                de: "Wer nur Gott Rechenschaft schuldet, kann von Menschen nicht überprüft werden.",
-                en: "Whoever answers only to God cannot be checked by humans.",
-              }
+              de: "Wer nur Gott Rechenschaft schuldet, den darf auch kein Gericht überprüfen."
+              en: "No court may check someone who answers only to God."
           - text:
-              {
-                de: "Nach dieser Sicht kann er den König vor einem Gericht verklagen, weil Gesetze für alle gelten.",
-                en: "By this view he can sue the king in court, because laws apply to everyone.",
-              }
+              de: "„Gott hat mich eingesetzt, damit ich tue, was das Volk für richtig hält.“"
+              en: '"God put me here to do what the people think is right."'
             correct: false
             info:
-              {
-                de: "Dann würde ein Gericht den König prüfen. Genau das schließt der Satz aus.",
-                en: "Then a court would examine the king. That is exactly what the sentence rules out.",
-              }
-          - text:
-              {
-                de: "Nach dieser Sicht kann er mit den anderen Adligen abstimmen, weil der Adel mitherrscht.",
-                en: "By this view he can vote with the other nobles, because the nobility co-rules.",
-              }
-            correct: false
-            info:
-              {
-                de: "Der Satz kennt keine Mitherrschaft des Adels. Das wäre eine Aristokratie.",
-                en: "The sentence knows no co-rule by the nobility. That would be an aristocracy.",
-              }
-          - text:
-              {
-                de: "Nach dieser Sicht muss der König das Volk fragen, weil er in dessen Namen handelt.",
-                en: "By this view the king must ask the people, because he acts in their name.",
-              }
-            correct: false
-            info:
-              {
-                de: "Der König beruft sich auf Gott, nicht auf das Volk.",
-                en: "The king refers to God, not to the people.",
-              }
+              de: "Der König beruft sich auf Gott, nicht auf das Volk."
+              en: "The king refers to God, not to the people."
         explanation:
-          de: "Wer nur Gott verantwortlich ist, kann von keinem Menschen kontrolliert werden. Daraus folgt: Widerspruch ist kein Recht."
-          en: "Whoever is answerable only to God cannot be controlled by any human. It follows that objecting is not a right."
+          de: "Nach dem Gottesgnadentum hat Gott den König eingesetzt. Deshalb sah sich Ludwig nur Gott gegenüber verantwortlich."
+          en: "According to the divine right of kings, God put the king on the throne. So Louis saw himself as answerable to God alone."
   - type: section
     id: erklaerung
     title: { de: Was ist Absolutismus?, en: What is absolutism? }
@@ -127,18 +128,26 @@ blocks:
       - type: text
         text:
           de: |
-            In einer **Monarchie** herrscht ein König. Im Absolutismus ist der Herrscher dazu **kaum an Gesetze und Kontrolle gebunden**: Das Wort kommt vom lateinischen „absolutus“, losgelöst. Der König macht die Gesetze, er führt sie aus und er richtet. Nach dem Anspruch darf ihn niemand im Land kontrollieren. In der Praxis brauchte der König aber Adel und Beamte.
+            **Wer herrscht?** In einer **Monarchie** herrscht ein König. Im **Absolutismus** ist dieser Herrscher außerdem kaum an Gesetze und Kontrolle gebunden. Deshalb heißt es auch so: Das lateinische Wort „absolutus“ bedeutet „losgelöst“.
 
-            Die Könige begründeten das mit ihrem Glauben: Gott selbst hat sie eingesetzt. Das nennt man **Gottesgnadentum**. Wer dem König widersprach, widersprach nach dieser Idee auch Gott.
+            **Was durfte der König?** Er machte die Gesetze, er ließ sie ausführen und er war der oberste Richter. Niemand im Land sollte ihn kontrollieren.
+
+            **Konnte er wirklich alles allein?** Nein. Ein einzelner Mensch kann kein großes Land verwalten. Deshalb brauchte der König den **Adel** (die vornehmen Familien mit Vorrechten) und **Beamte** (Menschen, die für den Staat arbeiten).
+
+            **Womit begründeten die Könige ihre Macht?** Mit ihrem Glauben: Gott selbst habe sie eingesetzt. Das nennt man **Gottesgnadentum**. Wer dem König widersprach, widersprach nach dieser Idee auch Gott.
           en: |
-            In a **monarchy** a king rules. In **absolutism** the ruler is also **hardly bound by laws or control**. The word comes from the Latin “absolutus”, free from. The king makes the laws, carries them out and judges. By his claim nobody in the country may control him. In practice the king still needed the nobility and officials.
+            **Who rules?** In a **monarchy** a king rules. In **absolutism** this ruler is also hardly bound by laws or control. That is where the name comes from: the Latin word "absolutus" means "free from".
 
-            Kings explained this with their faith: God himself put them there. This is called **divine right of kings**. Anyone who contradicted the king contradicted God as well, said this idea.
+            **What could the king do?** He made the laws, had them carried out and was the highest judge. Nobody in the country was supposed to control him.
+
+            **Could he really do everything alone?** No. One person cannot run a large country. So the king needed the **nobility** (the high-ranking families with privileges) and **officials** (people who work for the state).
+
+            **How did kings justify their power?** With their faith: God himself had put them there, they said. This is called the **divine right of kings**. By this idea, anyone who contradicted the king contradicted God as well.
       - type: definition
         term: { de: Absolutismus, en: Absolutism }
         explanation:
-          de: Eine Herrschaftsform, in der ein Herrscher die ganze Macht hat und von niemandem kontrolliert wird. Sie war in Europa im 17. und 18. Jahrhundert verbreitet.
-          en: A form of government in which one ruler has all the power and nobody controls him. It was common in Europe in the 17th and 18th centuries.
+          de: Eine Herrschaftsform, in der ein Herrscher die ganze Macht beansprucht und sich von niemandem kontrollieren lassen will. Sie war in Europa im 17. und 18. Jahrhundert verbreitet.
+          en: A form of government in which one ruler claims all the power and wants nobody to control him. It was common in Europe in the 17th and 18th centuries.
       - type: definition
         term: { de: Gottesgnadentum, en: Divine right of kings }
         explanation:
@@ -147,27 +156,37 @@ blocks:
       - type: true-false
         id: absolutismus-zitat
         text:
-          de: "Es ist sicher belegt, dass Ludwig XIV. gesagt hat: „Der Staat bin ich.“"
-          en: "It is certain that Louis XIV said: “I am the state.”"
+          de: "Der Satz „Der Staat bin ich“ ist nicht sicher belegt. Also gibt es keine Quelle dafür, dass König Ludwig XIV. allein bestimmen wollte."
+          en: "The saying “I am the state” is not reliably recorded. So there is no source showing that King Louis XIV wanted to decide alone."
         answer: false
         explanation:
-          de: "Der Satz ist nicht sicher belegt. Er wurde später erzählt. Eine echte Quelle ist dagegen Ludwigs Denkschrift."
-          en: "The sentence is not reliably recorded. It was told later. Louis's own memoir, on the other hand, is a real source."
+          de: "Es gibt eine echte Quelle: Ludwigs Denkschrift für seinen Sohn. Dort steht, dass nur Gott einen König prüfen darf."
+          en: "There is a real source: Louis's memoir for his son. It says that only God may examine a king."
       - type: note
         title: { de: Merke, en: Remember }
         blocks:
           - type: text
             text:
-              de: "Von Ludwig XIV. heißt es oft: „Der Staat bin ich.“ Dafür gibt es **keinen sicheren Beleg**. Der Satz ist eine spätere Erzählung. Er passt zur Idee, ist aber keine Quelle."
-              en: "People often say that Louis XIV said “I am the state.” There is **no reliable evidence** for this. The sentence is a story told later. It fits the idea, but it is not a source."
+              de: "Von Ludwig XIV. heißt es oft, er habe gesagt: „Der Staat bin ich.“ Dafür gibt es **keinen sicheren Beleg**. Der Satz ist eine spätere Erzählung."
+              en: 'People often say that Louis XIV said "I am the state." There is **no reliable evidence** for this. The sentence is a story told later.'
   - type: section
     id: schaubild
     title: { de: Das Sonnenschaubild beginnt, en: The sun diagram begins }
     blocks:
       - type: text
         text:
-          de: "Ludwig XIV. wählte die Sonne als sein Zeichen, später nannte man ihn „Sonnenkönig“: Alles dreht sich um ihn wie um die Sonne. Das Schaubild zeigt ihn in der Mitte. Die Strahlen zeigen, wer mit ihm zu tun hat. Lies zuerst die Sätze unter dem Bild, sie sagen, was jeder Pfeil bedeutet."
-          en: "Louis XIV chose the sun as his emblem and was later called the “Sun King”: everything turns around him like around the sun. The diagram shows him in the middle. The rays show who deals with him. First read the sentences under the picture; they say what each arrow means."
+          de: |
+            Ludwig wählte die Sonne als Zeichen: Alles sollte sich um ihn drehen. Deshalb nannte man ihn später „Sonnenkönig“.
+
+            Wer hatte mit dem König zu tun, und wie? Das zeigt das Schaubild.
+
+            Warum machten die anderen mit? Die **Minister** wählte der König selbst aus. Der **Adel** hoffte auf Ehren und Ämter vom König. Die **Untertanen** (alle, über die der König herrschte, zum Beispiel Bürger und Bauern) mussten gehorchen und Steuern zahlen. Viele glaubten auch, dass Gott den König eingesetzt hatte.
+          en: |
+            Louis chose the sun as his emblem: everything was to revolve around him. That is why he was later called the "Sun King".
+
+            Who dealt with the king, and how? The diagram shows this.
+
+            Why did the others go along? The king chose the **ministers** himself. The **nobility** hoped for honours and offices from the king. The **subjects** (everyone the king ruled, for example townspeople and peasants) had to obey and pay taxes. Many also believed that God had put the king there.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -198,7 +217,7 @@ blocks:
                 art: versammlung,
                 platz: links,
                 name: { de: Adel, en: Nobility },
-                zeile: { de: reiche Familien, en: rich families },
+                zeile: { de: vornehme Familien, en: high-ranking families },
                 satzVon: { de: "Der Adel", en: "The nobility" },
                 satzNach: { de: "den Adel", en: "the nobility" },
                 satzDat: { de: "dem Adel", en: "the nobility" },
@@ -251,84 +270,71 @@ blocks:
           de: "Welche Aussagen passen zum Absolutismus? Wähle alle richtigen."
           en: "Which statements fit absolutism? Choose all that are right."
         options:
-          - text: { de: "Der König macht die Gesetze selbst.", en: "The king makes the laws himself." }
-            correct: true
-            info:
-              {
-                de: "Ja: Der Herrscher ist nicht an Gesetze anderer gebunden.",
-                en: "Yes: the ruler is not bound by laws made by others.",
-              }
           - text:
-              { de: "Der König glaubt, Gott hat ihn eingesetzt.", en: "The king believes God put him on the throne." }
+              de: "Der König macht Gesetze, aber unabhängige Richter haben das letzte Wort."
+              en: "The king makes laws, but independent judges have the last word."
+            correct: false
+            info:
+              de: "Dann könnten Richter den König kontrollieren. Das will er gerade nicht."
+              en: "Then judges could control the king. That is exactly what he does not want."
+          - text:
+              de: "Der König macht Gesetze und ist selbst der oberste Richter."
+              en: "The king makes laws and is the highest judge himself."
             correct: true
-            info: { de: "Ja, das ist das Gottesgnadentum.", en: "Yes, that is the divine right of kings." }
-          - text: { de: "Das Volk wählt den König.", en: "The people elect the king." }
+            info:
+              de: "Ja: Gesetze und Gericht liegen beim König."
+              en: "Yes: laws and courts are in the king's hands."
+          - text:
+              de: "Der König regiert allein und braucht deshalb weder Adel noch Beamte."
+              en: "The king rules alone, so he needs neither nobles nor officials."
             correct: false
             info:
-              {
-                de: "Der König war König durch seine Familie, nicht durch eine Wahl.",
-                en: "The king was king through his family, not through an election.",
-              }
-          - text: { de: "Ein Parlament kontrolliert den König.", en: "A parliament controls the king." }
-            correct: false
+              de: "Ein einzelner Mensch kann kein großes Land verwalten."
+              en: "One person cannot run a large country."
+          - text:
+              de: "Der König will allein bestimmen und braucht trotzdem Adel und Beamte."
+              en: "The king wants to decide alone but still needs nobles and officials."
+            correct: true
             info:
-              {
-                de: "Gerade das gibt es im Absolutismus nicht.",
-                en: "That is exactly what does not exist in absolutism.",
-              }
+              de: "Ja: Er entscheidet, aber andere helfen, sein Land zu verwalten."
+              en: "Yes: he decides, but others help to run his country."
         explanation:
-          de: "Ein absoluter Herrscher entscheidet allein und wird nicht kontrolliert. Er beruft sich auf Gott."
-          en: "An absolute ruler decides alone and is not controlled. He refers to God."
+          de: "Ein absoluter Herrscher will allein entscheiden und nicht kontrolliert werden. Für die Verwaltung braucht er trotzdem andere."
+          en: "An absolute ruler wants to decide alone and not be controlled. He still needs others to run the country."
       - type: single-choice
         id: absolutismus-schaubild
         text:
-          de: "Ein Minister rät dem König von einem Krieg ab. Der König führt ihn trotzdem. Was zeigt das über den Absolutismus?"
-          en: "A minister advises the king against a war. The king fights it anyway. What does this show about absolutism?"
+          de: "Ein Minister rät König Ludwig XIV. von einem Krieg ab. Der König führt den Krieg trotzdem. Was zeigt das über den Absolutismus?"
+          en: "A minister advises King Louis XIV against a war. The king fights the war anyway. What does this show about absolutism?"
         options:
           - text:
-              {
-                de: "Ein Rat bindet den König nicht, denn die Entscheidung liegt allein bei ihm.",
-                en: "Advice does not bind the king, because the decision lies with him alone.",
-              }
+              de: "Der Minister hat einen Fehler gemacht, weil Minister dem König nie widersprechen dürfen."
+              en: "The minister made a mistake, because ministers may never disagree with the king."
+            correct: false
+            info:
+              de: "Raten war die Aufgabe der Minister. Der König hörte sie an und entschied dann selbst."
+              en: "Advising was the ministers' job. The king listened and then decided himself."
+          - text:
+              de: "Ein Rat bindet den König nicht, denn die Entscheidung liegt allein bei ihm."
+              en: "Advice does not bind the king, because the decision lies with him alone."
             correct: true
             info:
-              {
-                de: "Das zeigt das Schaubild: Die Minister beraten, der König entscheidet.",
-                en: "The diagram shows it: the ministers advise, the king decides.",
-              }
+              de: "Die Minister durften raten, aber nicht entscheiden."
+              en: "Ministers were allowed to advise, but not to decide."
           - text:
-              {
-                de: "Der Minister hat einen Fehler gemacht, weil Minister nie widersprechen dürfen.",
-                en: "The minister made a mistake, because ministers may never object.",
-              }
+              de: "Der König musste dem Minister eigentlich folgen, weil Berater mehr wissen als er."
+              en: "The king should really have followed the minister, because advisers know more than he does."
             correct: false
             info:
-              {
-                de: "Raten war ihre Aufgabe. Der König hörte sie an und entschied dann selbst.",
-                en: "Advising was their job. The king listened and then decided himself.",
-              }
+              de: "Niemand konnte den König zwingen, einem Rat zu folgen."
+              en: "Nobody could force the king to follow advice."
           - text:
-              {
-                de: "Der König musste dem Minister folgen, weil Berater mehr wissen als er.",
-                en: "The king had to follow the minister, because advisers know more than he does.",
-              }
+              de: "Der Krieg galt erst dann, wenn auch der Adel ihm zugestimmt hatte."
+              en: "The war only counted once the nobility had agreed to it as well."
             correct: false
             info:
-              {
-                de: "Niemand konnte den König zwingen, einem Rat zu folgen.",
-                en: "Nobody could force the king to follow advice.",
-              }
-          - text:
-              {
-                de: "Der Krieg galt erst, wenn der Adel zugestimmt hatte.",
-                en: "The war only counted once the nobility had agreed.",
-              }
-            correct: false
-            info:
-              {
-                de: "Der Adel gehorchte dem König, er stimmte nicht über ihn ab.",
-                en: "The nobility obeyed the king; it did not vote on him.",
-              }
+              de: "Der Adel gehorchte dem König. Er stimmte nicht über dessen Entscheidungen ab."
+              en: "The nobility obeyed the king. It did not vote on his decisions."
         explanation:
-          de: "Im Sonnenschaubild haben Minister Pfeile zum König, die ihn beraten, aber nicht binden."
-          en: "In the sun diagram ministers have arrows to the king that advise but do not bind."
+          de: "Die Minister berieten den König. Entscheiden durfte aber nur der König selbst. Deshalb zeigt im Schaubild der Pfeil der Minister nur einen Rat und keinen Befehl."
+          en: "The ministers advised the king. But only the king himself could decide. That is why the ministers' arrow in the diagram shows advice, not an order."

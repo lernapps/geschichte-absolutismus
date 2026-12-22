@@ -50,6 +50,15 @@ Lernlandkarte; Fachliteratur zu Ludwig XIV., Colbert, Versailles; Quellenauszüg
 
 1. Kompetenz aus der Karte wählen. 2. `src/<kapitel>/chapter.yaml` anlegen, Seiten in `pages`, Kapitel in `src/app.yaml` unter `chapters`. 3. Seite nach dem Muster einer vorhandenen schreiben (Ziel, Material, Übung), beide Sprachen. 4. Neue Strahlen im Schaubild ergänzen. 5. `npx vp check --fix`, `npx --no -- lernapps check`, commit.
 
+## Language and open tasks
+
+- German after Wolf Schneider, English alike: one idea per paragraph, links spelled out (weil, deshalb, trotzdem),
+  the motives of king, nobles, townspeople and peasants. A sentence before each table or diagram says which question
+  it answers. "Darstellung" only next to a source.
+- Each chapter ends with an `open-task` on the situation and motives of the groups, with a model answer. `scope` in
+  `app.yaml` and on every page.
+- Choice options are not shuffled: put the correct one at changing positions.
+
 ## Rules learned from mistakes
 
 - Jede Rückmeldung sagt, warum, und verrät die Lösung nicht. Keine Zahl in den Optionen von `ordering`.

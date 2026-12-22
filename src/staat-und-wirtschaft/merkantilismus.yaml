@@ -6,6 +6,8 @@ description:
   de: Erklären, wie der Staat im Merkantilismus die Wirtschaft lenkte, um reich und mächtig zu werden.
   en: Explain how the state steered the economy under mercantilism to become rich and powerful.
 competencies: [merkantilismus]
+scope: |
+  Die Seite erklärt den Merkantilismus. Ludwig XIV. brauchte viel Geld, weil er Schlösser baute und Kriege führte. Sein Finanzminister Colbert war überzeugt, dass ein Staat mächtig wird, wenn viel Geld ins Land fließt. Deshalb lenkte der Staat die Wirtschaft: Er förderte Manufakturen, also große Werkstätten, er erhob hohe Zölle auf Waren aus dem Ausland, damit die eigenen Waren sich besser verkauften, und er half beim Verkauf ins Ausland (Export). Das Land sollte mehr verkaufen als kaufen. Zölle und Steuern füllten die Kasse des Königs, und damit förderte der Staat neue Manufakturen. Der Handel war also nicht frei.
 blocks:
   - type: section
     id: einstieg
@@ -16,11 +18,19 @@ blocks:
           de: |
             **Leitfrage: Woher nahm ein König das Geld und die Leute für seine Macht?**
 
-            **Das kannst du nach dieser Seite:** erklären, wie der Staat die Wirtschaft lenkte, um reich zu werden. Der König baute Schlösser und führte Kriege. Das kostete sehr viel Geld.
+            **Das kannst du nach dieser Seite:** erklären, wie der Staat die Wirtschaft lenkte, um reich zu werden.
+
+            Der König wollte mächtig sein. Deshalb baute er Schlösser und führte Kriege. Beides kostete sehr viel Geld.
+
+            Wann war das? Der Zeitstrahl zeigt es.
           en: |
             **Key question: Where did a king get the money and the people for his power?**
 
-            **After this page you can** explain how the state steered the economy to become rich. The king built palaces and fought wars. That cost a great deal of money.
+            **After this page you can** explain how the state steered the economy to become rich.
+
+            The king wanted to be powerful. That is why he built palaces and fought wars. Both cost a great deal of money.
+
+            When was this? The timeline shows it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -31,6 +41,7 @@ blocks:
           ereignisse:
             - { name: { de: Colbert wird Finanzminister, en: Colbert becomes finance minister }, jahr: 1665 }
           texte:
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
             kaestchen: { de: "", en: "" }
             satz:
@@ -52,33 +63,33 @@ blocks:
       - type: single-choice
         id: merkantilismus-einstieg
         text:
-          de: "Ein Land kauft Waren für 100 Münzen im Ausland und verkauft eigene Waren für 150 Münzen. Was bleibt im Land?"
-          en: "A country buys goods abroad for 100 coins and sells its own goods for 150 coins. What stays in the country?"
+          de: "Ein Minister will, dass Spiegel im eigenen Land hergestellt werden. Bisher kaufte man sie im Ausland. Was will er damit erreichen?"
+          en: "A minister wants mirrors to be made in his own country. Until now people bought them abroad. What does he want to achieve?"
         options:
-          - text: { de: "50 Münzen mehr als vorher", en: "50 coins more than before" }
+          - text:
+              de: "Die Spiegel sollen an der Grenze mehr Zoll (Abgabe) einbringen."
+              en: "The mirrors should bring in more duty (a fee) at the border."
+            correct: false
+            info:
+              de: "An der Grenze zahlt man für Waren aus dem Ausland. Diese Spiegel kommen aber aus dem eigenen Land."
+              en: "People pay at the border for foreign goods. But these mirrors come from his own country."
+          - text:
+              de: "Das Geld soll im Land bleiben, wenn man Spiegel kauft."
+              en: "The money should stay in the country when people buy mirrors."
             correct: true
             info:
-              {
-                de: "150 kommen herein, 100 gehen hinaus. Der Rest bleibt im Land.",
-                en: "150 come in, 100 go out. The rest stays in the country.",
-              }
-          - text: { de: "50 Münzen weniger als vorher", en: "50 coins less than before" }
+              de: "Wer einen Spiegel aus dem eigenen Land kauft, schickt kein Geld ins Ausland."
+              en: "Whoever buys a mirror made at home sends no money abroad."
+          - text:
+              de: "Der König will dann weniger Steuern von den Menschen einziehen."
+              en: "The king then wants to collect less tax from the people."
             correct: false
             info:
-              {
-                de: "Das wäre so, wenn das Land mehr kauft als verkauft.",
-                en: "That would be so if the country bought more than it sold.",
-              }
-          - text: { de: "Nichts, es gleicht sich immer aus", en: "Nothing, it always evens out" }
-            correct: false
-            info:
-              {
-                de: "Hier ist es nicht gleich: Es wird mehr verkauft als gekauft.",
-                en: "Here it is not equal: more is sold than bought.",
-              }
+              de: "Der König brauchte für seine Macht viel Geld. Weniger Steuern waren nicht das Ziel."
+              en: "The king needed a lot of money for his power. Lower taxes were not the aim."
         explanation:
-          de: "Genau das wollten die Könige: mehr verkaufen als kaufen. Dann fließt Geld ins Land."
-          en: "That is exactly what kings wanted: sell more than they bought. Then money flows into the country."
+          de: "Die Könige wollten mehr verkaufen als kaufen, weil dann Geld ins Land fließt."
+          en: "Kings wanted to sell more than they bought, because then money flows into the country."
   - type: section
     id: erklaerung
     title: { de: Der Kreislauf des Merkantilismus, en: The mercantilist cycle }
@@ -86,21 +97,37 @@ blocks:
       - type: text
         text:
           de: |
-            Jean-Baptiste Colbert war Finanzminister Ludwigs XIV. Er war überzeugt: Ein Staat wird mächtig, wenn viel Geld ins Land fließt. Diese Wirtschaftspolitik heißt **Merkantilismus**. Der Staat greift dafür selbst ein:
+            **Colberts Idee.** Jean-Baptiste Colbert war Finanzminister Ludwigs XIV. Er kümmerte sich also um das Geld des Staates. Er war überzeugt: Ein Staat wird mächtig, wenn viel Geld ins Land fließt. Deshalb sollte das Land viel verkaufen und wenig im Ausland kaufen. Diese Wirtschaftspolitik heißt **Merkantilismus**.
 
-            Er fördert **Manufakturen**, große Werkstätten, in denen viele Menschen Waren herstellen. Er erhebt hohe **Zölle** (Abgaben an der Grenze) auf Waren aus dem Ausland. Er hilft dem Export, also dem Verkauf eigener Waren ins Ausland. Das Bild zeigt den Kreislauf. Die Zahlen im Bild stehen in der Liste darunter.
+            **Der Staat greift selbst ein.** Dafür half er auf drei Wegen:
+
+            - Er förderte **Manufakturen**. Das sind große Werkstätten, in denen viele Menschen Waren herstellen. So gab es mehr Waren zu verkaufen.
+            - Er erhob hohe **Zölle** auf Waren aus dem Ausland. Ein Zoll ist eine Abgabe an der Grenze. Fremde Waren wurden dadurch teurer, und die Leute kauften eher die eigenen.
+            - Er half beim **Export**, also beim Verkauf eigener Waren ins Ausland. So kam Geld von außen ins Land.
+
+            **Vom Land in die Kasse.** Geld im Land gehört noch nicht dem König. Aber wenn Werkstätten und Händler gut verdienen, können sie mehr Steuern zahlen. Außerdem bekommt der König den Zoll. So füllt sich seine Kasse.
+
+            Welchen Weg nimmt das Geld? Das zeigt das Bild. Die Liste darunter erklärt die Zahlen.
           en: |
-            Jean-Baptiste Colbert was finance minister of Louis XIV. He was convinced that a state becomes powerful when a lot of money flows into the country. This economic policy is called **mercantilism**. The state steps in itself:
+            **Colbert's idea.** Jean-Baptiste Colbert was finance minister of Louis XIV. This means he looked after the state's money. He was convinced that a state becomes powerful when a lot of money flows into the country. So the country should sell a lot and buy little abroad. This economic policy is called **mercantilism**.
 
-            It supports **manufactories**, large workshops where many people make goods. It charges high **customs duties** (fees at the border) on foreign goods. It helps exports, the sale of its own goods abroad. The picture shows the cycle. The numbers in the picture are in the list below.
+            **The state steps in itself.** To do this, it helped in three ways:
+
+            - It supported **manufactories**. These are large workshops where many people make goods. So there were more goods to sell.
+            - It charged high **customs duties** on foreign goods. A customs duty is a fee paid at the border. This made foreign goods dearer, and people were more likely to buy home goods.
+            - It helped **exports**, the sale of its own goods abroad. So money came into the country from outside.
+
+            **From the country to the treasury.** Money in the country does not yet belong to the king. But when workshops and traders earn well, they can pay more tax. The king also receives the duties. So his treasury fills up.
+
+            Which way does the money go? The picture shows it. The list below explains the numbers.
       - type: labelled-figure
         image: images/merkantilismus-kreislauf.svg
         alt:
-          de: "Fünf Kästen im Kreis mit Pfeilen. 1 Rohstoffe, Pfeil zu 2 Manufakturen, Pfeil zu 3 Verkauf ins Ausland, Pfeil zu 4 Geld und Zölle kommen ins Land, Pfeil zur Mitte 6 Kasse des Königs, Pfeil zu 5 Förderung durch den Staat, Pfeil zurück zu 1."
-          en: "Five boxes in a circle with arrows. 1 raw materials, arrow to 2 manufactories, arrow to 3 sale abroad, arrow to 4 money and duties come in, arrow to the middle 6 the king's treasury, arrow to 5 support by the state, arrow back to 1."
+          de: "Fünf Kästen im Kreis mit Pfeilen. 1 Rohstoffe, Pfeil zu 2 Manufakturen, Pfeil zu 3 Verkauf ins Ausland, Pfeil zu 4 Geld aus dem Verkauf kommt ins Land, Pfeil zur Mitte 5 Kasse des Königs, Pfeil zu 6 Förderung durch den Staat, Pfeil zurück zu 1."
+          en: "Five boxes in a circle with arrows. 1 raw materials, arrow to 2 manufactories, arrow to 3 sale abroad, arrow to 4 money from the sales comes in, arrow to the middle 5 the king's treasury, arrow to 6 support by the state, arrow back to 1."
         caption:
-          de: "Der Kreislauf: Die Kasse des Königs füllt sich, der Staat fördert damit neue Manufakturen."
-          en: "The cycle: the king's treasury fills up, and the state uses it to support new manufactories."
+          de: "Der Kreislauf: Die Kasse des Königs füllt sich. Mit dem Geld fördert der Staat neue Manufakturen, und alles beginnt von vorn."
+          en: "The cycle: the king's treasury fills up. The state uses the money to support new manufactories, and it all starts again."
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC-BY-4.0
         author: Oliver Jägle
@@ -122,15 +149,15 @@ blocks:
               marker: "4",
               x: 82,
               y: 85,
-              text: { de: "Geld und Zölle kommen ins Land", en: "Money and duties come into the country" },
+              text: { de: "Geld aus dem Verkauf kommt ins Land", en: "Money from the sales comes into the country" },
             }
+          - { marker: "5", x: 50, y: 50, text: { de: "Kasse des Königs", en: "The king's treasury" } }
           - {
-              marker: "5",
+              marker: "6",
               x: 18,
               y: 85,
               text: { de: "Der Staat fördert neue Werkstätten", en: "The state supports new workshops" },
             }
-          - { marker: "6", x: 50, y: 50, text: { de: "Kasse des Königs", en: "The king's treasury" } }
       - type: definition
         term: { de: Merkantilismus, en: Mercantilism }
         explanation:
@@ -152,8 +179,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Die Sonne hat einen neuen Strahl: die Wirtschaft. Colbert, der Minister des Königs, lenkt sie. Sie zahlt dem König Zölle und Steuern."
-          en: "The sun has a new ray: the economy. Colbert, the king's minister, steers it. It pays duties and taxes to the king."
+          de: "Wer lenkt die Wirtschaft, und was bekommt der König von ihr? Darauf antwortet das Schaubild mit der Sonne. Sie hat einen neuen Strahl: die Wirtschaft. Colbert lenkt sie im Auftrag des Königs, und von ihr kommen Zölle und Steuern."
+          en: "Who steers the economy, and what does the king get from it? The sun diagram answers this. It has a new ray: the economy. Colbert steers it for the king, and duties and taxes come from it."
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -217,8 +244,8 @@ blocks:
             - { id: gehorcht, text: { de: gehorcht, en: obeys }, mehr: { de: gehorchen, en: obey }, dativ: true }
             - {
                 id: zahlt,
-                text: { de: "zahlt Zölle und Steuern an", en: "pays duties and taxes to" },
-                mehr: { de: "zahlen Zölle und Steuern an", en: "pay duties and taxes to" },
+                text: { de: "bringt Steuern und Zölle für", en: "brings in taxes and duties for" },
+                mehr: { de: "bringen Steuern und Zölle für", en: "bring in taxes and duties for" },
               }
           texte:
             satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
@@ -231,8 +258,8 @@ blocks:
             versammlung: { de: Gruppe mit Vorrechten, en: Privileged group }
             herrscher: { de: Herrscher, en: Ruler }
         nojs:
-          de: "Schaubild: Der König ernennt Colbert. Colbert lenkt die Wirtschaft. Die Wirtschaft zahlt Zölle und Steuern an den König. Adel und Untertanen gehorchen dem König."
-          en: "Diagram: The king appoints Colbert. Colbert steers the economy. The economy pays duties and taxes to the king. The nobility and the subjects obey the king."
+          de: "Schaubild: Der König ernennt Colbert. Colbert lenkt die Wirtschaft. Die Wirtschaft bringt Steuern und Zölle für den König. Adel und Untertanen gehorchen dem König."
+          en: "Diagram: The king appoints Colbert. Colbert steers the economy. The economy brings in taxes and duties for the king. The nobility and the subjects obey the king."
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -244,27 +271,12 @@ blocks:
           en: "Colbert raises the duty on English cloth. What does he expect from it?"
         options:
           - text:
-              {
-                de: "Französisches Tuch wird billiger als englisches, die Manufakturen verkaufen mehr.",
-                en: "French cloth becomes cheaper than English cloth, and the manufactories sell more.",
-              }
-            correct: true
-            info:
-              {
-                de: "Mehr Verkauf im Land heißt mehr Geld im Land und in der Kasse.",
-                en: "More sales at home means more money in the country and in the treasury.",
-              }
-          - text:
-              {
-                de: "Mehr englisches Tuch wird gekauft, weil es dann teurer und vornehmer ist.",
-                en: "More English cloth is bought, because it is then dearer and finer.",
-              }
+              de: "Englische Händler zahlen den Zoll gern und verkaufen zum alten Preis weiter."
+              en: "English traders gladly pay the duty and keep selling at the old price."
             correct: false
             info:
-              {
-                de: "Teurere Waren werden meist weniger gekauft, besonders wenn es eine Alternative gibt.",
-                en: "Dearer goods are usually bought less, especially if there is an alternative.",
-              }
+              de: "Der Zoll kostet die Händler Geld. Deshalb wird ihr Tuch eher teurer."
+              en: "The duty costs the traders money. So their cloth is likely to get dearer."
           - text:
               {
                 de: "Die Händler behalten den Zoll, der Staat hat nichts davon.",
@@ -272,6 +284,17 @@ blocks:
               }
             correct: false
             info: { de: "Zölle gehen an den Staat. Das war ein Ziel.", en: "Duties go to the state. That was one aim." }
+          - text:
+              {
+                de: "Französisches Tuch wird billiger als englisches, die Manufakturen verkaufen mehr.",
+                en: "French cloth becomes cheaper than English cloth, and the manufactories sell more.",
+              }
+            correct: true
+            info:
+              {
+                de: "Verkaufen die eigenen Manufakturen mehr, bleibt mehr Geld im Land. Davon kommt auch mehr in die Kasse.",
+                en: "If home manufactories sell more, more money stays in the country. More of it reaches the treasury too.",
+              }
           - text:
               {
                 de: "Die Manufakturen brauchen weniger Rohstoffe aus dem eigenen Land.",
@@ -284,64 +307,51 @@ blocks:
                 en: "If they sell more, they need more raw materials, if anything.",
               }
         explanation:
-          de: "Zölle schützen die eigene Wirtschaft und bringen dem Staat Geld."
-          en: "Duties protect the home economy and bring the state money."
+          de: "Der Zoll macht das fremde Tuch teurer. So schützt er die eigene Wirtschaft und bringt dem Staat zugleich Geld."
+          en: "The duty makes the foreign cloth dearer. So it protects the home economy and brings the state money as well."
       - type: matching
         id: merkantilismus-ziele
         text:
-          de: "Ordne jeder Maßnahme des Staates ihr Ziel zu."
-          en: "Match each measure of the state to its aim."
+          de: "Ordne jeder Maßnahme des Staates ihre Wirkung zu."
+          en: "Match each measure of the state to its effect."
         pairs:
           - {
               left: { de: "Hoher Zoll auf fremde Waren", en: "High duty on foreign goods" },
               right:
                 {
-                  de: "Eigene Waren sollen billiger sein als fremde",
-                  en: "Home goods should be cheaper than foreign ones",
+                  de: "Käufer greifen eher zur Ware aus dem eigenen Land",
+                  en: "Buyers are more likely to choose home goods",
                 },
             }
           - {
               left: { de: "Förderung von Manufakturen", en: "Support for manufactories" },
-              right: { de: "Mehr Waren zum Verkaufen herstellen", en: "Make more goods to sell" },
+              right:
+                { de: "Viele teilen sich die Arbeit, so entsteht mehr", en: "Many share the work, so more gets made" },
             }
           - {
               left: { de: "Hilfe für den Export", en: "Help for exports" },
-              right: { de: "Geld aus dem Ausland ins Land holen", en: "Bring money in from abroad" },
+              right: { de: "Käufer anderer Länder bringen Münzen", en: "Buyers from other countries bring coins" },
             }
         distractors:
           - { de: "Die Untertanen sollen weniger Steuern zahlen", en: "The subjects should pay fewer taxes" }
         explanation:
-          de: "Jede Maßnahme dient dem einen Ziel: mehr Geld im Land und in der Kasse des Königs."
-          en: "Every measure serves one aim: more money in the country and in the king's treasury."
+          de: "Alle drei Maßnahmen haben dasselbe Ziel: mehr Geld im Land und in der Kasse des Königs."
+          en: "All three measures have the same aim: more money in the country and in the king's treasury."
       - type: true-false
         id: merkantilismus-handel
         text:
-          de: "Im Merkantilismus sollte der Handel frei von Regeln des Staates sein."
-          en: "Under mercantilism, trade was supposed to be free from state rules."
+          de: "Weil der Staat viel verkaufen wollte, ließ er fremde Waren ohne Zoll ins Land."
+          en: "Because the state wanted to sell a lot, it let foreign goods in without duties."
         answer: false
         explanation:
-          de: "Im Gegenteil: Der Staat lenkte Herstellung und Handel mit Zöllen, Förderung und Regeln."
-          en: "The opposite: the state steered production and trade with duties, support and rules."
+          de: "Im Gegenteil: Der Staat erhob hohe Zölle, damit die Menschen eher die eigenen Waren kauften."
+          en: "The opposite: the state charged high duties so that people would rather buy home goods."
       - type: multiple-choice
         id: merkantilismus-colbert
         text:
           de: "Was tat Colbert, um die Kasse des Königs zu füllen? Wähle alle richtigen."
           en: "What did Colbert do to fill the king's treasury? Choose all that are right."
         options:
-          - text: { de: "Er gründete und förderte Manufakturen.", en: "He founded and supported manufactories." }
-            correct: true
-            info:
-              {
-                de: "Zum Beispiel für Teppiche und Spiegel, die man verkaufen konnte.",
-                en: "For example for carpets and mirrors that could be sold.",
-              }
-          - text: { de: "Er erhöhte Zölle auf fremde Waren.", en: "He raised duties on foreign goods." }
-            correct: true
-            info:
-              {
-                de: "So wurden fremde Waren teurer und eigene verkauften sich besser.",
-                en: "That made foreign goods dearer and home goods sold better.",
-              }
           - text:
               { de: "Er ließ den Staat alle Waren selbst verkaufen.", en: "He had the state sell all goods itself." }
             correct: false
@@ -349,6 +359,13 @@ blocks:
               {
                 de: "Der Staat lenkte den Handel, verkaufte aber nicht selbst. Das taten Händler.",
                 en: "The state steered trade but did not sell itself. Traders did that.",
+              }
+          - text: { de: "Er gründete und förderte Manufakturen.", en: "He founded and supported manufactories." }
+            correct: true
+            info:
+              {
+                de: "Zum Beispiel für Teppiche und Spiegel, die man verkaufen konnte.",
+                en: "For example for carpets and mirrors that could be sold.",
               }
           - text:
               {
@@ -358,9 +375,16 @@ blocks:
             correct: false
             info:
               {
-                de: "Der Staat brauchte Einnahmen und senkte Steuern nicht. Ziel war Geld von außen.",
-                en: "The state needed income and did not cut taxes. The aim was money from abroad.",
+                de: "Der König brauchte die Steuern, deshalb senkte der Staat sie nicht. Colbert wollte Geld aus dem Ausland holen.",
+                en: "The king needed the taxes, so the state did not cut them. Colbert wanted to bring in money from abroad.",
+              }
+          - text: { de: "Er erhöhte Zölle auf fremde Waren.", en: "He raised duties on foreign goods." }
+            correct: true
+            info:
+              {
+                de: "So wurden fremde Waren teurer und eigene verkauften sich besser.",
+                en: "That made foreign goods dearer and home goods sold better.",
               }
         explanation:
-          de: "Colbert lenkte die Wirtschaft: fördern, was Geld bringt, und schützen vor fremden Waren."
-          en: "Colbert steered the economy: support what brings money and protect against foreign goods."
+          de: "Colbert lenkte die Wirtschaft: Er förderte, was Geld brachte, und schützte sie vor fremden Waren."
+          en: "Colbert steered the economy: he supported what brought money and protected it from foreign goods."

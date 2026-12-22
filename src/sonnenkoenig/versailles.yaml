@@ -6,6 +6,9 @@ description:
   de: Erklären, wie das Schloss Versailles und das Leben am Hof die Macht des Königs zeigen sollten.
   en: Explain how the palace of Versailles and life at court were meant to show the king's power.
 competencies: [versailles-und-hof]
+scope:
+  de: "Ludwig XIV. wollte, dass man seine Macht sah. Das Staatsporträt des Hofmalers Rigaud (1701) zeigt Zeichen dafür: Perücke, Zepter, Lilienmantel, Schwert, Krone auf einem Kissen, rote Absätze. Es war für den Enkel in Spanien bestellt, blieb aber bei Ludwig; es ist absichtlich so gemalt und sagt wenig über den Alltag. Aus einem Jagdschloss bei Paris wurde das Schloss Versailles; ab 1682 lebte dort der Hof mit mehreren tausend Menschen. Der König wollte die hohen Adligen bei sich haben, um sie zu beobachten. Die Adligen wollten Ansehen, Ehren und Ämter, die nur er vergab, und wurden so abhängig. Strenge Regeln (Etikette) ordneten den Tag, etwa das Zusehen beim Aufstehen. Die Straßen der Stadt und die Gartenachse kann man als Strahlen auf den König deuten. Die Untertanen zahlten Steuern."
+  en: "Louis XIV wanted people to see his power. The state portrait by the court painter Rigaud (1701) shows signs of it: wig, sceptre, cloak with lilies, sword, crown on a cushion, red heels. It was ordered for his grandson in Spain but stayed with Louis; it was painted like this on purpose and says little about daily life. A hunting lodge near Paris became the palace of Versailles; from 1682 the court of several thousand people lived there. The king wanted the high nobility close so that he could watch them. The nobles wanted respect, honours and offices, which only he gave, and so became dependent. Strict rules (etiquette) organised the day, such as watching the king get up. The town's roads and the garden axis can be read as rays pointing to the king. The subjects paid taxes."
 blocks:
   - type: section
     id: einstieg
@@ -14,13 +17,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Das kannst du nach dieser Seite:** erklären, wie Schloss und Hofleben die Macht des Königs zeigen sollten. Du hast schon gelernt: Der König ist im Absolutismus der Herrscher über alles. Wie zeigt man das, ohne ein Wort zu sagen?
+            **Das kannst du nach dieser Seite:** erklären, wie das Schloss Versailles und das Leben am Hof die Macht des Königs zeigen sollten.
 
-            Das Bild ist ein Gemälde des Hofmalers Hyacinthe Rigaud aus dem Jahr 1701. Ludwig XIV. war damals über 60 Jahre alt. Schau dir die Zeichen an.
+            König Ludwig XIV. von Frankreich wollte allein bestimmen. Das nennt man **Absolutismus**. Dafür sollten alle sehen, wie mächtig er war. Wie zeigt man Macht, ohne ein Wort zu sagen?
+
+            Ein Weg war ein Bild. Der Hofmaler Hyacinthe Rigaud malte den König im Jahr 1701. Ludwig war damals über 60 Jahre alt. Welche Zeichen der Macht findest du auf dem Gemälde?
           en: |
-            **After this page you can** explain how the palace and court life were meant to show the king's power. You have learned that in absolutism the king rules over everything. How do you show that without a word?
+            **After this page you can** explain how the palace of Versailles and life at court were meant to show the king's power.
 
-            The picture is a painting by the court painter Hyacinthe Rigaud from 1701. Louis XIV was over 60 years old then. Look at the signs.
+            King Louis XIV of France wanted to decide alone. This is called **absolutism**. So everyone was to see how powerful he was. How do you show power without saying a word?
+
+            One way was a picture. The court painter Hyacinthe Rigaud painted the king in 1701. Louis was over 60 years old then. Which signs of power can you find in the painting?
       - type: labelled-figure
         image: images/ludwig-xiv-rigaud.jpg
         alt:
@@ -78,6 +85,16 @@ blocks:
                   en: "Red heels and white stockings: court fashion",
                 },
             }
+      - type: text
+        text:
+          de: |
+            Wer hat das Bild gemacht, für wen und warum? Das zeigt das Quellenkärtchen.
+
+            Die letzte Zeile unterscheidet zwei Arten von Quellen. Eine **Tradition** wurde absichtlich gemacht, damit andere etwas erfahren. Ein **Überrest** ist zufällig erhalten, zum Beispiel ein alter Einkaufszettel.
+          en: |
+            Who made the picture, for whom and why? The source card shows you.
+
+            The last row tells two kinds of source apart. An **intentional** source was made so that others would learn something. An **unintentional** source has survived by chance, for example an old shopping list.
       - type: table
         caption: { de: Quellenkärtchen zum Gemälde, en: Source card for the painting }
         header:
@@ -86,7 +103,10 @@ blocks:
         rowHeaders: true
         rows:
           - - { de: "Was?", en: "What?" }
-            - { de: "Ein Staatsporträt (Gemälde)", en: "A state portrait (painting)" }
+            - {
+                de: "Ein Staatsporträt: ein offizielles Gemälde des Herrschers",
+                en: "A state portrait: an official painting of the ruler",
+              }
           - - { de: "Wer?", en: "Who?" }
             - { de: "Hyacinthe Rigaud, Hofmaler", en: "Hyacinthe Rigaud, court painter" }
           - - { de: "Wann?", en: "When?" }
@@ -109,8 +129,8 @@ blocks:
       - type: matching
         id: versailles-zeichen
         text:
-          de: "Ordne jedem Zeichen auf Ludwigs Porträt zu, was es nach der Deutung des Bildes ausdrücken soll."
-          en: "Match each sign on Louis's portrait to what, by the reading of the picture, it is meant to express."
+          de: "Das Porträt von 1701 zeigt König Ludwig XIV. mit Zeichen der Macht. Ordne jedem Zeichen zu, was es ausdrücken soll."
+          en: "The portrait from 1701 shows King Louis XIV with signs of power. Match each sign to what it is meant to express."
         pairs:
           - {
               left: { de: "Krone auf dem Kissen neben ihm", en: "Crown on the cushion next to him" },
@@ -118,7 +138,7 @@ blocks:
             }
           - {
               left: { de: "Mantel mit goldenen Lilien", en: "Cloak with golden lilies" },
-              right: { de: "Er gehört zur Königsfamilie der Bourbonen", en: "He belongs to the Bourbon royal family" },
+              right: { de: "Er gehört zum Königshaus", en: "He belongs to the royal house" },
             }
           - {
               left: { de: "Schwert an der Hüfte", en: "Sword at his hip" },
@@ -133,10 +153,10 @@ blocks:
                 },
             }
         distractors:
-          - { de: "Er ist im Krieg verwundet worden", en: "He was wounded in war" }
+          - { de: "Er regiert gemeinsam mit dem Adel", en: "He rules together with the nobility" }
         explanation:
-          de: "Jedes Zeichen sagt etwas über seine Stellung. Es sind Deutungen: Der Maler wollte den König würdevoll zeigen."
-          en: "Every sign says something about his position. These are readings: the painter wanted to show the king as dignified."
+          de: "Jedes Zeichen sagt etwas über den Rang des Königs. Es sind Deutungen. Sicher ist: Der Maler sollte den König würdevoll zeigen."
+          en: "Every sign says something about the king's rank. These are readings. What is certain: the painter was to show the king as dignified."
   - type: section
     id: erklaerung
     title: { de: Das Schloss und der Hof, en: The palace and the court }
@@ -144,13 +164,29 @@ blocks:
       - type: text
         text:
           de: |
-            Ludwig ließ aus einem kleinen Jagdschloss bei Paris das riesige **Schloss Versailles** bauen. Ab 1682 lebte der **Hof** dort, also der König mit seiner Familie, den Adligen und den Dienern. Mehrere tausend Menschen wohnten im Schloss. Im Spiegelsaal empfing der König Gäste aus aller Welt.
+            **Das Schloss.** Ludwig ließ aus einem kleinen Jagdschloss bei Paris das riesige **Schloss Versailles** bauen. Es sollte allen zeigen, wie reich und mächtig er war. Im Spiegelsaal empfing der König Gäste aus aller Welt.
 
-            Der hohe Adel sollte in Versailles leben, nicht auf seinen Gütern. Dort war er unter den Augen des Königs. Der König bestimmte, wer ihm nah sein durfte. Strenge Regeln, die **Etikette**, ordneten den Tag: Adlige durften zum Beispiel beim Aufstehen des Königs zusehen. Das war eine Ehre.
+            **Der Hof.** Ab 1682 lebte der **Hof** in Versailles: der König mit seiner Familie, den Adligen und den Dienern. Mehrere tausend Menschen wohnten im Schloss.
+
+            **Was wollte der König vom Adel?** Die vornehmsten Adligen sollten in Versailles leben. Sonst lebten Adlige auf ihren Gütern, also auf ihrem eigenen Land. Dort, weit weg, konnte der König sie schlecht beobachten. In Versailles hatte er sie vor Augen.
+
+            **Was wollten die Adligen?** Sie wollten Ansehen, Ehren und Ämter. Die verteilte der König, und er bestimmte, wer ihm nah sein durfte. Wer etwas erreichen wollte, suchte deshalb seine Nähe. So wurden die Adligen vom König abhängig: Ohne seine Gunst (sein Wohlwollen) bekamen sie weder Ehren noch Ämter. Genau das wollte der König.
+
+            **Regeln am Hof.** Strenge Regeln, die **Etikette**, ordneten den Tag. Adlige durften zum Beispiel zusehen, wenn der König aufstand. Das galt als große Ehre.
+
+            Wie sind Schloss, Garten und Stadt angeordnet? Das zeigt der Plan.
           en: |
-            Louis had a small hunting lodge near Paris turned into the huge **palace of Versailles**. From 1682 the **court** lived there, that is the king with his family, the nobles and the servants. Several thousand people lived in the palace. In the Hall of Mirrors the king received guests from all over the world.
+            **The palace.** Louis had a small hunting lodge near Paris turned into the huge **palace of Versailles**. It was to show everyone how rich and powerful he was. In the Hall of Mirrors the king received guests from all over the world.
 
-            The high nobility was to live at Versailles, not on its estates. There it was under the king's eyes. The king decided who could be close to him. Strict rules, the **etiquette**, organised the day: nobles could, for example, watch the king get up. That was an honour.
+            **The court.** From 1682 the **court** lived at Versailles: the king with his family, the nobles and the servants. Several thousand people lived in the palace.
+
+            **What did the king want from the nobility?** The highest nobles were to live at Versailles. Otherwise nobles lived on their estates, that is, on their own land. Far away there, the king could hardly watch them. At Versailles he had them in sight.
+
+            **What did the nobles want?** They wanted respect, honours and offices. The king handed these out, and he decided who could be close to him. So anyone who wanted to get ahead tried to be near him. So the nobles became dependent on the king: without his favour (goodwill) they got neither honours nor offices. That is exactly what the king wanted.
+
+            **Rules at court.** Strict rules, the **etiquette**, organised the day. Nobles could, for example, watch when the king got up. That counted as a great honour.
+
+            How are the palace, garden and town arranged? The plan shows you.
       - type: labelled-figure
         image: images/versailles-plan-delagrive-1746.jpg
         alt:
@@ -195,8 +231,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Neu ist der Hof. Er gehorcht dem König, und der König kontrolliert ihn. Das gelingt, weil der Hof um ihn herum lebt."
-          en: "New is the court. It obeys the king, and the king controls it. This works because the court lives around him."
+          de: |
+            Wie hängt der Hof mit dem König zusammen? Das zeigt das Schaubild. Du kennst die Sonne schon von der Seite über den Absolutismus.
+
+            Jetzt steht statt „Adel“ der Hof im Schaubild, denn viele Adlige lebten in Versailles. Der Hof gehorcht dem König, und der König kontrolliert ihn.
+
+            Die **Untertanen** (alle, über die der König herrscht, auch Bürger und Bauern) zahlen weiter Steuern.
+          en: |
+            How are the court and the king connected? The diagram shows this. You know the sun from the page about absolutism.
+
+            The diagram now shows the court instead of "nobility", because many nobles lived at Versailles. The court obeys the king, and the king controls it.
+
+            The **subjects** (everyone the king rules, including townspeople and peasants) still pay taxes.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -273,156 +319,148 @@ blocks:
       - type: multiple-choice
         id: versailles-zweck
         text:
-          de: "Warum ließ Ludwig XIV. den Adel in Versailles wohnen? Wähle alle richtigen Gründe."
-          en: "Why did Louis XIV have the nobility live at Versailles? Choose all the right reasons."
+          de: "Warum sollten die vornehmen Adligen nach dem Willen von König Ludwig XIV. in seinem Schloss Versailles wohnen? Wähle alle richtigen Gründe."
+          en: "Why did King Louis XIV want the high-ranking nobles to live at his palace of Versailles? Choose all the right reasons."
         options:
-          - text: { de: "Er konnte die Adligen im Auge behalten.", en: "He could keep an eye on the nobles." }
-            correct: true
-            info:
-              {
-                de: "Wer am Hof lebt, plant weniger gegen den König.",
-                en: "Whoever lives at court plans less against the king.",
-              }
           - text:
-              {
-                de: "Wer ihm nah sein durfte, war von seiner Gunst abhängig.",
-                en: "Whoever could be close to him depended on his favour.",
-              }
-            correct: true
-            info: { de: "Der König verteilte Ehren und Ämter.", en: "The king handed out honours and offices." }
-          - text:
-              {
-                de: "Die Adligen sollten dort arbeiten und Steuern eintreiben.",
-                en: "The nobles were to work there and collect taxes.",
-              }
+              de: "Die Adligen sollten dort für den König arbeiten und die Steuern eintreiben."
+              en: "The nobles were to work there for the king and collect the taxes."
             correct: false
             info:
-              {
-                de: "Steuern zogen Beamte ein. Adlige am Hof hatten vor allem Ehrenaufgaben.",
-                en: "Officials collected taxes. Nobles at court mostly had tasks of honour.",
-              }
+              de: "Steuern zogen Beamte ein. Adlige am Hof hatten vor allem Ehrenaufgaben."
+              en: "Officials collected taxes. Nobles at court mostly had tasks of honour."
           - text:
-              {
-                de: "Der König wollte, dass die Adligen ihre Güter besser verwalten.",
-                en: "The nobility was keen to move to town.",
-              }
+              de: "Er konnte die Adligen dort im Auge behalten."
+              en: "He could keep an eye on the nobles there."
+            correct: true
+            info:
+              de: "Wer unter den Augen des Königs lebt, kann schwerer etwas gegen ihn planen."
+              en: "It is harder to plot against the king while living under his eyes."
+          - text:
+              de: "Wer ihm nah sein durfte, war von seiner Gunst (seinem Wohlwollen) abhängig."
+              en: "Whoever was allowed close to him depended on his favour."
+            correct: true
+            info:
+              de: "Der König verteilte Ehren und Ämter."
+              en: "The king handed out honours and offices."
+          - text:
+              de: "Die Adligen sollten dort gemeinsam mit dem König die Gesetze beschließen."
+              en: "The nobles were to pass the laws there together with the king."
             correct: false
             info:
-              {
-                de: "Die Adligen sollten gerade weg von ihren Gütern, nicht dorthin.",
-                en: "The move to Versailles came from the king, not the nobility.",
-              }
+              de: "Die Gesetze wollte der König allein machen."
+              en: "The king wanted to make the laws alone."
         explanation:
-          de: "Der Hof war ein Mittel der Macht: Nähe und Abhängigkeit statt Gewalt."
-          en: "The court was a tool of power: closeness and dependence instead of force."
+          de: "Der Hof war ein Mittel der Macht: Der König band den Adel durch Nähe und Abhängigkeit an sich, statt Gewalt zu brauchen."
+          en: "The court was a tool of power: the king tied the nobility to him through closeness and dependence instead of needing force."
       - type: single-choice
         id: versailles-tag
         text:
-          de: "Adlige durften zusehen, wenn der König aufstand. Warum war das für den König nützlich?"
-          en: "Nobles were allowed to watch when the king got up. Why was that useful for the king?"
+          de: "Am Hof von König Ludwig XIV. durften ausgewählte Adlige zusehen, wenn der König aufstand. Warum war das für den König nützlich?"
+          en: "At the court of King Louis XIV, chosen nobles were allowed to watch when the king got up. Why was that useful for the king?"
         options:
           - text:
-              {
-                de: "Wer zusehen durfte, zeigte seine Nähe zum König und blieb von dessen Gunst abhängig.",
-                en: "Whoever could watch showed closeness to the king and stayed dependent on his favour.",
-              }
+              de: "Die Adligen halfen dem König dabei, die Aufgaben im Land zu erledigen."
+              en: "It was how the nobles helped the king with the tasks in the country."
+            correct: false
+            info:
+              de: "Dafür hatte der König Minister und Beamte. Beim Aufstehen ging es um Ehre."
+              en: "The king had ministers and officials for that. Getting up was about honour."
+          - text:
+              de: "Wer zusehen durfte, war dem König gleichgestellt und hielt deshalb zu ihm."
+              en: "Those allowed to watch were the king's equals and so stayed loyal to him."
+            correct: false
+            info:
+              de: "Der König stand über allen. Zusehen zu dürfen machte niemanden ihm gleich."
+              en: "The king stood above everyone. Being allowed to watch made nobody his equal."
+          - text:
+              de: "Der König wollte so allen Untertanen in Versailles zeigen, wie er lebte."
+              en: "This way the king wanted to show all his subjects at Versailles how he lived."
+            correct: false
+            info:
+              de: "Zusehen durfte nur ein kleiner Kreis ausgewählter Adliger."
+              en: "Only a small circle of chosen nobles could watch."
+          - text:
+              de: "Wer zusehen wollte, musste um seine Gunst werben und blieb so vom König abhängig."
+              en: "Anyone who wanted to watch had to seek his favour and so stayed dependent on the king."
             correct: true
-            info: { de: "Der König verteilte diese Ehre selbst.", en: "The king handed out this honour himself." }
-          - text:
-              {
-                de: "Die Adligen halfen dem König bei den Aufgaben im Land.",
-                en: "The nobles helped the king with the tasks in the country.",
-              }
-            correct: false
             info:
-              {
-                de: "Das taten Minister und Beamte. Beim Aufstehen ging es um Ehre.",
-                en: "Ministers and officials did that. Getting up was about honour.",
-              }
-          - text:
-              {
-                de: "Die Adligen konnten so den König gemeinsam kontrollieren.",
-                en: "This way the nobles could control the king together.",
-              }
-            correct: false
-            info:
-              {
-                de: "Kontrolle gab es im Absolutismus nicht. Das Zusehen war eine Gunst, kein Recht.",
-                en: "There was no control in absolutism. Watching was a favour, not a right.",
-              }
-          - text:
-              {
-                de: "Der König wollte alle Untertanen in Versailles zeigen, wie er lebte.",
-                en: "The king wanted to show all subjects at Versailles how he lived.",
-              }
-            correct: false
-            info:
-              {
-                de: "Zusehen durfte nur ein kleiner Kreis ausgewählter Adliger.",
-                en: "Only a small circle of chosen nobles could watch.",
-              }
+              de: "Der König verteilte diese Ehre selbst."
+              en: "The king handed out this honour himself."
         explanation:
-          de: "Eine Ehre, die der König verteilt, bindet den Adel an ihn. Nähe ersetzt Gewalt."
-          en: "An honour the king hands out binds the nobility to him. Closeness replaces force."
-      - type: true-false
+          de: "Eine Ehre, die nur der König vergibt, bindet den Adel an ihn. So brauchte er keine Gewalt."
+          en: "An honour that only the king can give ties the nobility to him. So he did not need force."
+      - type: single-choice
         id: versailles-quelle
         text:
-          de: "Das Porträt von Rigaud zeigt den König so, wie er sich am Hof zeigen wollte."
-          en: "Rigaud's portrait shows the king as he wanted to appear at court."
-        answer: true
+          de: "Der Hofmaler Rigaud malte 1701 ein Porträt von König Ludwig XIV. mit Zeichen der Macht. Welche Frage kann dieses Bild am besten beantworten?"
+          en: "In 1701 the court painter Rigaud painted a portrait of King Louis XIV with signs of power. Which question can this picture answer best?"
+        options:
+          - text:
+              de: "Wie kleidete sich der König an einem gewöhnlichen Tag?"
+              en: "How did the king dress on an ordinary day?"
+            correct: false
+            info:
+              de: "Ein Staatsporträt zeigt einen feierlichen Auftritt, nicht den Alltag."
+              en: "A state portrait shows a ceremonial appearance, not daily life."
+          - text:
+              de: "Wie wollte der König auf andere Menschen wirken?"
+              en: "How did the king want to appear to others?"
+            correct: true
+            info:
+              de: "Das Bild wurde absichtlich so gemalt."
+              en: "The picture was painted like this on purpose."
+          - text:
+              de: "Was dachten die Untertanen über ihren König?"
+              en: "What did the subjects think of their king?"
+            correct: false
+            info:
+              de: "Die Untertanen kommen in dem Bild nicht zu Wort."
+              en: "The subjects have no voice in the picture."
+          - text:
+              de: "Wie oft widersprach der Adel dem König?"
+              en: "How often did the nobles disagree with the king?"
+            correct: false
+            info:
+              de: "Das Bild zeigt nur, wie der König dargestellt wird."
+              en: "The picture only shows how the king is presented."
         explanation:
-          de: "Das Bild wurde absichtlich so gemalt. Es sagt viel über seinen Anspruch, aber nicht, wie er im Alltag aussah."
-          en: "The picture was painted like this on purpose. It says a lot about his claim, but not how he looked in daily life."
+          de: "Eine Tradition wie dieses Porträt zeigt vor allem, was andere sehen sollten: wie mächtig der König wirken wollte."
+          en: "An intentional source like this portrait mainly shows what others were meant to see: how powerful the king wanted to seem."
       - type: single-choice
         id: versailles-plan
         text:
-          de: "Im Plan laufen drei Straßen der Stadt auf das Schloss zu. Wie kann man das deuten?"
-          en: "In the plan three roads of the town run towards the palace. How can you read that?"
+          de: "Ein Plan von 1746 zeigt Schloss, Garten und Stadt von Versailles. Welche Aussage kann dieser Plan allein NICHT belegen?"
+          en: "A plan from 1746 shows the palace, garden and town of Versailles. Which statement can this plan alone NOT prove?"
         options:
           - text:
-              {
-                de: "Die Anlage richtet alles auf den König aus, wie Strahlen auf eine Mitte.",
-                en: "The layout centres everything on the king, like rays on a middle.",
-              }
+              de: "Die Adligen wurden vom König abhängig."
+              en: "The nobles became dependent on the king."
             correct: true
             info:
-              {
-                de: "Das ist eine Deutung. Sie passt zur Sonne als Zeichen des Königs.",
-                en: "This is a reading. It fits the sun as the king's emblem.",
-              }
+              de: "Ein Plan zeigt Gebäude und Wege, aber nicht, wie Menschen zueinander standen."
+              en: "A plan shows buildings and roads, not how people stood to each other."
           - text:
-              {
-                de: "Die Stadt und das Schloss sollten gleich wichtig wirken.",
-                en: "The town and the palace were meant to look equally important.",
-              }
+              de: "Straßen der Stadt laufen auf das Schloss zu."
+              en: "Roads of the town run towards the palace."
             correct: false
             info:
-              {
-                de: "Das Schloss steht am Ende der Straßen, die Stadt tritt zurück.",
-                en: "The palace stands at the end of the roads; the town steps back.",
-              }
+              de: "Das kannst du im Plan sehen."
+              en: "You can see this on the plan."
           - text:
-              {
-                de: "Die Straßen sollten Soldaten schnelle Wege zum Schloss geben.",
-                en: "The roads were meant to give soldiers quick routes to the palace.",
-              }
+              de: "Der Garten hat eine gerade Mittelachse."
+              en: "The garden has a straight central axis."
             correct: false
             info:
-              {
-                de: "Dafür gibt es keinen Beleg. Der Plan wirkt durch seine Form.",
-                en: "There is no evidence for that. The plan works through its shape.",
-              }
+              de: "Das kannst du im Plan sehen."
+              en: "You can see this on the plan."
           - text:
-              {
-                de: "Die Straßen waren einfach Reste älterer Wege ohne Plan.",
-                en: "The roads were simply remains of older paths without a plan.",
-              }
+              de: "Neben dem Schloss lag eine Stadt."
+              en: "There was a town next to the palace."
             correct: false
             info:
-              {
-                de: "Die Anlage wurde genau geplant, auch wenn manche Wege älter waren.",
-                en: "The layout was carefully planned, even if some paths were older.",
-              }
+              de: "Das kannst du im Plan sehen."
+              en: "You can see this on the plan."
         explanation:
-          de: "Der Plan wirkt wie das Porträt: Er zeigt, dass der König die Mitte sein soll."
-          en: "The plan works like the portrait: it shows that the king is meant to be the centre."
+          de: "Der Plan zeigt, wie alles angelegt ist. Man kann die Straßen als Strahlen auf den König deuten. Was die Menschen taten, müssen andere Quellen belegen."
+          en: "The plan shows how everything is laid out. You can read the roads as rays pointing to the king. What people did has to be shown by other sources."
