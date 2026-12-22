@@ -22,7 +22,7 @@ blocks:
 
             Der König wollte mächtig sein. Deshalb baute er Schlösser und führte Kriege. Beides kostete sehr viel Geld.
 
-            Wann war das? Der Zeitstrahl zeigt es.
+            Wann war das? Lies am Zeitstrahl ab, wann Colbert Finanzminister (Minister für das Geld des Staates) wurde. Der Balken zeigt die Jahre, in denen Ludwig selbst regierte. Der Ausschnitt darunter vergrößert sie, und die 1 steht für das Ereignis in der Liste.
           en: |
             **Key question: Where did a king get the money and the people for his power?**
 
@@ -30,14 +30,12 @@ blocks:
 
             The king wanted to be powerful. That is why he built palaces and fought wars. Both cost a great deal of money.
 
-            When was this? The timeline shows it.
+            When was this? Read from the timeline when Colbert became finance minister (the minister for the state's money). The bar shows the years in which Louis governed himself. The close-up below enlarges them, and the 1 stands for the event in the list.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
           abschnitt: { von: 1661, bis: 1715, name: { de: Ludwig XIV., en: Louis XIV } }
-          frueher:
-            - { name: { de: Reformation, en: Reformation }, jahr: 1517 }
           ereignisse:
             - { name: { de: Colbert wird Finanzminister, en: Colbert becomes finance minister }, jahr: 1665 }
           texte:
@@ -45,8 +43,8 @@ blocks:
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
             kaestchen: { de: "", en: "" }
             satz:
-              de: "Zeitstrahl: Ludwig XIV. regiert selbst von 1661 bis 1715. 1665 wird Colbert Finanzminister. Davor liegt die Reformation."
-              en: "Timeline: Louis XIV rules himself from 1661 to 1715. In 1665 Colbert becomes finance minister. Before it comes the Reformation."
+              de: "Zeitstrahl: Ludwig XIV. regiert selbst von 1661 bis 1715. 1665 wird Colbert Finanzminister."
+              en: "Timeline: Louis XIV rules himself from 1661 to 1715. In 1665 Colbert becomes finance minister."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
             mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -60,36 +58,6 @@ blocks:
         nojs:
           de: "Zeitstrahl: Ludwig XIV. regiert selbst von 1661 bis 1715. 1665 wird Colbert Finanzminister."
           en: "Timeline: Louis XIV rules himself from 1661 to 1715. In 1665 Colbert becomes finance minister."
-      - type: single-choice
-        id: merkantilismus-einstieg
-        text:
-          de: "Ein Minister will, dass Spiegel im eigenen Land hergestellt werden. Bisher kaufte man sie im Ausland. Was will er damit erreichen?"
-          en: "A minister wants mirrors to be made in his own country. Until now people bought them abroad. What does he want to achieve?"
-        options:
-          - text:
-              de: "Die Spiegel sollen an der Grenze mehr Zoll (Abgabe) einbringen."
-              en: "The mirrors should bring in more duty (a fee) at the border."
-            correct: false
-            info:
-              de: "An der Grenze zahlt man für Waren aus dem Ausland. Diese Spiegel kommen aber aus dem eigenen Land."
-              en: "People pay at the border for foreign goods. But these mirrors come from his own country."
-          - text:
-              de: "Das Geld soll im Land bleiben, wenn man Spiegel kauft."
-              en: "The money should stay in the country when people buy mirrors."
-            correct: true
-            info:
-              de: "Wer einen Spiegel aus dem eigenen Land kauft, schickt kein Geld ins Ausland."
-              en: "Whoever buys a mirror made at home sends no money abroad."
-          - text:
-              de: "Der König will dann weniger Steuern von den Menschen einziehen."
-              en: "The king then wants to collect less tax from the people."
-            correct: false
-            info:
-              de: "Der König brauchte für seine Macht viel Geld. Weniger Steuern waren nicht das Ziel."
-              en: "The king needed a lot of money for his power. Lower taxes were not the aim."
-        explanation:
-          de: "Die Könige wollten mehr verkaufen als kaufen, weil dann Geld ins Land fließt."
-          en: "Kings wanted to sell more than they bought, because then money flows into the country."
   - type: section
     id: erklaerung
     title: { de: Der Kreislauf des Merkantilismus, en: The mercantilist cycle }
@@ -101,11 +69,11 @@ blocks:
 
             **Der Staat greift selbst ein.** Dafür half er auf drei Wegen:
 
-            - Er förderte **Manufakturen**. Das sind große Werkstätten, in denen viele Menschen Waren herstellen. So gab es mehr Waren zu verkaufen.
+            - Er förderte **Manufakturen**. Das sind große Werkstätten, in denen viele Menschen Waren herstellen. So gab es mehr Waren zu verkaufen. Die Händler verkauften sie, nicht der Staat.
             - Er erhob hohe **Zölle** auf Waren aus dem Ausland. Ein Zoll ist eine Abgabe an der Grenze. Fremde Waren wurden dadurch teurer, und die Leute kauften eher die eigenen.
             - Er half beim **Export**, also beim Verkauf eigener Waren ins Ausland. So kam Geld von außen ins Land.
 
-            **Vom Land in die Kasse.** Geld im Land gehört noch nicht dem König. Aber wenn Werkstätten und Händler gut verdienen, können sie mehr Steuern zahlen. Außerdem bekommt der König den Zoll. So füllt sich seine Kasse.
+            **Vom Land in die Kasse.** Geld im Land gehört noch nicht dem König. Aber wenn Werkstätten und Händler gut verdienen, können sie mehr Steuern zahlen. Außerdem bekommt der König den Zoll. So füllt sich seine Kasse. Die Steuern senkte der Staat nicht, denn der König brauchte das Geld.
 
             Welchen Weg nimmt das Geld? Das zeigt das Bild. Die Liste darunter erklärt die Zahlen.
           en: |
@@ -113,11 +81,11 @@ blocks:
 
             **The state steps in itself.** To do this, it helped in three ways:
 
-            - It supported **manufactories**. These are large workshops where many people make goods. So there were more goods to sell.
+            - It supported **manufactories**. These are large workshops where many people make goods. So there were more goods to sell. Traders sold them, not the state.
             - It charged high **customs duties** on foreign goods. A customs duty is a fee paid at the border. This made foreign goods dearer, and people were more likely to buy home goods.
             - It helped **exports**, the sale of its own goods abroad. So money came into the country from outside.
 
-            **From the country to the treasury.** Money in the country does not yet belong to the king. But when workshops and traders earn well, they can pay more tax. The king also receives the duties. So his treasury fills up.
+            **From the country to the treasury.** Money in the country does not yet belong to the king. But when workshops and traders earn well, they can pay more tax. The king also receives the duties. So his treasury fills up. The state did not cut taxes, because the king needed the money.
 
             Which way does the money go? The picture shows it. The list below explains the numbers.
       - type: labelled-figure
@@ -206,28 +174,30 @@ blocks:
                 satzNach: { de: "Colbert", en: "Colbert" },
               }
             - {
-                id: adel,
-                art: versammlung,
-                platz: links,
-                name: { de: Adel, en: Nobility },
-                satzVon: { de: "Der Adel", en: "The nobility" },
-                satzNach: { de: "den Adel", en: "the nobility" },
-                satzDat: { de: "dem Adel", en: "the nobility" },
-              }
-            - {
                 id: wirtschaft,
                 art: volk,
                 platz: unten,
                 name: { de: Wirtschaft, en: Economy },
-                zeile: { de: Manufakturen und Händler, en: manufactories and traders },
+                zeile: { de: Waren und Handel, en: goods and trade },
                 satzVon: { de: "Die Wirtschaft", en: "The economy" },
                 satzNach: { de: "die Wirtschaft", en: "the economy" },
+              }
+            - {
+                id: adel,
+                art: versammlung,
+                platz: links,
+                name: { de: Adel, en: Nobility },
+                zeile: { de: vornehme Familien, en: high-ranking families },
+                satzVon: { de: "Der Adel", en: "The nobility" },
+                satzNach: { de: "den Adel", en: "the nobility" },
+                satzDat: { de: "dem Adel", en: "the nobility" },
               }
             - {
                 id: volk,
                 art: volk,
                 platz: rechts,
                 name: { de: Untertanen, en: Subjects },
+                zeile: { de: alle im Land, en: everyone in the country },
                 satzVon: { de: "Die Untertanen", en: "The subjects" },
                 satzNach: { de: "die Untertanen", en: "the subjects" },
                 mehrzahl: true,
@@ -244,8 +214,8 @@ blocks:
             - { id: gehorcht, text: { de: gehorcht, en: obeys }, mehr: { de: gehorchen, en: obey }, dativ: true }
             - {
                 id: zahlt,
-                text: { de: "bringt Steuern und Zölle für", en: "brings in taxes and duties for" },
-                mehr: { de: "bringen Steuern und Zölle für", en: "bring in taxes and duties for" },
+                text: { de: "zahlt Steuern an", en: "pays taxes to" },
+                mehr: { de: "zahlen Steuern an", en: "pay taxes to" },
               }
           texte:
             satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
@@ -253,17 +223,47 @@ blocks:
             weg: { de: bis, en: until }
             titel: { de: "Schaubild: Die Sonne mit der Wirtschaft", en: "Diagram: the sun with the economy" }
             liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
-            volk: { de: Volk und Wirtschaft, en: People and economy }
+            volk: { de: Menschen im Land, en: People in the country }
             amt: { de: Amt, en: Office }
             versammlung: { de: Gruppe mit Vorrechten, en: Privileged group }
             herrscher: { de: Herrscher, en: Ruler }
         nojs:
-          de: "Schaubild: Der König ernennt Colbert. Colbert lenkt die Wirtschaft. Die Wirtschaft bringt Steuern und Zölle für den König. Adel und Untertanen gehorchen dem König."
-          en: "Diagram: The king appoints Colbert. Colbert steers the economy. The economy brings in taxes and duties for the king. The nobility and the subjects obey the king."
+          de: "Schaubild: Der König ernennt Colbert. Colbert lenkt die Wirtschaft. Die Wirtschaft zahlt Steuern an den König. Adel und Untertanen gehorchen dem König."
+          en: "Diagram: The king appoints Colbert. Colbert steers the economy. The economy pays taxes to the king. The nobility and the subjects obey the king."
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
     blocks:
+      - type: single-choice
+        id: merkantilismus-einstieg
+        text:
+          de: "Ein Minister will, dass Spiegel im eigenen Land hergestellt werden. Bisher kaufte man sie im Ausland. Was will er damit erreichen?"
+          en: "A minister wants mirrors to be made in his own country. Until now people bought them abroad. What does he want to achieve?"
+        options:
+          - text:
+              de: "Die Spiegel sollen an der Grenze mehr Zoll (Abgabe) einbringen."
+              en: "The mirrors should bring in more duty (a fee) at the border."
+            correct: false
+            info:
+              de: "An der Grenze zahlt man für Waren aus dem Ausland. Diese Spiegel kommen aber aus dem eigenen Land."
+              en: "People pay at the border for foreign goods. But these mirrors come from his own country."
+          - text:
+              de: "Das Geld soll im Land bleiben, wenn man Spiegel kauft."
+              en: "The money should stay in the country when people buy mirrors."
+            correct: true
+            info:
+              de: "Wer einen Spiegel aus dem eigenen Land kauft, schickt kein Geld ins Ausland."
+              en: "Whoever buys a mirror made at home sends no money abroad."
+          - text:
+              de: "Der König will dann weniger Steuern von den Menschen einziehen."
+              en: "The king then wants to collect less tax from the people."
+            correct: false
+            info:
+              de: "Der König brauchte für seine Macht viel Geld. Weniger Steuern waren nicht das Ziel."
+              en: "The king needed a lot of money for his power. Lower taxes were not the aim."
+        explanation:
+          de: "Die Könige wollten mehr verkaufen als kaufen, weil dann Geld ins Land fließt."
+          en: "Kings wanted to sell more than they bought, because then money flows into the country."
       - type: single-choice
         id: merkantilismus-kreislauf
         text:

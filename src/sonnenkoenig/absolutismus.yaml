@@ -84,6 +84,12 @@ blocks:
                 de: "Tradition (absichtlich für spätere Leser geschrieben, nicht zufällig erhalten)",
                 en: "Intentional: written on purpose for later readers",
               }
+      - type: text
+        text:
+          de: |
+            Ludwigs Satz steht für eine Idee, die **Gottesgnadentum** heißt: Gott hat den König eingesetzt. Deshalb schuldet der König nur Gott Rechenschaft und keinem Menschen, auch keinem Richter und nicht der Kirche oder dem Volk.
+          en: |
+            Louis's sentence stands for an idea called the **divine right of kings**: God put the king there. So the king answers only to God and to no human being, not to a judge, the church or the people.
       - type: single-choice
         id: absolutismus-quelle
         text:
@@ -153,6 +159,13 @@ blocks:
         explanation:
           de: Der Glaube, dass Gott den König eingesetzt hat und nur Gott ihn richten darf.
           en: The belief that God put the king on the throne and that only God may judge him.
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: "Von Ludwig XIV. heißt es oft, er habe gesagt: „Der Staat bin ich.“ Dafür gibt es **keinen sicheren Beleg**. Der Satz ist eine spätere Erzählung."
+              en: 'People often say that Louis XIV said "I am the state." There is **no reliable evidence** for this. The sentence is a story told later.'
       - type: true-false
         id: absolutismus-zitat
         text:
@@ -162,13 +175,6 @@ blocks:
         explanation:
           de: "Es gibt eine echte Quelle: Ludwigs Denkschrift für seinen Sohn. Dort steht, dass nur Gott einen König prüfen darf."
           en: "There is a real source: Louis's memoir for his son. It says that only God may examine a king."
-      - type: note
-        title: { de: Merke, en: Remember }
-        blocks:
-          - type: text
-            text:
-              de: "Von Ludwig XIV. heißt es oft, er habe gesagt: „Der Staat bin ich.“ Dafür gibt es **keinen sicheren Beleg**. Der Satz ist eine spätere Erzählung."
-              en: 'People often say that Louis XIV said "I am the state." There is **no reliable evidence** for this. The sentence is a story told later.'
   - type: section
     id: schaubild
     title: { de: Das Sonnenschaubild beginnt, en: The sun diagram begins }
@@ -178,15 +184,19 @@ blocks:
           de: |
             Ludwig wählte die Sonne als Zeichen: Alles sollte sich um ihn drehen. Deshalb nannte man ihn später „Sonnenkönig“.
 
-            Wer hatte mit dem König zu tun, und wie? Das zeigt das Schaubild.
+            Wer hatte mit dem König zu tun, und wie? Das zeigt das **Schaubild**. Der König steht in der Mitte, weil sich alles um ihn drehen sollte. Die anderen Kästen sind um ihn herum. Farbe und Rand eines Kastens zeigen, was er ist; die Zeichenerklärung darunter nennt die Arten.
 
-            Warum machten die anderen mit? Die **Minister** wählte der König selbst aus. Der **Adel** hoffte auf Ehren und Ämter vom König. Die **Untertanen** (alle, über die der König herrschte, zum Beispiel Bürger und Bauern) mussten gehorchen und Steuern zahlen. Viele glaubten auch, dass Gott den König eingesetzt hatte.
+            Jeder Pfeil steht unten auch als Satz. Auf einem breiten Bildschirm siehst du die Pfeile und die Sonne, auf dem Handy stehen die Kästen untereinander. Anklicken musst du nichts, du liest nur.
+
+            Warum machten die anderen mit? Die **Minister** wählte der König selbst aus. Sie durften ihn beraten, aber entscheiden durfte nur er. Der **Adel** hoffte auf Ehren und Ämter vom König. Die **Untertanen** (alle, über die der König herrschte, zum Beispiel Bürger und Bauern) mussten gehorchen und Steuern zahlen. Viele glaubten auch, dass Gott den König eingesetzt hatte.
           en: |
             Louis chose the sun as his emblem: everything was to revolve around him. That is why he was later called the "Sun King".
 
-            Who dealt with the king, and how? The diagram shows this.
+            Who dealt with the king, and how? The **diagram** shows this. The king is in the middle, because everything was to revolve around him. The other boxes are around him. The colour and border of a box show what it is; the key below names the kinds.
 
-            Why did the others go along? The king chose the **ministers** himself. The **nobility** hoped for honours and offices from the king. The **subjects** (everyone the king ruled, for example townspeople and peasants) had to obey and pay taxes. Many also believed that God had put the king there.
+            Each arrow is also written below as a sentence. On a wide screen you see the arrows and the sun, on a phone the boxes stand one below the other. There is nothing to click, you just read.
+
+            Why did the others go along? The king chose the **ministers** himself. They could advise him, but only he could decide. The **nobility** hoped for honours and offices from the king. The **subjects** (everyone the king ruled, for example townspeople and peasants) had to obey and pay taxes. Many also believed that God had put the king there.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -207,7 +217,7 @@ blocks:
                 art: amt,
                 platz: oben,
                 name: { de: Minister, en: Ministers },
-                zeile: { de: vom König ausgewählt, en: chosen by the king },
+                zeile: { de: vom König bestimmt, en: chosen by the king },
                 satzVon: { de: "Die Minister", en: "The ministers" },
                 satzNach: { de: "die Minister", en: "the ministers" },
                 mehrzahl: true,
@@ -251,9 +261,9 @@ blocks:
             satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
             wegSatz: { de: "{satz}", en: "{satz}" }
             weg: { de: bis, en: until }
-            titel: { de: "Schaubild: Der König und seine Strahlen", en: "Diagram: the king and his rays" }
+            titel: { de: "Schaubild: Die Sonne des Königs", en: "Diagram: the king's sun" }
             liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
-            volk: { de: Volk, en: People }
+            volk: { de: Menschen im Land, en: People in the country }
             amt: { de: Amt, en: Office }
             versammlung: { de: Gruppe mit Vorrechten, en: Privileged group }
             herrscher: { de: Herrscher, en: Ruler }

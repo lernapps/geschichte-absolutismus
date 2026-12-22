@@ -25,7 +25,7 @@ Wiederholungsseiten (`wiederholung`, recap): nur Kapitel 1 für `herrschaftsform
 
 ## Content structure
 
-Jede Seite: Ziel in einem Satz (Leitfrage), Abschnitte `einstieg`, `material`, `schaubild` (Sonne), `uebung`. Kapitel 1 beginnt mit Zeitstrahl (G-01) auf der Wiederholungsseite, Kapitel 2 ebenso. Letzte Seite jedes Kapitels endet mit Urteil und Gegenwartsbezug.
+Jede Seite: Ziel in einem Satz (Leitfrage), Abschnitte `einstieg`, `material`, `schaubild` (Sonne), `uebung`. Kapitel 1 beginnt mit Zeitstrahl (G-01) auf der Wiederholungsseite, Kapitel 2 auf der Seite `merkantilismus`. Eine Komponente wird bei der ersten Nutzung kurz eingeführt (was man sieht, was man bedienen kann); spätere Seiten nennen nur die Aufgabe. Letzte Seite jedes Kapitels endet mit Urteil und Gegenwartsbezug.
 
 ## Terminology
 
@@ -33,12 +33,20 @@ Jede Seite: Ziel in einem Satz (Leitfrage), Abschnitte `einstieg`, `material`, `
 
 ## Exercise patterns
 
+Eine Übung zielt nur auf einen Fehler, den die Seite davor erklärt hat; sie steht deshalb nach der Erklärung.
+
 Quelle und Kontext (`quote` plus Kärtchen als `table`, danach `single-choice`); Zuordnen (`matching`); Abläufe (`ordering`); Urteilen (`true-false`, `multiple-choice`). Jede Rückmeldung sagt warum, verrät die Lösung nicht.
 
 ## Figures
 
-- `SchaubildAnzeige` (`src/components/`, G-03, Form `sonne`): Ludwig XIV. in der Mitte, Strahlen Hof, Kirche, Adel (Kap. 1), Wirtschaft, Verwaltung, Heer (Kap. 2). Zeigt nur.
-- `ZeitstrahlAnzeige` (G-01) auf den Wiederholungsseiten.
+| Komponente | Eingeführt auf | Bedienung | Begriffe | Beschriftungen |
+| --- | --- | --- | --- | --- |
+| `ZeitstrahlAnzeige` (G-01, `src/components/`) | `wiederholung` | Nur ansehen; der „Ausschnitt“ wird auf `merkantilismus` erklärt | Zeitstrahl, Balken, Zeitalter, Ausschnitt / timeline, bar, ages, close-up | „Maßstab: große Zeitleiste“; keine Marken früherer Apps (`frueher` bleibt leer) |
+| `SchaubildAnzeige` (G-03, Form `sonne`) | `absolutismus` | Nur ansehen; breit: Sonne mit Pfeilen, schmal: Kästen untereinander; Pfeile immer auch als Sätze | Schaubild, Sonne, Pfeil / diagram, sun, arrow | Titel „Schaubild: Die … Sonne …“; Zeichenerklärung: Menschen im Land (grün), Amt (blau), Gruppe mit Vorrechten (orange, gestrichelt), Herrscher (violett) |
+| Bild mit Nummern (`labelled-figure`) | `versailles` | Nur ansehen; Nummern stehen in der Liste darunter | Nummer / number | Ziffer und kurzer Name |
+
+Der Schaubild-Titel beginnt nie mit neuen Wörtern für dasselbe. Gleiche Kästen tragen überall denselben Namen, dieselbe zweite Zeile (höchstens etwa 17 Zeichen) und dieselbe Art. Reihenfolge in `kaesten` (im Uhrzeigersinn ab oben): Amt, dann Heer, Kaiser oder Wirtschaft, dann Adel, Hof oder Stände, zuletzt Untertanen. Die Sonne wächst: Minister, Adel, Untertanen (`absolutismus`); Hof statt Adel (`versailles`); Colbert, Wirtschaft (`merkantilismus`); Beamte, Heer (`moderner-staat`). `fuersten-in-deutschland` zeigt eine kleine Sonne mit Fürst, Kaiser und Landständen.
+
 - Originalbilder (gemeinfrei, Nachweis aus `vorgaben/bilder/geschichte-absolutismus/nachweis.yaml`): Rigaud-Porträt Ludwigs XIV. (1701) als `labelled-figure`, Plan von Versailles (Delagrive 1746) als `labelled-figure`, Karlsruhe (Bodenehr 1721) als `figure`, alle in `src/images/` mit `licence: LicenseRef-PD`. Nachzeichnungen sind nicht erlaubt. Eigene SVG nur für das Schaubild und den Kreislauf des Merkantilismus (`merkantilismus-kreislauf.svg`), Beschriftung übersetzbar (kein Text im SVG).
 - Herkunft der kopierten Komponenten steht im Dateikopf.
 

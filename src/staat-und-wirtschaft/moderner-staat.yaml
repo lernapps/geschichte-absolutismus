@@ -58,7 +58,7 @@ blocks:
               }
             - {
                 id: heer,
-                art: amt,
+                art: volk,
                 platz: rechts,
                 name: { de: Heer, en: Army },
                 zeile: { de: ständige Soldaten, en: permanent soldiers },
@@ -70,6 +70,7 @@ blocks:
                 art: versammlung,
                 platz: links,
                 name: { de: Adel, en: Nobility },
+                zeile: { de: vornehme Familien, en: high-ranking families },
                 satzVon: { de: "Der Adel", en: "The nobility" },
                 satzNach: { de: "den Adel", en: "the nobility" },
                 satzDat: { de: "dem Adel", en: "the nobility" },
@@ -79,6 +80,7 @@ blocks:
                 art: volk,
                 platz: unten-rechts,
                 name: { de: Wirtschaft, en: Economy },
+                zeile: { de: Waren und Handel, en: goods and trade },
                 satzVon: { de: "Die Wirtschaft", en: "The economy" },
                 satzNach: { de: "die Wirtschaft", en: "the economy" },
               }
@@ -87,6 +89,7 @@ blocks:
                 art: volk,
                 platz: unten-links,
                 name: { de: Untertanen, en: Subjects },
+                zeile: { de: alle im Land, en: everyone in the country },
                 satzVon: { de: "Die Untertanen", en: "The subjects" },
                 satzNach: { de: "die Untertanen", en: "the subjects" },
                 mehrzahl: true,
@@ -113,15 +116,60 @@ blocks:
             satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
             wegSatz: { de: "{satz}", en: "{satz}" }
             weg: { de: bis, en: until }
-            titel: { de: "Schaubild: Die ganze Sonne", en: "Diagram: the whole sun" }
+            titel: { de: "Schaubild: Die Sonne mit Beamten und Heer", en: "Diagram: the sun with officials and army" }
             liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
-            volk: { de: Volk und Wirtschaft, en: People and economy }
+            volk: { de: Menschen im Land, en: People in the country }
             amt: { de: Amt, en: Office }
             versammlung: { de: Gruppe mit Vorrechten, en: Privileged group }
             herrscher: { de: Herrscher, en: Ruler }
         nojs:
           de: "Schaubild: Der König ernennt die Beamten und bezahlt das Heer. Die Beamten überwachen die Untertanen. Das Heer und der Adel gehorchen dem König. Untertanen und Wirtschaft zahlen Steuern an den König."
           en: "Diagram: The king appoints the officials and pays the army. The officials supervise the subjects. The army and the nobility obey the king. Subjects and economy pay taxes to the king."
+  - type: section
+    id: erklaerung
+    title: { de: "Beamte, Steuern, Heer", en: "Officials, taxes, army" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Beamte führen die Befehle aus.** **Beamte** arbeiten für den Staat und werden dafür bezahlt. In Frankreich schickte der König Beamte in die Provinzen, also in die Teile des Landes. Sie zogen Steuern ein, sprachen Recht und sorgten für Ordnung.
+
+            **Der König will Leute, denen er vertraut.** Früher hatten oft Adlige vor Ort diese Aufgaben erledigt. Viele Ämter konnte man auch kaufen. Die Beamten des Königs in den Provinzen aber waren seine Vertrauten, denn sie sollten dort tun, was er wollte. Der Adel verlor dadurch Aufgaben.
+
+            **Nicht alle zahlen gleich.** Der König brauchte **Steuern**, weil er damit Beamte und Heer bezahlte. Adlige und Geistliche (Leute im Dienst der Kirche) hatten Vorrechte: Die wichtigste Steuer, die Taille, zahlten sie meist nicht. Deshalb trugen die Bauern und die Bürger in den Städten die Hauptlast. Sie zahlten, weil sie mussten: Die Beamten zogen das Geld ein.
+
+            **Ein Heer, das bleibt.** Früher warb man Söldner (Soldaten, die für Geld kämpfen) nur für einen Krieg an. Ein **stehendes Heer** dagegen besteht aus Soldaten, die auch im Frieden bezahlt werden. Das kostet viel Geld. Trotzdem lohnte es sich für einen König, weil dieses Heer immer bereit war.
+
+            **Auch in Deutschland.** In Preußen, einem deutschen Land, hatte der König um 1740 etwa 80 000 Soldaten. Auch er brauchte dafür Steuern.
+          en: |
+            **Officials carry out the orders.** **Officials** work for the state and are paid for it. In France the king sent officials into the provinces, the parts of the country. They collected taxes, administered justice and kept order.
+
+            **The king wants people he trusts.** Before, local nobles had often done these tasks. Many offices could also be bought. But the king's officials in the provinces were his trusted men, because they were to do there what he wanted. As a result the nobility lost tasks.
+
+            **Not everyone pays the same.** The king needed **taxes** to pay the officials and the army. Nobles and clergy (people serving the church) had privileges: they mostly did not pay the main tax, the taille. So the peasants and townspeople carried the main burden. They paid because they had to: the officials collected the money.
+
+            **An army that stays.** Earlier, mercenaries (soldiers who fight for money) were hired for one war only. A **standing army**, by contrast, is made up of soldiers who are paid even in peacetime. This costs a lot of money. Still, it was worth it for a king, because this army was always ready.
+
+            **In Germany too.** In Prussia, a German state, the king had about 80,000 soldiers around 1740. He too needed taxes for this.
+      - type: definition
+        term: { de: Beamter, en: Official }
+        explanation:
+          de: Eine Person, die für den Staat arbeitet und von ihm bezahlt wird.
+          en: A person who works for the state and is paid by it.
+      - type: definition
+        term: { de: Steuer, en: Tax }
+        explanation:
+          de: Geld, das die Menschen an den Staat zahlen müssen, damit er seine Aufgaben erfüllen kann.
+          en: Money people must pay to the state so that it can do its tasks.
+      - type: definition
+        term: { de: Stehendes Heer, en: Standing army }
+        explanation:
+          de: Ein Heer aus Soldaten, die auch in Friedenszeiten vom Staat bezahlt werden.
+          en: An army of soldiers who are paid by the state even in peacetime.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
       - type: single-choice
         id: staat-einstieg
         text:
@@ -175,51 +223,6 @@ blocks:
         explanation:
           de: "Ein König kann nicht überall sein. Durch die Beamten galt sein Wille trotzdem im ganzen Land."
           en: "A king cannot be everywhere. Through the officials his will still counted all over the country."
-  - type: section
-    id: erklaerung
-    title: { de: "Beamte, Steuern, Heer", en: "Officials, taxes, army" }
-    blocks:
-      - type: text
-        text:
-          de: |
-            **Beamte führen die Befehle aus.** **Beamte** arbeiten für den Staat und werden dafür bezahlt. In Frankreich schickte der König Beamte in die Provinzen, also in die Teile des Landes. Sie zogen Steuern ein, sprachen Recht und sorgten für Ordnung.
-
-            **Der König will Leute, denen er vertraut.** Früher hatten oft Adlige vor Ort diese Aufgaben erledigt. Viele Ämter konnte man auch kaufen. Die Beamten des Königs in den Provinzen aber waren seine Vertrauten, denn sie sollten dort tun, was er wollte. Der Adel verlor dadurch Aufgaben.
-
-            **Nicht alle zahlen gleich.** Der König brauchte **Steuern**, weil er damit Beamte und Heer bezahlte. Adlige und Geistliche (Leute im Dienst der Kirche) hatten Vorrechte: Die wichtigste Steuer, die Taille, zahlten sie meist nicht. Deshalb trugen die Bauern und die Bürger in den Städten die Hauptlast. Sie zahlten, weil sie mussten: Die Beamten zogen das Geld ein.
-
-            **Ein Heer, das bleibt.** Früher warb man Söldner (Soldaten, die für Geld kämpfen) nur für einen Krieg an. Ein **stehendes Heer** dagegen besteht aus Soldaten, die auch im Frieden bezahlt werden. Das kostet viel Geld. Trotzdem lohnte es sich für einen König, weil dieses Heer immer bereit war.
-
-            **Auch in Deutschland.** In Preußen, einem deutschen Land, hatte der König um 1740 etwa 80 000 Soldaten. Auch er brauchte dafür Steuern.
-          en: |
-            **Officials carry out the orders.** **Officials** work for the state and are paid for it. In France the king sent officials into the provinces, the parts of the country. They collected taxes, administered justice and kept order.
-
-            **The king wants people he trusts.** Before, local nobles had often done these tasks. Many offices could also be bought. But the king's officials in the provinces were his trusted men, because they were to do there what he wanted. As a result the nobility lost tasks.
-
-            **Not everyone pays the same.** The king needed **taxes** to pay the officials and the army. Nobles and clergy (people serving the church) had privileges: they mostly did not pay the main tax, the taille. So the peasants and townspeople carried the main burden. They paid because they had to: the officials collected the money.
-
-            **An army that stays.** Earlier, mercenaries (soldiers who fight for money) were hired for one war only. A **standing army**, by contrast, is made up of soldiers who are paid even in peacetime. This costs a lot of money. Still, it was worth it for a king, because this army was always ready.
-
-            **In Germany too.** In Prussia, a German state, the king had about 80,000 soldiers around 1740. He too needed taxes for this.
-      - type: definition
-        term: { de: Beamter, en: Official }
-        explanation:
-          de: Eine Person, die für den Staat arbeitet und von ihm bezahlt wird.
-          en: A person who works for the state and is paid by it.
-      - type: definition
-        term: { de: Steuer, en: Tax }
-        explanation:
-          de: Geld, das die Menschen an den Staat zahlen müssen, damit er seine Aufgaben erfüllen kann.
-          en: Money people must pay to the state so that it can do its tasks.
-      - type: definition
-        term: { de: Stehendes Heer, en: Standing army }
-        explanation:
-          de: Ein Heer aus Soldaten, die auch in Friedenszeiten vom Staat bezahlt werden.
-          en: An army of soldiers who are paid by the state even in peacetime.
-  - type: section
-    id: uebung
-    title: { de: Übung, en: Practice }
-    blocks:
       - type: ordering
         id: staat-aufgaben
         text:

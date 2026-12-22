@@ -87,7 +87,7 @@ blocks:
 
             **Trotzdem waren sie weniger mächtig als der französische König.** Über ihnen stand der **Kaiser** des Heiligen Römischen Reiches. So hieß das Reich, zu dem die deutschen Länder gehörten.
 
-            **Außerdem mussten viele Fürsten ihre Landstände fragen.** Die **Landstände** vertraten den Adel, die Kirche und die Städte eines Landes. Neue Steuern mussten die Menschen dieses Landes bezahlen. Deshalb wollten die Landstände mitbestimmen, und der Fürst brauchte ihre Zustimmung.
+            **Außerdem mussten viele Fürsten ihre Landstände fragen.** Die **Landstände** vertraten den Adel, die Kirche und die Städte eines Landes. Neue Steuern mussten die Menschen dieses Landes bezahlen. Deshalb wollten die Landstände mitbestimmen, und der Fürst brauchte ihre Zustimmung. Wahlen, bei denen alle abstimmen, gab es damals nicht.
 
             **Der Preis.** Schlösser und Feste kosteten sehr viel Geld. Manche Fürsten machten deshalb hohe Schulden.
 
@@ -97,7 +97,7 @@ blocks:
 
             **Even so, they were less powerful than the French king.** Above them stood the **emperor** of the Holy Roman Empire. That was the name of the empire the German territories belonged to.
 
-            **Many princes also had to ask their estates.** The **estates** represented the nobility, the church and the towns of a territory. The people of that territory had to pay any new tax. So the estates wanted a say, and the prince needed their consent.
+            **Many princes also had to ask their estates.** The **estates** represented the nobility, the church and the towns of a territory. The people of that territory had to pay any new tax. So the estates wanted a say, and the prince needed their consent. There were no elections in which everyone voted.
 
             **The price.** Palaces and festivities cost a great deal of money. So some princes ran into heavy debts.
 
@@ -117,7 +117,7 @@ blocks:
                 art: herrscher,
                 platz: mitte,
                 name: { de: Fürst, en: Prince },
-                zeile: { de: Herrscher eines Landes, en: ruler of a territory },
+                zeile: { de: regiert ein Land, en: rules a territory },
                 satzVon: { de: "Der Fürst", en: "The prince" },
                 satzNach: { de: "den Fürsten", en: "the prince" },
                 satzDat: { de: "dem Fürsten", en: "the prince" },
@@ -127,6 +127,7 @@ blocks:
                 art: amt,
                 platz: oben,
                 name: { de: Beamte, en: Officials },
+                zeile: { de: arbeiten für ihn, en: work for him },
                 satzVon: { de: "Die Beamten", en: "The officials" },
                 satzNach: { de: "die Beamten", en: "the officials" },
                 mehrzahl: true,
@@ -145,7 +146,7 @@ blocks:
                 art: versammlung,
                 platz: rechts,
                 name: { de: Landstände, en: Estates },
-                zeile: { de: reden bei Steuern mit, en: have a say in taxes },
+                zeile: { de: reden mit, en: have a say },
                 satzVon: { de: "Die Landstände", en: "The estates" },
                 satzNach: { de: "die Landstände", en: "the estates" },
                 mehrzahl: true,
@@ -155,6 +156,7 @@ blocks:
                 art: volk,
                 platz: unten,
                 name: { de: Untertanen, en: Subjects },
+                zeile: { de: alle im Land, en: everyone in the country },
                 satzVon: { de: "Die Untertanen", en: "The subjects" },
                 satzNach: { de: "die Untertanen", en: "the subjects" },
                 mehrzahl: true,
@@ -181,9 +183,9 @@ blocks:
             satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
             wegSatz: { de: "{satz}", en: "{satz}" }
             weg: { de: bis, en: until }
-            titel: { de: "Schaubild: Eine kleine Sonne in Deutschland", en: "Diagram: a little sun in Germany" }
+            titel: { de: "Schaubild: Die kleine Sonne eines Fürsten", en: "Diagram: a prince's little sun" }
             liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
-            volk: { de: Volk, en: People }
+            volk: { de: Menschen im Land, en: People in the country }
             amt: { de: Amt, en: Office }
             versammlung: { de: Gruppe mit Vorrechten, en: Privileged group }
             herrscher: { de: Herrscher, en: Ruler }
