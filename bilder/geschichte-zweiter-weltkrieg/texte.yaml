@@ -1,0 +1,95 @@
+# Quellentexte für geschichte-zweiter-weltkrieg. Wortlaut nur aus abgerufenen Quellen übernommen.
+- id: muenchner-abkommen-1938
+  wortlaut: |
+    GERMANY, the United Kingdom, France and Italy, taking into consideration the agreement, which has been already reached in principle for the cession to Germany of the Sudeten German territory, have agreed on the following terms and conditions governing the said cession and the measures consequent thereon, and by this agreement they each hold themselves responsible for the steps necessary to secure its fulfilment:
+    (1) The evacuation will begin on 1st October.
+    (2) The United Kingdom, France and Italy agree that the evacuation of the territory shall be completed by the 10th October, without any existing installations having been destroyed, and that the Czechoslovak Government will be held responsible for carrying out the evacuation without damage to the said installations.
+  sprache: "Englisch (Übersetzung; das deutsche Original wurde nicht abgerufen)"
+  autor: "Deutschland, Vereinigtes Königreich, Frankreich, Italien (Abkommen von München)"
+  jahr: 1938
+  quelle: https://avalon.law.yale.edu/imt/munich1.asp
+  lizenz: "gemeinfrei (amtlicher Vertragstext, Autoren 1938 Staatsorgane); Wiedergabe der Avalon Project (Yale Law School)"
+  hinweis: "Abkommen vom 29. September 1938 (unterzeichnet in der Nacht zum 30.9.). Ziffer (1) und (2) im Wortlaut der Avalon-Übersetzung; Einleitungssatz („Agreement concluded at Munich …“) weggelassen. Die Tschechoslowakei war nicht beteiligt."
+- id: geheimes-zusatzprotokoll-1939-art2
+  wortlaut: |
+    2. In the event of a territorial and political rearrangement of the areas belonging to the Polish state the spheres of influence of Germany and the U.S.S.R. shall be bounded approximately by the line of the rivers Narew, Vistula, and San. The question of whether the interests of both parties make desirable the maintenance of an independent Polish state and how such a state should be bounded can only be definitely determined in the course of further political developments. In any event both Governments will resolve this question by means of a friendly agreement.
+  sprache: "Englisch (Übersetzung)"
+  autor: "Joachim von Ribbentrop, Wjatscheslaw Molotow (Unterzeichner)"
+  jahr: 1939
+  quelle: https://avalon.law.yale.edu/20th_century/addsepro.asp
+  lizenz: "gemeinfrei (amtlicher Vertragstext); Wiedergabe der Avalon Project (Yale Law School)"
+  hinweis: "Geheimes Zusatzprotokoll zum deutsch-sowjetischen Nichtangriffsvertrag, Moskau, 23. August 1939, Ziffer 2. Das Protokoll endet: „This protocol shall be treated by both parties as strictly secret.“ Ein zweites Protokoll vom 28.9.1939 verschob die Linie."
+- id: chamberlain-1938-peace-for-our-time
+  wortlaut: |
+    My good friends, this is the second time in our history that there has come back from Germany to Downing Street peace with honour. I believe it is peace for our time.
+  sprache: "Englisch (Originalsprache; Mitschnitt/Zitat)"
+  autor: Neville Chamberlain
+  jahr: 1938
+  quelle: https://emersonkent.com/speeches/peace_in_our_time.htm
+  lizenz: "gemeinfrei (Autor †1940); kurzes Zitat"
+  hinweis: "Rede vor 10 Downing Street am Abend des 30.9.1938, nicht der Auftritt in Heston. Zweitquelle; der Satz „I believe it is peace for our time“ wird von USHMM (https://encyclopedia.ushmm.org/content/en/timeline-event/chamberlains-peace-for-our-time-speech) bestätigt. Fordham-Sourcebook (nach Shirer) gibt „peace in our time“ und „honor“ an; die Rede selbst sagt „for our time“. Maßgeblich ist „peace for our time“ (so im Typoskript der Rede, laut Orchestrator); die verbreitete Variante „peace in our time“ ist abweichend und sollte im Text als solche genannt werden."
+- id: hitler-reichstag-1939-09-01
+  wortlaut: |
+    Polen hat nun heute nacht zum erstenmal auf unserem eigenen Territorium auch durch reguläre Soldaten geschossen. Seit 5 Uhr 45 wird jetzt zurückgeschossen!
+  sprache: Deutsch
+  autor: Adolf Hitler
+  jahr: 1939
+  quelle: https://www.reichstagsprotokolle.de/Blatt2_n4_bsb00000613_00046.html
+  lizenz: "gemeinfrei (Stenographischer Bericht des Reichstags; Autor †1945)"
+  hinweis: "Reichstagssitzung am 1. September 1939, Stenographischer Bericht, gedruckte Seite 47 (Scan 48, rechte Spalte; Wortlaut am Scan geprüft; im Bericht „Seit 5 Uhr 45“, gebräuchlich „5.45 Uhr“). Die Behauptung ist falsch: Der Überfall war inszeniert (Überfall auf den Sender Gleiwitz) und der Angriff begann früher."
+- id: barbarossa-erlass-1941-zivilbevoelkerung
+  wortlaut: |
+    Das ist nur möglich, wenn die Truppe selbst sich gegen jede Bedrohung durch die feindliche Zivilbevölkerung schonungslos zur Wehr setzt.
+    2. Freischärler sind durch die Truppe im Kampf oder auf der Flucht schonungslos zu erledigen.
+    3. Auch alle anderen Angriffe feindlicher Zivilpersonen gegen die Wehrmacht, ihre Angehörigen und das Gefolge sind von der Truppe auf der Stelle mit den äußersten Mitteln bis zur Vernichtung des Angreifers niederzukämpfen.
+  sprache: Deutsch
+  autor: "Oberkommando der Wehrmacht (Wilhelm Keitel) im Auftrag Hitlers"
+  jahr: 1941
+  quelle: https://www.bpb.de/system/files/apuz_files/1957-27/APuZ_1957_27.pdf
+  lizenz: "gemeinfrei (amtlicher Erlass, § 5 UrhG); Abdruck in APuZ 1957/27, Dokument 22 (NOKW 3357)"
+  hinweis: "Erlass über die Ausübung der Kriegsgerichtsbarkeit im Gebiet „Barbarossa“ vom 13. Mai 1941. Der erste Satz steht in der Präambel, die Sätze 2 und 3 sind Abschnitt I, Ziffer 2 und 3. Abschrift aus OCR-Text des PDFs; Ziffer 1 („Kriegsgerichte und … Standgerichte“) wegen OCR-Unsicherheit weggelassen. Zivilisten wurden damit der Gerichtsbarkeit entzogen, Straftaten von Soldaten gegen Zivilisten blieben straffrei (Abschnitt II)."
+- id: weizsaecker-1985-tag-der-befreiung
+  wortlaut: |
+    Der 8. Mai war ein Tag der Befreiung. Er hat uns alle befreit von dem menschenverachtenden System der nationalsozialistischen Gewaltherrschaft. […] Wir dürfen den 8. Mai 1945 nicht vom 30. Januar 1933 trennen.
+  sprache: Deutsch
+  autor: Richard von Weizsäcker
+  jahr: 1985
+  quelle: https://www.chronik-der-mauer.de/system/files/dokument_pdf/57369_cdm-850508-weizsaecker-rede.pdf
+  lizenz: "Zitat (kurz) nach § 51 UrhG; Rede nicht gemeinfrei"
+  hinweis: "Rede zum 40. Jahrestag der Beendigung des Zweiten Weltkrieges im Bundestag, 8. Mai 1985; Abschrift der Chronik der Mauer. Auslassung […] markiert die Sätze zu den Leiden nach dem 8. Mai. Die offizielle Seite bundespraesident.de war nicht erreichbar."
+- id: zeugnis-feldpostbrief
+  wortlaut: |
+    Leider war es kein schönes Weihnachtsfest, von dem ich Dir berichten muß, aber wir hatten es recht gemütlich warm. Unsere Stellung liegt direkt an der Wolga. Wir haben Rum erwischt, er war etwas dünn, hat aber vortrefflich geschmeckt. […] Viermal habe ich jetzt schon Weihnachten im Kriege gefeiert, aber dieses Mal war es das traurigste Fest. Das muß alles nachgeholt werden, wenn der Krieg aus ist, und hoffentlich können wir das nächste Jahr Weihnachten zu Hause feiern.
+  sprache: Deutsch
+  autor: "Anonym (deutscher Soldat im Kessel von Stalingrad; Absender von der Zensur entfernt)"
+  jahr: 1942
+  quelle: https://www.bpb.de/system/files/apuz_files/1955-52/APuZ_1955_52.pdf
+  lizenz: "Brief eines Gefallenen/Vermissten, Verfasser anonym, Erstveröffentlichung 1950 (§ 66 UrhG: 70 Jahre nach Veröffentlichung abgelaufen); Abdruck in APuZ B 52/1955 „mit freundlicher Genehmigung“ des Verlags C. Bertelsmann. Eine freie Lizenz der Ausgabe ist NICHT belegt; hilfsweise kurzes Zitat (§ 51 UrhG)."
+  hinweis: "Brief Nr. 13 aus „Letzte Briefe aus Stalingrad“ (Gütersloh: C. Bertelsmann, „Das kleine Buch“ Nr. 60), abgedruckt in Aus Politik und Zeitgeschichte, Beilage B LII/55 vom 28.12.1955, S. 796 (rechte Spalte; Wortlaut am Seitenscan geprüft). Geschrieben nach Weihnachten 1942 an der Wolga. Auslassung […] markiert weggelassene Sätze zum Essen (Schinken, Pfannkuchen) im selben Absatz. Quellenkritik: Die Briefe wurden im Januar 1943 beschlagnahmt, Anschrift und Absender entfernt; Auswahl und Redaktion durch die Herausgeber, Echtheit/Bearbeitung ist in der Forschung umstritten und hier nicht geprüft. Kein Feldpost-Original, sondern Abschrift."
+- id: zeugnis-bombenkrieg-wolff-moenckeberg
+  wortlaut: |
+    In der Nacht vom Dienstag auf Mittwoch war nämlich wieder ein ganz schwerer Terrorangriff, mir schien er noch viel fürchterlicher als der am Sonnabend. […] Das Licht ging sofort aus, und wir saßen erst im Dunkeln, dann bei einem flackernden Lichtchen, alle mit nassen Tüchern um Nase und Mund, und das Getöse war derartig, die Einschläge so unausgesetzt, daß das ganze Haus wackelte und Mörtel herunterrieselte und Scheiben klirrten. […] Ich habe noch nie solche richtige Todesangst empfunden, solche Todesnähe.
+  sprache: "Deutsch (Originaltext des Briefs laut GHDI-Abdruck)"
+  autor: Mathilde Wolff-Mönckeberg
+  jahr: 1943
+  quelle: https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/ghdi:document-1588
+  lizenz: "Autorin † 1958, NICHT gemeinfrei (bis 2028 geschützt); Ausgabe 1980 geschützt. Nur kurzes Zitat (§ 51 UrhG) mit Quellenangabe; keine freie Lizenz belegt. Vor Veröffentlichung Rechte bzw. GHDI-Nutzungsbedingungen (Allgemeine Geschäftsbedingungen) prüfen."
+  hinweis: "Brief an ihre fünf erwachsenen Kinder, laut GHDI vom 24. August 1943 (nie abgeschickt). Quelle: Mathilde Wolff-Mönckeberg, Briefe, die sie nicht erreichten, hg. von Ruth Evans, Hamburg: Hoffmann und Campe 1980, S. 91–92 (Seitenzahl laut GHDI-Quellenangabe). Die Angabe „Nacht von Dienstag auf Mittwoch“ passt vermutlich zum 27./28. Juli 1943 (Feuersturm), das Datum des Briefs steht dagegen bei 24. August; Zuordnung nicht geprüft. „Terrorangriff“ ist die zeitgenössische Wortwahl der Briefschreiberin. Auslassungen […] markieren übersprungene Sätze desselben Absatzes. Ersatz für den bisherigen Eintrag zeugnis-bombenkrieg-kollwitz (Kollwitz-Tagebuch blieb unzugänglich)."
+- id: zeugnis-besatzung-polen
+  wortlaut: |
+    On October 17, 1939, at 8 a.m. I heard someone knocking at the door of my flat. […] I found there two German gendarmes, who roughly told me that in a few hours I had to be ready to travel with my children and everybody in the house. When I said that I had small children, that my husband was a prisoner of war, and that I could not get ready to travel in so short a time, the gendarmes answered that not only must I be ready, but that the flat must be swept, the plates and dishes washed and the keys left in the cupboards, so that the Germans who were to live in my house should have no trouble. […] Then they took us to the railway station, but only in the evening did they pack us into filthy goods trucks, the doors of which were then bolted and sealed. In these trucks, most of which were packed with forty people, we spent three days, without any possibility of getting out.
+  sprache: "Englisch (zeitgenössische Übersetzung der Aussage; polnisches Original nicht abgerufen)"
+  autor: "Frau J. K. aus Gdynia (anonymisierte Zeugenaussage)"
+  jahr: 1939
+  quelle: https://archive.org/details/TheBlackBookOfPoland
+  lizenz: "Anonyme Aussage, Buch 1942 erschienen (Verfasserschutz abgelaufen); Archive.org-Digitalisat mit Public Domain Mark (CC PDM 1.0) beim Item; kurzes Zitat."
+  hinweis: "Aussage „One of a hundred thousand“ (Deposition by Mrs. J. K., of Gdynia), in: The Black Book of Poland, New York: G. P. Putnam's Sons 1942, S. 184 (Seitenzahl nach Archive.org-OCR; Wortlaut am OCR-Text geprüft, Silbentrennung „gend-armes“ aufgelöst). Räumung von Gdynia, 17. Oktober 1939; die Familie wurde nach Częstochowa verschleppt. Quellenkritik: Sammlung der polnischen Exilregierung (Kriegspropaganda-Kontext, 1942), Aussage nicht unabhängig geprüft. Nichtjüdische Besatzungsopfer. Auslassungen […]: Wartezeit vor dem Haus und die Ankunft in Częstochowa samt Beschimpfung durch deutsche Soldaten am Schluss der Aussage wurden weggelassen."
+- id: zeugnis-flucht-1945
+  wortlaut: |
+    On the 21. January 1945 Lyck had to be evacuated. My mother, my sister and I took a sad farewell from my father, who had been called up to the Volkssturm, and also from my grandparents. […] We reached the shore of the Frisches Haff, took a breathing space of a few minutes and then proceeded on our march to the Nehrung on the other side. The ice was breaking and at some places we had to drag ourselves with pains through water 25 centimetres deep. We continually tried the surface with sticks.
+  sprache: "Englisch (Übersetzung aus dem Deutschen; deutsches Original vom 9.11.1951 nicht abgerufen)"
+  autor: "M. M. aus Lyck, Ostpreußen (anonymisierter Augenzeugenbericht eines Abiturienten bzw. einer Abiturientin)"
+  jahr: 1945
+  quelle: https://archive.org/details/documents-on-the-expulsion-of-the-german-population-from-the-territories-east-of
+  lizenz: "Anonymer Bericht; Edition Bonn 1960 (Bundesministerium für Vertriebene) mit Übersetzung von V. Stranders – NICHT als frei lizenziert belegt. Archive.org-Item trägt eine Public Domain Mark, gesetzt vom Uploader (nicht belastbar). Hilfsweise kurzes Zitat (§ 51 UrhG); Rechte vor Veröffentlichung klären."
+  hinweis: "Bericht Nr. 20 „Flight over the Haff to the west of the Reich“, in: The Expulsion of the German Population from the Territories East of the Oder-Neisse-Line (Auswahl und Übersetzung aus: Dokumentation der Vertreibung der Deutschen aus Ost-Mitteleuropa, Bd. I,1 und I,2, hg. von Theodor Schieder), Bonn 1960, S. 133–134 (Seitenzahl nach OCR-Text, am Scan nicht geprüft). Flucht von Lyck über das Frische Haff im Januar/Februar 1945. Auslassung […] markiert den Weg von Lyck über Rastenburg, Bartenstein und Braunsberg bis zum Frischen Haff. Quellenkritik: Staatlich herausgegebene Dokumentation (Bundesvertriebenenministerium), Bericht 1951 niedergeschrieben. Sätze über Leichen und Verzweiflungstaten im weiteren Bericht wurden bewusst nicht übernommen."

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemeinsame Konzepte der Geschichte-Explainer – Mockups</title>
+<meta name="claude:search" content="Übersicht über acht Mockups gemeinsamer Lernwerkzeuge für Geschichte-Explainer: Zeitstrahl, Quellenkärtchen, Karte im Wandel, Verfassungsschaubild, Gesellschaftspyramide, Verlaufskurve, Perspektiven und Leitfrage. Jede Seite zeigt Aussehen und Bedienung mit klickbaren Beispielübungen und offenen Punkten.">
+<link rel="stylesheet" href="mockup.css">
+<style>
+  ul.konzepte { list-style: none; padding: 0; display: grid; gap: .5rem; }
+  ul.konzepte a { display: block; padding: .6rem .8rem; border: 1px solid var(--page-border-soft); border-radius: .4rem;
+    background: var(--page-surface); text-decoration: none; color: var(--page-text); }
+  ul.konzepte a:hover, ul.konzepte a:focus-visible { border-color: var(--page-accent); }
+  ul.konzepte b { color: var(--page-accent); margin-right: .4rem; }
+  ul.konzepte small { display: block; color: var(--page-muted); }
+  .epochen { display: flex; gap: .3rem; flex-wrap: wrap; }
+  .epochen span { padding: .2rem .5rem; border-radius: .3rem; font-weight: 700; font-size: .85rem; border: 2px solid currentColor; }
+</style>
+</head>
+<body>
+<main>
+<div class="blatt">
+  <p class="kennung">Branch <code>konzepte/geschichte</code> · wird nie gemergt · lernapps/apps#546</p>
+  <h1>Gemeinsame Konzepte Geschichte – Mockups</h1>
+  <p class="hinweis">Eigene Komponenten nur dort, wo eine besondere Darbietung nötig ist. Wer eine zuerst braucht, baut sie; alle anderen kopieren. Vom Menschen bestätigt am 17.12.2026.</p>
+  <p class="mini">Epochenfarben (Farbe und Muster), gleich in allen Werkzeugen:</p>
+  <div class="epochen"><span class="ep-ur">Urgeschichte</span><span class="ep-antike">Antike</span><span class="ep-ma">Mittelalter</span><span class="ep-nz">Neuzeit</span><span class="ep-zg">Zeitgeschichte?</span></div>
+  <ul class="konzepte">
+    <li><a href="G-01-zeitstrahl.html"><b>G-01</b>Zeitstrahl<small>baut #497 · alle 24 · Epochen, Abschnitt des Explainers, Maßstäbe</small></a></li>
+    <li><a href="G-02-karte.html"><b>G-02</b>Karte im Wandel<small>baut #503 · 15 Explainer · Stände umschalten, Neues hervorheben</small></a></li>
+    <li><a href="G-03-schaubild.html"><b>G-03</b>Schaubild: Wer bestimmt?<small>baut #503 · 8 Explainer · Verfassungen, gestrichene Rechte, Sonne</small></a></li>
+    <li><a href="G-04-verlaufskurve.html"><b>G-04</b>Verlaufskurve<small>baut #515 · #520, #525 · Revolutionskurve, Fieberkurve, Krisenbarometer</small></a></li>
+  </ul>
+  <p class="mini">Alle vier sind reine Anzeigen. Geübt wird mit den Blöcken der Plattform. Quellen, Kärtchen, Pyramiden,
+    Stimmen und Leitfragen brauchen keine Komponente: Sie stehen in der README als Konventionen mit <code>quote</code>,
+    <code>figure</code>, <code>table</code>, <code>labelled-figure</code> und <code>text</code>.</p>
+</div>
+</main>
+</body>
+</html>
