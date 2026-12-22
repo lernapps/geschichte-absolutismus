@@ -1,0 +1,400 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Kleine Sonnen – Fürsten in Deutschland
+  en: Little suns – princes in Germany
+description:
+  de: An Beispielen zeigen, wie deutsche Fürsten Ludwig XIV. nachahmten, und ein Schloss in der Region untersuchen.
+  en: Show with examples how German princes copied Louis XIV, and look at a palace in your region.
+competencies: [absolutismus-in-deutschland]
+scope:
+  de: "Damals gab es in Deutschland viele Gebiete, jedes mit einem Fürsten. Viele ahmten Versailles nach, um selbst mächtig zu wirken: Bergpark Wilhelmshöhe in Kassel (Landgraf Karl, ab 1696), Residenz Würzburg (Fürstbischof Schönborn, ab 1720), Augustusburg in Brühl (Kurfürst Clemens August, ab 1725), Karlsruhe (Markgraf Karl Wilhelm, ab 1715, strahlenförmige Straßen). Sie waren schwächer als der französische König: Über ihnen stand der Kaiser, und viele brauchten bei Steuern die Zustimmung der Landstände (Adel, Kirche, Städte), weil die Menschen des Landes neue Steuern zahlen mussten. Manche verschuldeten sich. Zum Schluss des Kapitels: Ludwig XIV. zeigte seine Macht mit Porträt, Schloss, Hof und der Denkschrift. In Versailles wollte der König den Adel beobachten und abhängig machen; die Adligen suchten Ansehen, Ehren und Ämter."
+  en: "Germany then had many territories, each with a prince. Many copied Versailles to seem powerful themselves: the Bergpark Wilhelmshöhe in Kassel (Landgrave Charles, from 1696), the Würzburg Residence (Prince-bishop Schönborn, from 1720), Augustusburg in Brühl (Elector Clemens August, from 1725), Karlsruhe (Margrave Charles William, from 1715, roads like rays). They were weaker than the French king: the emperor stood above them, and many needed the consent of the estates (nobility, church, towns) for taxes, because the people of the territory had to pay new ones. Some ran into debt. To end the chapter: Louis XIV showed his power with the portrait, the palace, the court and the memoir. At Versailles the king wanted to watch the nobility and make it dependent; the nobles sought respect, honours and offices."
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Ein Schloss in deiner Nähe, en: A palace near you }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Das kannst du nach dieser Seite:** an einem Beispiel aus deiner Region zeigen, wie deutsche Fürsten König Ludwig XIV. von Frankreich nachahmten.
+
+            Deutschland bestand damals aus vielen einzelnen Gebieten. In jedem herrschte ein **Fürst**. Herzog, Landgraf, Markgraf, Kurfürst und Fürstbischof sind Arten von Fürsten.
+
+            Ludwig XIV. hatte in Versailles gezeigt, wie ein mächtiger Herrscher auftritt. Viele Fürsten wollten ebenso mächtig wirken. Deshalb wünschten sie sich ein „kleines Versailles“: ein großes Schloss, einen Garten und einen **Hof** (der Fürst mit Familie, Adligen und Dienern) mit strengen Regeln.
+
+            Wo entstanden solche Schlösser, und was war an ihnen besonders? Die Tabelle zeigt vier Beispiele.
+          en: |
+            **After this page you can** show with an example from your region how German princes copied King Louis XIV of France.
+
+            Germany then consisted of many separate territories. Each was ruled by a **prince**. Duke, landgrave, margrave, elector and prince-bishop are kinds of prince.
+
+            At Versailles Louis XIV had shown how a powerful ruler appears. Many princes wanted to seem just as powerful. So they wished for a "little Versailles": a large palace, a garden and a **court** (the prince with his family, nobles and servants) with strict rules.
+
+            Where were such palaces built, and what was special about them? The table shows four examples.
+      - type: table
+        caption: { de: Vier Schlösser deutscher Fürsten, en: Four palaces of German princes }
+        header:
+          - { de: "Schloss oder Anlage", en: "Palace or grounds" }
+          - { de: "Fürst und Besonderes", en: "Prince and special feature" }
+        rowHeaders: true
+        rows:
+          - - { de: "Bergpark Wilhelmshöhe, Kassel (Hessen)", en: "Bergpark Wilhelmshöhe, Kassel (Hesse)" }
+            - {
+                de: "Landgraf Karl ließ ab 1696 den Park gestalten, mit einer Herkules-Figur und Wasserkaskaden (Wasser, das über Stufen fällt).",
+                en: "From 1696 Landgrave Charles had the park laid out, with a Hercules statue and water cascades (water falling over steps).",
+              }
+          - - { de: "Residenz Würzburg (Bayern)", en: "Würzburg Residence (Bavaria)" }
+            - {
+                de: "Fürstbischof Schönborn (ein Bischof, der auch als Fürst herrschte) ließ ab 1720 bauen. Berühmt ist das prächtige Treppenhaus. Sein Deckenbild entstand später, um 1750.",
+                en: "Prince-bishop Schönborn (a bishop who also ruled as a prince) had it built from 1720. Its splendid staircase is famous. The ceiling painting came later, about 1750.",
+              }
+          - - { de: "Augustusburg, Brühl (NRW)", en: "Augustusburg, Brühl (NRW)" }
+            - {
+                de: "Kurfürst Clemens August ließ ab 1725 Schloss und Garten für Feste gestalten.",
+                en: "From 1725 Elector Clemens August had a palace and garden created for festivities.",
+              }
+          - - { de: "Karlsruhe (Baden-Württemberg)", en: "Karlsruhe (Baden-Württemberg)" }
+            - {
+                de: "Markgraf Karl Wilhelm ließ ab 1715 bauen. Die Straßen laufen wie Strahlen auf das Schloss zu.",
+                en: "Margrave Charles William had it built from 1715. The roads run towards the palace like rays.",
+              }
+      - type: text
+        text:
+          de: |
+            Wie ist eine solche Stadt um das Schloss herum angelegt? Das zeigt das Bild von Karlsruhe.
+          en: |
+            How is such a town laid out around the palace? The picture of Karlsruhe shows you.
+      - type: figure
+        image: images/karlsruhe-bodenehr-1721.jpg
+        alt:
+          de: "Kolorierter Kupferstich: Von einem Turm in der Mitte gehen fächerförmig Straßen und Alleen in einen Wald, unten liegen die Gärten und Häuser der Stadt."
+          en: "Coloured engraving: avenues fan out from a central tower into a forest; the gardens and houses of the town lie below."
+        caption:
+          de: "Karlsruhe 1721, Kupferstich von Gabriel Bodenehr (gemeinfrei). Straßen laufen wie Strahlen auf das Schloss zu."
+          en: "Karlsruhe in 1721, engraving by Gabriel Bodenehr (public domain). Roads run towards the palace like rays."
+        source: { de: "Wikimedia Commons", en: "Wikimedia Commons" }
+        licence: LicenseRef-PD
+        author: Gabriel Bodenehr
+  - type: section
+    id: erklaerung
+    title: { de: "Nachahmen, aber nicht ganz gleich", en: "Copying, but not quite the same" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Warum ahmten die Fürsten Versailles nach?** Sie wollten zeigen, dass auch sie mächtige Herrscher waren.
+
+            **Trotzdem waren sie weniger mächtig als der französische König.** Über ihnen stand der **Kaiser** des Heiligen Römischen Reiches. So hieß das Reich, zu dem die deutschen Länder gehörten.
+
+            **Außerdem mussten viele Fürsten ihre Landstände fragen.** Die **Landstände** vertraten den Adel, die Kirche und die Städte eines Landes. Neue Steuern mussten die Menschen dieses Landes bezahlen. Deshalb wollten die Landstände mitbestimmen, und der Fürst brauchte ihre Zustimmung. Wahlen, bei denen alle abstimmen, gab es damals nicht.
+
+            **Der Preis.** Schlösser und Feste kosteten sehr viel Geld. Manche Fürsten machten deshalb hohe Schulden.
+
+            Wer konnte also bei einem deutschen Fürsten mitreden, und wer zahlte? Das zeigt das Schaubild. **Beamte** sind Menschen, die für den Fürsten das Land verwalten. **Untertanen** sind alle, über die er herrscht, auch Bürger und Bauern.
+          en: |
+            **Why did the princes copy Versailles?** They wanted to show that they were powerful rulers too.
+
+            **Even so, they were less powerful than the French king.** Above them stood the **emperor** of the Holy Roman Empire. That was the name of the empire the German territories belonged to.
+
+            **Many princes also had to ask their estates.** The **estates** represented the nobility, the church and the towns of a territory. The people of that territory had to pay any new tax. So the estates wanted a say, and the prince needed their consent. There were no elections in which everyone voted.
+
+            **The price.** Palaces and festivities cost a great deal of money. So some princes ran into heavy debts.
+
+            So who had a say when a German prince ruled, and who paid? The diagram shows this. **Officials** are people who run the territory for the prince. **Subjects** are everyone he rules, including townspeople and peasants.
+      - type: definition
+        term: { de: Landstände, en: Estates }
+        explanation:
+          de: Vertreter von Adel, Kirche und Städten eines Landes, die bei Steuern mitreden durften.
+          en: Representatives of the nobility, church and towns of a territory who had a say in taxes.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          form: sonne
+          kaesten:
+            - {
+                id: fuerst,
+                art: herrscher,
+                platz: mitte,
+                name: { de: Fürst, en: Prince },
+                zeile: { de: regiert ein Land, en: rules a territory },
+                satzVon: { de: "Der Fürst", en: "The prince" },
+                satzNach: { de: "den Fürsten", en: "the prince" },
+                satzDat: { de: "dem Fürsten", en: "the prince" },
+              }
+            - {
+                id: beamte,
+                art: amt,
+                platz: oben,
+                name: { de: Beamte, en: Officials },
+                zeile: { de: arbeiten für ihn, en: work for him },
+                satzVon: { de: "Die Beamten", en: "The officials" },
+                satzNach: { de: "die Beamten", en: "the officials" },
+                mehrzahl: true,
+              }
+            - {
+                id: kaiser,
+                art: amt,
+                platz: links,
+                name: { de: Kaiser, en: Emperor },
+                zeile: { de: über den Fürsten, en: above the princes },
+                satzVon: { de: "Der Kaiser", en: "The emperor" },
+                satzNach: { de: "den Kaiser", en: "the emperor" },
+              }
+            - {
+                id: staende,
+                art: versammlung,
+                platz: rechts,
+                name: { de: Landstände, en: Estates },
+                zeile: { de: reden mit, en: have a say },
+                satzVon: { de: "Die Landstände", en: "The estates" },
+                satzNach: { de: "die Landstände", en: "the estates" },
+                mehrzahl: true,
+              }
+            - {
+                id: volk,
+                art: volk,
+                platz: unten,
+                name: { de: Untertanen, en: Subjects },
+                zeile: { de: alle im Land, en: everyone in the country },
+                satzVon: { de: "Die Untertanen", en: "The subjects" },
+                satzNach: { de: "die Untertanen", en: "the subjects" },
+                mehrzahl: true,
+              }
+          pfeile:
+            - { von: fuerst, nach: beamte, verb: ernennt }
+            - { von: kaiser, nach: fuerst, verb: kontrolliert }
+            - { von: staende, nach: fuerst, verb: beschliesst }
+            - { von: volk, nach: fuerst, verb: zahlt }
+          verben:
+            - { id: ernennt, text: { de: ernennt, en: appoints }, mehr: { de: ernennen, en: appoint } }
+            - { id: kontrolliert, text: { de: begrenzt, en: limits }, mehr: { de: begrenzen, en: limit } }
+            - {
+                id: beschliesst,
+                text: { de: "bewilligt Steuern für", en: "approves taxes for" },
+                mehr: { de: "bewilligen Steuern für", en: "approve taxes for" },
+              }
+            - {
+                id: zahlt,
+                text: { de: "zahlt Steuern an", en: "pays taxes to" },
+                mehr: { de: "zahlen Steuern an", en: "pay taxes to" },
+              }
+          texte:
+            satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+            wegSatz: { de: "{satz}", en: "{satz}" }
+            weg: { de: bis, en: until }
+            titel: { de: "Schaubild: Die kleine Sonne eines Fürsten", en: "Diagram: a prince's little sun" }
+            liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+            volk: { de: Menschen im Land, en: People in the country }
+            amt: { de: Amt, en: Office }
+            versammlung: { de: Gruppe mit Vorrechten, en: Privileged group }
+            herrscher: { de: Herrscher, en: Ruler }
+        nojs:
+          de: "Schaubild: Der Fürst ernennt Beamte. Der Kaiser begrenzt den Fürsten. Die Landstände bewilligen Steuern für den Fürsten. Die Untertanen zahlen Steuern an den Fürsten."
+          en: "Diagram: The prince appoints officials. The emperor limits the prince. The estates approve taxes for the prince. The subjects pay taxes to the prince."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: fuersten-einstieg
+        text:
+          de: "Der Markgraf von Karlsruhe, ein deutscher Fürst, ließ die Straßen wie Strahlen auf sein Schloss zulaufen. Was hat er mit König Ludwig XIV. gemeinsam, und was unterscheidet die beiden?"
+          en: "The margrave of Karlsruhe, a German prince, had the roads run towards his palace like rays. What does he share with King Louis XIV, and how do they differ?"
+        options:
+          - text:
+              de: "Er zeigt sich als Mitte; über ihm steht aber der französische König."
+              en: "He shows himself as the centre, but the French king rules above him."
+            correct: false
+            info:
+              de: "Die deutschen Fürsten ahmten den französischen König nach, gehörten aber nicht zu seinem Reich."
+              en: "The German princes copied the French king but did not belong to his kingdom."
+          - text:
+              de: "Er zeigt sich als Mitte; über ihm steht aber noch der Kaiser."
+              en: "He shows himself as the centre, but the emperor still stands above him."
+            correct: true
+            info:
+              de: "Die Form erinnert an die Sonne Ludwigs. Seine Macht war trotzdem kleiner."
+              en: "The shape recalls Louis's sun. His power was still smaller."
+          - text:
+              de: "Er zeigt sich als Mitte; deshalb steht sogar der Kaiser unter ihm."
+              en: "He shows himself as the centre, so even the emperor stands below him."
+            correct: false
+            info:
+              de: "Eine Stadtanlage ändert nicht, wer im Reich über wem steht."
+              en: "The layout of a town does not change who stands above whom in the empire."
+        explanation:
+          de: "Die Anlage von Karlsruhe zeigt den Herrscher als Mitte, wie in Versailles. Aber die deutschen Länder gehörten zum Heiligen Römischen Reich, und dort stand der Kaiser über den Fürsten."
+          en: "The layout of Karlsruhe shows the ruler as the centre, as at Versailles. But the German territories belonged to the Holy Roman Empire, where the emperor stood above the princes."
+      - type: true-false
+        id: fuersten-macht
+        text:
+          de: "Die Macht vieler deutscher Fürsten wurde nur von oben begrenzt, nämlich durch den Kaiser."
+          en: "The power of many German princes was limited only from above, by the emperor."
+        answer: false
+        explanation:
+          de: "Auch im eigenen Land gab es eine Grenze: Bei Steuern mussten viele Fürsten die Landstände fragen."
+          en: "There was also a limit inside their own territory: many princes had to ask the estates about taxes."
+      - type: multiple-choice
+        id: fuersten-merkmale
+        text:
+          de: "Du besuchst in deiner Region das Schloss eines deutschen Fürsten, der König Ludwig XIV. nachahmte. Woran kannst du das erkennen? Wähle alle richtigen Antworten."
+          en: "In your region you visit the palace of a German prince who copied King Louis XIV. How can you tell? Choose all the right answers."
+        options:
+          - text:
+              de: "An einem Garten mit einer geraden Mittelachse"
+              en: "From a garden with a straight central axis"
+            correct: true
+            info:
+              de: "Das war in Versailles so und sollte Eindruck machen."
+              en: "That was so at Versailles and was meant to impress."
+          - text:
+              de: "An einem Saal, in dem der Kaiser dem Fürsten jede Ausgabe befiehlt"
+              en: "From a hall where the emperor orders the prince every expense"
+            correct: false
+            info:
+              de: "So etwas gab es in Versailles nicht: Dort befahl der König selbst."
+              en: "There was nothing like that at Versailles: there the king himself gave the orders."
+          - text:
+              de: "An prunkvollen Sälen für Feste und Empfänge"
+              en: "From splendid halls for festivities and receptions"
+            correct: true
+            info:
+              de: "Der Hof zeigte so seinen Reichtum und seine Macht."
+              en: "The court showed its wealth and power this way."
+          - text:
+              de: "An Straßen, die auf das Schloss zulaufen"
+              en: "From roads that run towards the palace"
+            correct: true
+            info:
+              de: "Wie in Versailles und Karlsruhe: Das Schloss ist die Mitte."
+              en: "As at Versailles and Karlsruhe: the palace is the centre."
+        explanation:
+          de: "Achte bei einem Schloss auf Garten, Säle und Straßen. Du findest vielleicht nicht alles, weil sich nicht jeder Fürst ein so großes Vorbild leisten konnte."
+          en: "At a palace, look at the garden, the halls and the roads. You may not find all of them, because not every prince could afford to follow such a grand example."
+      - type: single-choice
+        id: fuersten-grenze
+        text:
+          de: "Ein deutscher Fürst will für sein neues Schloss eine neue Steuer einführen. Was musste er in vielen deutschen Ländern vorher tun?"
+          en: "A German prince wants to introduce a new tax for his new palace. What did he have to do first in many German territories?"
+        options:
+          - text:
+              de: "Den Kaiser bitten, die neue Steuer für ihn einzusammeln"
+              en: "Ask the emperor to collect the new tax for him"
+            correct: false
+            info:
+              de: "Der Kaiser stand über den Fürsten, sammelte aber keine Steuern für sie ein."
+              en: "The emperor stood above the princes but did not collect taxes for them."
+          - text:
+              de: "Alle Bürger und Bauern in einer Wahl abstimmen lassen"
+              en: "Let all townspeople and peasants vote in an election"
+            correct: false
+            info:
+              de: "Solche Wahlen für alle gab es noch nicht."
+              en: "There were no such elections for everyone yet."
+          - text:
+              de: "Die Vertreter von Adel, Kirche und Städten um Zustimmung bitten"
+              en: "Ask the representatives of nobility, church and towns for consent"
+            correct: true
+            info:
+              de: "Diese Vertreter, die Landstände, redeten bei Steuern mit."
+              en: "These representatives, the estates, had a say in taxes."
+          - text:
+              de: "Die Erlaubnis des französischen Königs als seines Vorbilds einholen"
+              en: "Get permission from the French king, his role model"
+            correct: false
+            info:
+              de: "Ein Vorbild nachzuahmen heißt nicht, ihm zu gehorchen."
+              en: "Copying a role model does not mean obeying him."
+        explanation:
+          de: "Die Landstände begrenzten in vielen Ländern die Macht des Fürsten. In Frankreich waren solche Grenzen viel schwächer."
+          en: "In many territories the estates limited the prince's power. In France such limits were much weaker."
+  - type: section
+    id: urteil
+    title: { de: Urteil und Gegenwart, en: Judgement and the present }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie zeigte Ludwig XIV., dass er der Mächtigste im Land war?** Überlege dir Belege von den Seiten dieses Kapitels.
+
+            **Was bleibt heute?** Viele Schlösser sind heute Museen oder Parks, die du besuchen kannst. Suche eines in deiner Nähe. Frage dich dort: Wo steht das Schloss, und welche Zeichen der Macht findest du?
+          en: |
+            **Key question: How did Louis XIV show that he was the most powerful man in the country?** Think of evidence from the pages of this chapter.
+
+            **What is left today?** Many palaces are now museums or parks that you can visit. Find one near you. Ask yourself there: where does the palace stand, and which signs of power can you find?
+      - type: multiple-choice
+        id: fuersten-urteil
+        text:
+          de: "Womit zeigte König Ludwig XIV. von Frankreich, dass er der Mächtigste im Land war? Wähle alle richtigen Belege."
+          en: "How did King Louis XIV of France show that he was the most powerful man in the country? Choose all the right pieces of evidence."
+        options:
+          - text:
+              de: "Er ließ sich mit Krone, Zepter und prächtigem Mantel malen."
+              en: "He had himself painted with crown, sceptre and a splendid cloak."
+            correct: true
+            info:
+              de: "Das Porträt zeigt Zeichen der Herrschaft."
+              en: "The portrait shows signs of rule."
+          - text:
+              de: "Er holte die vornehmen Adligen in sein Schloss Versailles."
+              en: "He brought the high-ranking nobles to his palace of Versailles."
+            correct: true
+            info:
+              de: "Dort konnte er sie beobachten."
+              en: "There he could watch them."
+          - text:
+              de: "Er erledigte alle Aufgaben im Land selbst, ohne Beamte."
+              en: "He did every task in the country himself, without officials."
+            correct: false
+            info:
+              de: "Auch ein mächtiger König brauchte Beamte."
+              en: "Even a powerful king needed officials."
+          - text:
+              de: "Er ließ aufschreiben, nur Gott dürfe ihn prüfen."
+              en: "He had it written down that only God may examine him."
+            correct: true
+            info:
+              de: "Das ist das Gottesgnadentum."
+              en: "That is the divine right of kings."
+        explanation:
+          de: "Bild, Schloss, Hof und Worte zeigten dasselbe: Der König ist die Mitte und steht über allen."
+          en: "Picture, palace, court and words showed the same: the king is the centre and stands above all."
+      - type: text
+        text:
+          de: |
+            Ludwig XIV. zeigte seine Macht also mit Bild, Schloss, Hof und Worten. Besonders deutlich wurde das am Hof, weil dort der König und die Adligen zusammenlebten.
+
+            Aber jede Seite wollte dabei etwas anderes. Beschreibe das zum Schluss selbst.
+          en: |
+            So Louis XIV showed his power with a picture, a palace, his court and words. It was especially clear at court, because there the king and the nobles lived together.
+
+            But each side wanted something different. To finish, describe this yourself.
+      - type: open-task
+        id: versailles-lage
+        task:
+          de: "König Ludwig XIV. von Frankreich wollte allein regieren. Viele vornehme Adlige lebten bei ihm im Schloss Versailles. Beschreibe in eigenen Worten, wie die Lage dort war und was den König und die Adligen dazu brachte, so zusammenzuleben."
+          en: "King Louis XIV of France wanted to rule alone. Many high-ranking nobles lived with him at his palace of Versailles. Describe in your own words what the situation there was like and what made the king and the nobles live together in this way."
+        points:
+          - text:
+              de: "Die Lage: Der Hof lebte im Schloss, der König bestimmte, wer ihm nah sein durfte, und strenge Regeln ordneten den Tag."
+              en: "The situation: the court lived in the palace, the king decided who could be close to him, and strict rules organised the day."
+            source: /sonnenkoenig/versailles/#erklaerung
+          - text:
+              de: "Der König: Er wollte die Adligen beobachten und von sich abhängig machen und seine Macht zeigen."
+              en: "The king: he wanted to watch the nobles, make them depend on him and show his power."
+            source: /sonnenkoenig/versailles/#erklaerung
+          - text:
+              de: "Die Adligen: Sie wollten Ansehen, Ehren und Ämter, und die verteilte der König."
+              en: "The nobles: they wanted respect, honours and offices, and the king handed these out."
+            source: /sonnenkoenig/versailles/#erklaerung
+          - text:
+              de: "Ganze Sätze, die Gründe nennen (weil …, deshalb …)."
+              en: "Whole sentences that give reasons (because …, so …)."
+            kind: form
+        solution:
+          de: "Ab 1682 lebte der Hof im Schloss Versailles. Der König bestimmte dort, wer ihm nah sein durfte, und strenge Regeln ordneten den Tag. Der König wollte die vornehmen Adligen bei sich haben, weil er sie so beobachten konnte. Außerdem machte er sie von sich abhängig und zeigte allen seine Macht. Die Adligen wollten Ansehen, Ehren und Ämter. Weil nur der König sie verteilte, suchten sie seine Nähe."
+          en: "From 1682 the court lived at the palace of Versailles. There the king decided who could be close to him, and strict rules organised the day. The king wanted the high-ranking nobles with him because this way he could watch them. He also made them depend on him and showed everyone his power. The nobles wanted respect, honours and offices. Because only the king handed these out, they tried to be close to him."
+        hint:
+          de: "Frage für jede Seite einzeln: Was wollte der König? Was wollten die Adligen?"
+          en: "Ask for each side separately: what did the king want? What did the nobles want?"

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/fruehe-neuzeit
+title:
+  de: "Der Staat bin ich: Absolutismus"
+  en: "I am the state: absolutism"
+intro:
+  de: |
+    Im 17. und 18. Jahrhundert wollten viele Fürsten in Europa allein bestimmen. Ludwig XIV. von Frankreich war ihr großes Vorbild. Ein Schaubild begleitet dich: eine Sonne mit dem König in der Mitte. Auf mehreren Seiten kommt etwas Neues dazu. Du lernst, wie er seine Macht zeigte und wie daraus ein Staat mit Beamten, Heer und Steuern wurde.
+  en: |
+    In the 17th and 18th centuries many rulers in Europe wanted to decide everything alone. Louis XIV of France was their great example. A diagram goes with you: a sun with the king in the middle. Several pages add something new to it. You learn how he showed his power and how it led to a state with officials, an army and taxes.
+scope:
+  text:
+    de: Absolutismus am Beispiel Ludwigs XIV. und der Staat mit Wirtschaft, Beamten, Steuern und Heer.
+    en: Absolutism with the example of Louis XIV, and the state with its economy, officials, taxes and army.
+  out:
+    - { de: Die Französische Revolution, en: The French Revolution }
+    - { de: Die Aufklärung, en: The Enlightenment }
+languages: [de, en]
+chapters: [sonnenkoenig, staat-und-wirtschaft]

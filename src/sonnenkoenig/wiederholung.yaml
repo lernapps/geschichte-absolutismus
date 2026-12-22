@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Herrschaftsformen kurz wiederholen und den Zeitstrahl ansehen.
+  en: A short reminder of forms of government, and the timeline.
+recap: geschichte/herrschaftsformen
+scope:
+  de: "Eine Wiederholung vor dem Kapitel über Ludwig XIV. Drei Formen der Herrschaft werden unterschieden: Bei der Monarchie liegt sie bei einer Person (König oder Kaiser), bei der Aristokratie bei wenigen Adligen, bei der Demokratie beim Volk, dessen Bürger mitbestimmen. Die Zeit des Absolutismus reicht ungefähr von 1650 bis 1789 und gehört zur Neuzeit. Die Frage des Kapitels ist, womit Ludwig XIV. seine überlegene Macht sichtbar machte."
+  en: "A recap before the chapter on Louis XIV. Three kinds of rule are told apart: in a monarchy one person rules (king or emperor), in an aristocracy a few nobles, in a democracy the people, whose citizens have a say. The age of absolutism runs roughly from 1650 to 1789 and belongs to modern times. The question of the chapter is how Louis XIV made his superior power visible."
+blocks:
+  - type: text
+    text:
+      de: |
+        **Leitfrage: Wie zeigte Ludwig XIV., dass er der Mächtigste im Land war?**
+
+        Prüfe kurz, ob du das schon kannst: „Ich kann Monarchie, Aristokratie und Demokratie unterscheiden.“
+
+        In einer **Monarchie** (Herrschaft eines Einzelnen) herrscht ein König oder Kaiser.
+
+        In einer **Aristokratie** (Herrschaft des Adels) herrscht eine kleine Gruppe von Adligen. Adlige sind Menschen aus vornehmen Familien, die besondere Vorrechte haben.
+
+        In einer **Demokratie** (Herrschaft des Volkes) bestimmen die Bürger mit.
+
+        Ludwig XIV. war ein Monarch: Er herrschte als König von Frankreich. Er wollte dabei ganz allein bestimmen. Diese Art zu herrschen heißt **Absolutismus**.
+
+        Wann war das? Das zeigt der **Zeitstrahl**. Er läuft von links (früher) nach rechts (heute). Die farbigen Felder sind große Zeitalter. Das Zeichen ≈ heißt: Die Urgeschichte ist stark verkürzt.
+
+        Der dunkle Balken darunter markiert die Zeit des Absolutismus. Anklicken kannst du nichts, du liest nur ab. Ludwig war von 1643 bis 1715 König.
+      en: |
+        **Key question: How did Louis XIV show that he was the most powerful man in the country?**
+
+        Quickly check whether you can do this already: "I can tell monarchy, aristocracy and democracy apart."
+
+        In a **monarchy** (rule by one person) a king or emperor rules.
+
+        In an **aristocracy** (rule by the nobility) a small group of nobles rules. Nobles are people from high-ranking families who have special privileges.
+
+        In a **democracy** (rule by the people) citizens have a say.
+
+        Louis XIV was a monarch: he ruled as king of France. He wanted to decide everything alone. This way of ruling is called **absolutism**.
+
+        When was that? The **timeline** shows it. It runs from left (earlier) to right (today). The coloured fields are great ages. The sign ≈ means that prehistory is strongly shortened.
+
+        The dark bar below marks the age of absolutism. There is nothing to click, you just read it. Louis was king from 1643 to 1715.
+  - type: vue-component
+    component: ZeitstrahlAnzeige
+    props:
+      massstab: gross
+      abschnitt: { von: 1650, bis: 1789, name: { de: Absolutismus, en: Absolutism } }
+      texte:
+        massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+        kaestchen: { de: "", en: "" }
+        satz:
+          de: "Zeitstrahl: Der Absolutismus liegt in der Neuzeit, von etwa 1650 bis 1789."
+          en: "Timeline: Absolutism lies in modern times, from about 1650 to 1789."
+        ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+        antike: { de: "Antike", en: "Ancient times" }
+        mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+        neuzeit: { de: "Neuzeit", en: "Modern times" }
+        schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+        christi: { de: "Christi Geburt", en: "Birth of Christ" }
+        heute: { de: "heute", en: "today" }
+        vChr: { de: "v. Chr.", en: "BC" }
+        ereignisse: { de: "Eingetragen:", en: "Marked:" }
+        davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+    nojs:
+      de: "Zeitstrahl: Der Absolutismus liegt in der Neuzeit, von etwa 1650 bis 1789."
+      en: "Timeline: Absolutism lies in modern times, from about 1650 to 1789."
