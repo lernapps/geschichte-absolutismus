@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Der Staat bin 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,15 +45,21 @@ Erklären, wie das Schloss Versailles und das Leben am Hof die Macht des Königs
 
 ### Ein Porträt entschlüsseln
 
-**Das kannst du nach dieser Seite:** erklären, wie Schloss und Hofleben die Macht des Königs zeigen sollten. Du hast schon gelernt: Der König ist im Absolutismus der Herrscher über alles. Wie zeigt man das, ohne ein Wort zu sagen?
+**Das kannst du nach dieser Seite:** erklären, wie das Schloss Versailles und das Leben am Hof die Macht des Königs zeigen sollten.
 
-Das Bild ist ein Gemälde des Hofmalers Hyacinthe Rigaud aus dem Jahr 1701. Ludwig XIV. war damals über 60 Jahre alt. Schau dir die Zeichen an.
+König Ludwig XIV. von Frankreich wollte allein bestimmen. Das nennt man **Absolutismus**. Dafür sollten alle sehen, wie mächtig er war. Wie zeigt man Macht, ohne ein Wort zu sagen?
+
+Ein Weg war ein Bild. Der Hofmaler Hyacinthe Rigaud malte den König im Jahr 1701. Ludwig war damals über 60 Jahre alt. Welche Zeichen der Macht findest du auf dem Gemälde?
 
 Bild: Gemälde: Ein Mann mit langer dunkler Lockenperücke in weißem Hermelinmantel mit blauem, lilienverziertem Futter steht vor einem roten Vorhang. 1 Perücke, 2 Zepter in seiner Hand, 3 Mantel mit Lilien, 4 Schwert an der Hüfte, 5 Krone auf einem Kissen neben ihm, 6 weiße Strümpfe und Schuhe mit roten Absätzen. Bildunterschrift: Hyacinthe Rigaud: Ludwig XIV., 1701 (Louvre, Paris). Gemeinfrei. Beschriftungen: 1 Lockenperücke: Mode am Hof, nicht natürlich, 2 Zepter: Zeichen der Herrschaft, 3 Mantel mit Lilien: Zeichen des Königshauses, 4 Schwert: wird als Zeichen für Schutz und Herrscherwürde gedeutet, 5 Krone auf dem Kissen: Sie gehört ihm, er muss sie nicht tragen, 6 Rote Absätze und weiße Strümpfe: Mode des Hofes
 
+Wer hat das Bild gemacht, für wen und warum? Das zeigt das Quellenkärtchen.
+
+Die letzte Zeile unterscheidet zwei Arten von Quellen. Eine **Tradition** wurde absichtlich gemacht, damit andere etwas erfahren. Ein **Überrest** ist zufällig erhalten, zum Beispiel ein alter Einkaufszettel.
+
 Quellenkärtchen zum Gemälde:
 - Frage | Antwort
-- Was? | Ein Staatsporträt (Gemälde)
+- Was? | Ein Staatsporträt: ein offizielles Gemälde des Herrschers
 - Wer? | Hyacinthe Rigaud, Hofmaler
 - Wann? | 1701
 - Für wen? | Als Geschenk für den Enkel, König Philipp V. von Spanien, bestellt. Ludwig behielt es; das Original hängt heute im Louvre.
@@ -62,9 +70,17 @@ Quellenkärtchen zum Gemälde:
 
 ### Das Schloss und der Hof
 
-Ludwig ließ aus einem kleinen Jagdschloss bei Paris das riesige **Schloss Versailles** bauen. Ab 1682 lebte der **Hof** dort, also der König mit seiner Familie, den Adligen und den Dienern. Mehrere tausend Menschen wohnten im Schloss. Im Spiegelsaal empfing der König Gäste aus aller Welt.
+**Das Schloss.** Ludwig ließ aus einem kleinen Jagdschloss bei Paris das riesige **Schloss Versailles** bauen. Es sollte allen zeigen, wie reich und mächtig er war. Im Spiegelsaal empfing der König Gäste aus aller Welt.
 
-Der hohe Adel sollte in Versailles leben, nicht auf seinen Gütern. Dort war er unter den Augen des Königs. Der König bestimmte, wer ihm nah sein durfte. Strenge Regeln, die **Etikette**, ordneten den Tag: Adlige durften zum Beispiel beim Aufstehen des Königs zusehen. Das war eine Ehre.
+**Der Hof.** Ab 1682 lebte der **Hof** in Versailles: der König mit seiner Familie, den Adligen und den Dienern. Mehrere tausend Menschen wohnten im Schloss.
+
+**Was wollte der König vom Adel?** Die vornehmsten Adligen sollten in Versailles leben. Sonst lebten Adlige auf ihren Gütern, also auf ihrem eigenen Land. Dort, weit weg, konnte der König sie schlecht beobachten. In Versailles hatte er sie vor Augen.
+
+**Was wollten die Adligen?** Sie wollten Ansehen, Ehren und Ämter. Die verteilte der König, und er bestimmte, wer ihm nah sein durfte. Wer etwas erreichen wollte, suchte deshalb seine Nähe. So wurden die Adligen vom König abhängig: Ohne seine Gunst (sein Wohlwollen) bekamen sie weder Ehren noch Ämter. Genau das wollte der König.
+
+**Regeln am Hof.** Strenge Regeln, die **Etikette**, ordneten den Tag. Adlige durften zum Beispiel zusehen, wenn der König aufstand. Das galt als große Ehre.
+
+Wie sind Schloss, Garten und Stadt angeordnet? Das zeigt der Plan.
 
 Bild: Historischer Kupferstichplan von Versailles. 1 Das Schloss in der Mitte, 2 breite Straßen der Stadt, die rechts auf das Schloss zulaufen, 3 der Garten mit gerader Mittelachse links vom Schloss, 4 der kreuzförmige Kanal im Garten, 5 die Stadt Versailles rechts unten. Bildunterschrift: Plan von Versailles von Jean Delagrive, 1746 (Kupferstich, gemeinfrei). Die Straßen der Stadt laufen auf das Schloss zu, dahinter beginnt die Gartenachse. Man kann das als Strahlen der Sonne deuten. Beschriftungen: 1 Schloss, 2 Straßen der Stadt laufen auf das Schloss zu, 3 Garten mit gerader Mittelachse, 4 Kreuzförmiger Kanal, 5 Stadt Versailles
 
@@ -74,7 +90,11 @@ Bild: Historischer Kupferstichplan von Versailles. 1 Das Schloss in der Mitte, 2
 
 ### Das Sonnenschaubild wächst
 
-Neu ist der Hof. Er gehorcht dem König, und der König kontrolliert ihn. Das gelingt, weil der Hof um ihn herum lebt.
+Wie hängt der Hof mit dem König zusammen? Das zeigt das Schaubild. Du kennst die Sonne schon von der Seite über den Absolutismus.
+
+Jetzt steht statt „Adel“ der Hof im Schaubild, denn viele Adlige lebten in Versailles. Der Hof gehorcht dem König, und der König kontrolliert ihn.
+
+Die **Untertanen** (alle, über die der König herrscht, auch Bürger und Bauern) zahlen weiter Steuern.
 
 Interaktiv: Schaubild: Ludwig XIV. in der Mitte. Er ernennt die Minister und kontrolliert den Hof. Der Hof gehorcht dem König. Die Untertanen zahlen Steuern an den König.
 
@@ -90,55 +110,60 @@ Interaktiv: Schaubild: Ludwig XIV. in der Mitte. Er ernennt die Minister und kon
 
 ### Aufgabe versailles-zeichen
 
-- Aufgabe: Ordne jedem Zeichen auf Ludwigs Porträt zu, was es nach der Deutung des Bildes ausdrücken soll.
+- Aufgabe: Das Porträt von 1701 zeigt König Ludwig XIV. mit Zeichen der Macht. Ordne jedem Zeichen zu, was es ausdrücken soll.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Krone auf dem Kissen neben ihm – Er ist König, auch ohne sie zu tragen; Mantel mit goldenen Lilien – Er gehört zur Königsfamilie der Bourbonen; Schwert an der Hüfte – Er schützt sein Land und hat Würde; Rote Absätze und weiße Strümpfe – Er trägt die Mode der vornehmen Hofgesellschaft
-- Erklärung: Jedes Zeichen sagt etwas über seine Stellung. Es sind Deutungen: Der Maler wollte den König würdevoll zeigen.
+- Lösung: Krone auf dem Kissen neben ihm – Er ist König, auch ohne sie zu tragen; Mantel mit goldenen Lilien – Er gehört zum Königshaus; Schwert an der Hüfte – Er schützt sein Land und hat Würde; Rote Absätze und weiße Strümpfe – Er trägt die Mode der vornehmen Hofgesellschaft
+- Erklärung: Jedes Zeichen sagt etwas über den Rang des Königs. Es sind Deutungen. Sicher ist: Der Maler sollte den König würdevoll zeigen.
 - Link: [../?via=tutor#versailles-zeichen](../?via=tutor#versailles-zeichen)
 
 ### Aufgabe versailles-zweck
 
-- Aufgabe: Warum ließ Ludwig XIV. den Adel in Versailles wohnen? Wähle alle richtigen Gründe.
+- Aufgabe: Warum sollten die vornehmen Adligen nach dem Willen von König Ludwig XIV. in seinem Schloss Versailles wohnen? Wähle alle richtigen Gründe.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er konnte die Adligen im Auge behalten. – Wer am Hof lebt, plant weniger gegen den König.
-  - ✓ Wer ihm nah sein durfte, war von seiner Gunst abhängig. – Der König verteilte Ehren und Ämter.
-  - ✗ Die Adligen sollten dort arbeiten und Steuern eintreiben. – Steuern zogen Beamte ein. Adlige am Hof hatten vor allem Ehrenaufgaben.
-  - ✗ Der König wollte, dass die Adligen ihre Güter besser verwalten. – Die Adligen sollten gerade weg von ihren Gütern, nicht dorthin.
-- Lösung: Er konnte die Adligen im Auge behalten.; Wer ihm nah sein durfte, war von seiner Gunst abhängig.
-- Erklärung: Der Hof war ein Mittel der Macht: Nähe und Abhängigkeit statt Gewalt.
+  - ✗ Die Adligen sollten dort für den König arbeiten und die Steuern eintreiben. – Steuern zogen Beamte ein. Adlige am Hof hatten vor allem Ehrenaufgaben.
+  - ✓ Er konnte die Adligen dort im Auge behalten. – Wer unter den Augen des Königs lebt, kann schwerer etwas gegen ihn planen.
+  - ✓ Wer ihm nah sein durfte, war von seiner Gunst (seinem Wohlwollen) abhängig. – Der König verteilte Ehren und Ämter.
+  - ✗ Die Adligen sollten dort gemeinsam mit dem König die Gesetze beschließen. – Die Gesetze wollte der König allein machen.
+- Lösung: Er konnte die Adligen dort im Auge behalten.; Wer ihm nah sein durfte, war von seiner Gunst (seinem Wohlwollen) abhängig.
+- Erklärung: Der Hof war ein Mittel der Macht: Der König band den Adel durch Nähe und Abhängigkeit an sich, statt Gewalt zu brauchen.
 - Link: [../?via=tutor#versailles-zweck](../?via=tutor#versailles-zweck)
 
 ### Aufgabe versailles-tag
 
-- Aufgabe: Adlige durften zusehen, wenn der König aufstand. Warum war das für den König nützlich?
+- Aufgabe: Am Hof von König Ludwig XIV. durften ausgewählte Adlige zusehen, wenn der König aufstand. Warum war das für den König nützlich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer zusehen durfte, zeigte seine Nähe zum König und blieb von dessen Gunst abhängig. – Der König verteilte diese Ehre selbst.
-  - ✗ Die Adligen halfen dem König bei den Aufgaben im Land. – Das taten Minister und Beamte. Beim Aufstehen ging es um Ehre.
-  - ✗ Die Adligen konnten so den König gemeinsam kontrollieren. – Kontrolle gab es im Absolutismus nicht. Das Zusehen war eine Gunst, kein Recht.
-  - ✗ Der König wollte alle Untertanen in Versailles zeigen, wie er lebte. – Zusehen durfte nur ein kleiner Kreis ausgewählter Adliger.
-- Lösung: Wer zusehen durfte, zeigte seine Nähe zum König und blieb von dessen Gunst abhängig.
-- Erklärung: Eine Ehre, die der König verteilt, bindet den Adel an ihn. Nähe ersetzt Gewalt.
+  - ✗ Die Adligen halfen dem König dabei, die Aufgaben im Land zu erledigen. – Dafür hatte der König Minister und Beamte. Beim Aufstehen ging es um Ehre.
+  - ✗ Wer zusehen durfte, war dem König gleichgestellt und hielt deshalb zu ihm. – Der König stand über allen. Zusehen zu dürfen machte niemanden ihm gleich.
+  - ✗ Der König wollte so allen Untertanen in Versailles zeigen, wie er lebte. – Zusehen durfte nur ein kleiner Kreis ausgewählter Adliger.
+  - ✓ Wer zusehen wollte, musste um seine Gunst werben und blieb so vom König abhängig. – Der König verteilte diese Ehre selbst.
+- Lösung: Wer zusehen wollte, musste um seine Gunst werben und blieb so vom König abhängig.
+- Erklärung: Eine Ehre, die nur der König vergibt, bindet den Adel an ihn. So brauchte er keine Gewalt.
 - Link: [../?via=tutor#versailles-tag](../?via=tutor#versailles-tag)
 
 ### Aufgabe versailles-quelle
 
-- Aufgabe: Das Porträt von Rigaud zeigt den König so, wie er sich am Hof zeigen wollte.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Das Bild wurde absichtlich so gemalt. Es sagt viel über seinen Anspruch, aber nicht, wie er im Alltag aussah.
+- Aufgabe: Der Hofmaler Rigaud malte 1701 ein Porträt von König Ludwig XIV. mit Zeichen der Macht. Welche Frage kann dieses Bild am besten beantworten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Wie kleidete sich der König an einem gewöhnlichen Tag? – Ein Staatsporträt zeigt einen feierlichen Auftritt, nicht den Alltag.
+  - ✓ Wie wollte der König auf andere Menschen wirken? – Das Bild wurde absichtlich so gemalt.
+  - ✗ Was dachten die Untertanen über ihren König? – Die Untertanen kommen in dem Bild nicht zu Wort.
+  - ✗ Wie oft widersprach der Adel dem König? – Das Bild zeigt nur, wie der König dargestellt wird.
+- Lösung: Wie wollte der König auf andere Menschen wirken?
+- Erklärung: Eine Tradition wie dieses Porträt zeigt vor allem, was andere sehen sollten: wie mächtig der König wirken wollte.
 - Link: [../?via=tutor#versailles-quelle](../?via=tutor#versailles-quelle)
 
 ### Aufgabe versailles-plan
 
-- Aufgabe: Im Plan laufen drei Straßen der Stadt auf das Schloss zu. Wie kann man das deuten?
+- Aufgabe: Ein Plan von 1746 zeigt Schloss, Garten und Stadt von Versailles. Welche Aussage kann dieser Plan allein NICHT belegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Anlage richtet alles auf den König aus, wie Strahlen auf eine Mitte. – Das ist eine Deutung. Sie passt zur Sonne als Zeichen des Königs.
-  - ✗ Die Stadt und das Schloss sollten gleich wichtig wirken. – Das Schloss steht am Ende der Straßen, die Stadt tritt zurück.
-  - ✗ Die Straßen sollten Soldaten schnelle Wege zum Schloss geben. – Dafür gibt es keinen Beleg. Der Plan wirkt durch seine Form.
-  - ✗ Die Straßen waren einfach Reste älterer Wege ohne Plan. – Die Anlage wurde genau geplant, auch wenn manche Wege älter waren.
-- Lösung: Die Anlage richtet alles auf den König aus, wie Strahlen auf eine Mitte.
-- Erklärung: Der Plan wirkt wie das Porträt: Er zeigt, dass der König die Mitte sein soll.
+  - ✓ Die Adligen wurden vom König abhängig. – Ein Plan zeigt Gebäude und Wege, aber nicht, wie Menschen zueinander standen.
+  - ✗ Straßen der Stadt laufen auf das Schloss zu. – Das kannst du im Plan sehen.
+  - ✗ Der Garten hat eine gerade Mittelachse. – Das kannst du im Plan sehen.
+  - ✗ Neben dem Schloss lag eine Stadt. – Das kannst du im Plan sehen.
+- Lösung: Die Adligen wurden vom König abhängig.
+- Erklärung: Der Plan zeigt, wie alles angelegt ist. Man kann die Straßen als Strahlen auf den König deuten. Was die Menschen taten, müssen andere Quellen belegen.
 - Link: [../?via=tutor#versailles-plan](../?via=tutor#versailles-plan)

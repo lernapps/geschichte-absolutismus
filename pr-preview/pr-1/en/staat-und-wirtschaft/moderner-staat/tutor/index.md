@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “I am the state: absol
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,21 +45,29 @@ Explain how officials, taxes and a standing army prepared the modern state.
 
 ### Who carries out the king's orders?
 
-**After this page you can** explain how a king ran his country with officials, taxes and an army. On the page before, the king got money into his treasury. Now the question is who collects the money and what it is used for.
+**After this page you can** explain how a king ran his country with officials, taxes and an army.
 
-A king cannot be everywhere. He needs people who carry out his orders all over the country.
+Colbert wanted to bring more money into the country. But who collected the taxes (money for the state) from it? And what did the king need the money for?
 
-Interactive: Diagram: The king appoints the officials and the army. The officials supervise the subjects. The army obeys the king. Subjects and economy pay taxes to the king.
+A king cannot be everywhere. Still, he wanted his orders to count all over the country. So he needed people who carried them out there.
+
+Who helped the king to use his power? The sun shows it. The officials and the army are new.
+
+Interactive: Diagram: The king appoints the officials and pays the army. The officials supervise the subjects. The army and the nobility obey the king. Subjects and economy pay taxes to the king.
 
 - Exercise `staat-einstieg` (below)
 
 ### Officials, taxes, army
 
-**Officials** are people who work for the state and are paid for it. In France the king sent officials into the provinces. They collected taxes, administered justice and kept order. Before, local nobles had often done this. Many offices were also sold, but the king's officials in the provinces were his trusted men.
+**Officials carry out the orders.** **Officials** work for the state and are paid for it. In France the king sent officials into the provinces, the parts of the country. They collected taxes, administered justice and kept order.
 
-With **taxes** (money everyone must pay to the state) the king paid the officials and the army. Nobles and clergy mostly did not pay the main tax, the taille. The peasants and townspeople carried the main burden.
+**The king wants people he trusts.** Before, local nobles had often done these tasks. Many offices could also be bought. But the king's officials in the provinces were his trusted men, because they were to do there what he wanted. As a result the nobility lost tasks.
 
-A **standing army** is made up of soldiers who are paid even in peacetime. Earlier, mercenaries (soldiers who fight for pay) were hired for one war only. A standing army costs a lot of money but is always ready. In Prussia, a German state, the king had about 80,000 soldiers around 1740.
+**Not everyone pays the same.** The king needed **taxes** to pay the officials and the army. Nobles and clergy (people serving the church) had privileges: they mostly did not pay the main tax, the taille. So the peasants and townspeople carried the main burden. They paid because they had to: the officials collected the money.
+
+**An army that stays.** Earlier, mercenaries (soldiers who fight for money) were hired for one war only. A **standing army**, by contrast, is made up of soldiers who are paid even in peacetime. This costs a lot of money. Still, it was worth it for a king, because this army was always ready.
+
+**In Germany too.** In Prussia, a German state, the king had about 80,000 soldiers around 1740. He too needed taxes for this.
 
 - **Official**: A person who works for the state and is paid by it.
 
@@ -77,31 +87,33 @@ A **standing army** is made up of soldiers who are paid even in peacetime. Earli
 
 ### Judgement and the present
 
-**Key question: Where did a king get the money and the people for his power?** Answer with evidence.
+**Key question: Where did a king get the money and the people for his power?** Give evidence for both.
 
-And today? We still pay taxes. Officials work in offices, for example in the town hall or the tax office. But we elect the government, and courts control it. Today's state inherited much from the absolutist state, but not its unlimited power.
+**And today?** People still pay taxes. Officials work in offices, for example in the town hall or the tax office. But we elect the government, and courts control it. So today's state inherited much from the kings who wanted to rule alone, but not their unlimited power.
 
 - Exercise `staat-urteil` (below)
 
+- Exercise `staat-lage` (below)
+
 ### Exercise staat-einstieg
 
-- Task: In the diagram the officials supervise the subjects. What did the king need them for most?
+- Task: The king sent officials (people who work for the state) to all parts of the country. What did the king need the officials for most?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ So that his orders and taxes reached the whole country – Officials worked for the king, even where he never went.
   - ✗ So that he learned what the subjects would like to change – The subjects' opinion was not meant to count. Officials enforced what the king wanted.
   - ✗ So that disputes between nobles were settled in court – That was only part of their work, not the main reason.
   - ✗ So that the nobility gained more power in the provinces – Officials replaced the nobility in many tasks.
+  - ✓ So that his orders and taxes reached the whole country – Officials worked for the king, even where he never went.
 - Solution: So that his orders and taxes reached the whole country
-- Explanation: Officials turn the king's will into an administration that works across the country.
+- Explanation: A king cannot be everywhere. Through the officials his will still counted all over the country.
 - Link: [../?via=tutor#staat-einstieg](../?via=tutor#staat-einstieg)
 
 ### Exercise staat-aufgaben
 
-- Task: Match each institution of the absolutist state to its task.
-- Answer format: match each item on the left with one on the right
-- Solution: Officials – Carry out the king's orders in the country; Taxes – Pay the officials and the army; Standing army – Be ready even in peacetime
-- Explanation: The three belong together: taxes pay officials and army, officials collect taxes.
+- Task: A king reshapes his state. What follows from what? Start with his wish.
+- Answer format: put the items in the right order (the app shows them shuffled)
+- Solution: 1. The king wants an army that is always ready., 2. He has to pay the soldiers even in peacetime., 3. He needs taxes all the time., 4. He sends officials to collect the money.
+- Explanation: An army that is always ready always costs money. So the king needs taxes and people to collect them.
 - Link: [../?via=tutor#staat-aufgaben](../?via=tutor#staat-aufgaben)
 
 ### Exercise staat-geld
@@ -109,32 +121,37 @@ And today? We still pay taxes. Officials work in offices, for example in the tow
 - Task: A standing army costs a lot of money even in peacetime. What follows for the king?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He needs permanent, secure income and officials to collect it. – That is why army, taxes and officials belong together.
+  - ✓ He needs permanent, secure income and officials to collect it. – The army costs money all the time. So taxes must come in all the time.
   - ✗ He can disband the army in peacetime and hire it again in war. – That is how mercenary armies worked. A standing army stays.
   - ✗ He must ask the nobility how much army he may pay for. – In absolutism the king decided on his army himself.
   - ✗ He can cut taxes, because the army earns its own money. – An army in peacetime earns no money; it costs.
 - Solution: He needs permanent, secure income and officials to collect it.
-- Explanation: A permanent army demands permanent income. That drove the building of administration.
+- Explanation: A standing army needs money all the time. So the king built up the administration, the offices that collected the money.
 - Link: [../?via=tutor#staat-geld](../?via=tutor#staat-geld)
 
 ### Exercise staat-steuern
 
-- Task: In France all subjects paid the same amount of tax.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: Nobles and clergy mostly did not pay the main tax. Peasants and townspeople carried the largest part.
+- Task: A peasant, a townsman, a noble and a priest live in France. Who of them usually paid the taille, the main tax?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ The noble and the priest – It was these two who had privileges.
+  - ✗ All four the same amount – Not all of them had to pay this tax.
+  - ✓ The peasant and the townsman – They had no such privileges and carried the main burden.
+  - ✗ Mainly the noble, because he was rich – Wealth did not decide this. The nobility had privileges.
+- Solution: The peasant and the townsman
+- Explanation: Nobles and clergy mostly did not pay the taille. So peasants and townspeople carried the main burden.
 - Link: [../?via=tutor#staat-steuern](../?via=tutor#staat-steuern)
 
 ### Exercise staat-heer
 
-- Task: What is the difference between a standing army and an army hired for one war only?
+- Task: Which king has a standing army?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It stays under arms and paid even in peacetime. – That is what makes it expensive and powerful.
-  - ✗ It is formed only when a war begins. – That is how mercenary armies worked.
-  - ✗ It consists only of nobles. – The ordinary soldiers mostly came from other groups.
-- Solution: It stays under arms and paid even in peacetime.
-- Explanation: Duration and pay are the core: a standing army exists even without a war.
+  - ✗ He hires soldiers before a war and dismisses them after victory. – These soldiers are hired for one war only.
+  - ✓ He keeps his soldiers after the peace and goes on paying them. – The soldiers stay without a war and cost money then too.
+  - ✗ He calls peasants to arms in war and then sends them home. – After the war this army is gone again.
+- Solution: He keeps his soldiers after the peace and goes on paying them.
+- Explanation: A standing army exists even without a war, and it is paid then too.
 - Link: [../?via=tutor#staat-heer](../?via=tutor#staat-heer)
 
 ### Exercise staat-urteil
@@ -142,10 +159,24 @@ And today? We still pay taxes. Officials work in offices, for example in the tow
 - Task: Which pieces of evidence show where a king got money and people for his power? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Duties and manufactories filled the treasury. – That is mercantilism.
-  - ✓ Taxes collected by officials paid the army. – That is how money became power.
+  - ✓ Customs duties (fees at the border) and manufactories (large workshops) filled the treasury. – That is mercantilism.
   - ✗ The nobility paid most of the taxes. – Nobles and clergy mostly did not pay the main tax.
-  - ✗ The soldiers served without pay. – A standing army was paid; otherwise it would not be always ready.
-- Solution: Duties and manufactories filled the treasury.; Taxes collected by officials paid the army.
-- Explanation: Money came from the economy and taxes, people from the civil service and the army. The two were linked.
+  - ✓ Taxes collected by officials paid the army. – The officials raised the money, and the army secured the power.
+  - ✗ The nobles collected the taxes in the provinces and paid the army. – The king had his officials collect the taxes, and he paid the army.
+- Solution: Customs duties (fees at the border) and manufactories (large workshops) filled the treasury.; Taxes collected by officials paid the army.
+- Explanation: The money came from duties and taxes, and the people were officials and soldiers. The two were linked because the people were paid with the money.
 - Link: [../?via=tutor#staat-urteil](../?via=tutor#staat-urteil)
+
+### Exercise staat-lage
+
+- Task: Louis XIV needed a lot of money. Describe the situation. Then explain for Colbert, for the officials and for the peasants and townspeople: what did each do, and why?
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The king needed a lot of money because he built palaces, fought wars and paid officials and the army. Source: [/staat-und-wirtschaft/merkantilismus/#einstieg](../../../staat-und-wirtschaft/merkantilismus/#einstieg)
+  - P2 (content) Colbert steered the economy because he was convinced that money in the country makes the state powerful. Source: [/staat-und-wirtschaft/merkantilismus/#erklaerung](../../../staat-und-wirtschaft/merkantilismus/#erklaerung)
+  - P3 (content) The officials collected taxes because the king paid them for it and sent them into the provinces. Source: [/staat-und-wirtschaft/moderner-staat/#erklaerung](../../../staat-und-wirtschaft/moderner-staat/#erklaerung)
+  - P4 (content) Peasants and townspeople carried the main burden: they had to pay, while nobles and clergy mostly did not. Source: [/staat-und-wirtschaft/moderner-staat/#erklaerung](../../../staat-und-wirtschaft/moderner-staat/#erklaerung)
+  - P5 (form) You explain the links with words such as “because” or “so”.
+- Model answer: Louis XIV wanted to be powerful. He built palaces, fought wars and kept an army, even in peacetime. So he needed a lot of money all the time. His finance minister Colbert was convinced that money in the country makes the state powerful. So the state supported manufactories (large workshops) and sales abroad, and charged high customs duties (fees at the border) on foreign goods. The king could not be everywhere. So he sent trusted men as officials into the provinces. He paid them, and they collected the taxes. Nobles and clergy had privileges and mostly did not pay the main tax. Peasants and townspeople, however, had to pay. They carried the main burden.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#staat-lage](../?via=tutor#staat-lage)

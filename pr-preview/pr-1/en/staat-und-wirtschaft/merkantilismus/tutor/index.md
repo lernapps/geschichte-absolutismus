@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “I am the state: absol
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,7 +47,11 @@ Explain how the state steered the economy under mercantilism to become rich and 
 
 **Key question: Where did a king get the money and the people for his power?**
 
-**After this page you can** explain how the state steered the economy to become rich. The king built palaces and fought wars. That cost a great deal of money.
+**After this page you can** explain how the state steered the economy to become rich.
+
+The king wanted to be powerful. That is why he built palaces and fought wars. Both cost a great deal of money.
+
+When was this? The timeline shows it.
 
 Interactive: Timeline: Louis XIV rules himself from 1661 to 1715. In 1665 Colbert becomes finance minister.
 
@@ -53,11 +59,19 @@ Interactive: Timeline: Louis XIV rules himself from 1661 to 1715. In 1665 Colber
 
 ### The mercantilist cycle
 
-Jean-Baptiste Colbert was finance minister of Louis XIV. He was convinced that a state becomes powerful when a lot of money flows into the country. This economic policy is called **mercantilism**. The state steps in itself:
+**Colbert's idea.** Jean-Baptiste Colbert was finance minister of Louis XIV. This means he looked after the state's money. He was convinced that a state becomes powerful when a lot of money flows into the country. So the country should sell a lot and buy little abroad. This economic policy is called **mercantilism**.
 
-It supports **manufactories**, large workshops where many people make goods. It charges high **customs duties** (fees at the border) on foreign goods. It helps exports, the sale of its own goods abroad. The picture shows the cycle. The numbers in the picture are in the list below.
+**The state steps in itself.** To do this, it helped in three ways:
 
-Picture: Five boxes in a circle with arrows. 1 raw materials, arrow to 2 manufactories, arrow to 3 sale abroad, arrow to 4 money and duties come in, arrow to the middle 6 the king's treasury, arrow to 5 support by the state, arrow back to 1. Caption: The cycle: the king's treasury fills up, and the state uses it to support new manufactories. Labels: 1 Raw materials from the home country, 2 Manufactories make goods, 3 Sale abroad (export), 4 Money and duties come into the country, 5 The state supports new workshops, 6 The king's treasury
+- It supported **manufactories**. These are large workshops where many people make goods. So there were more goods to sell.
+- It charged high **customs duties** on foreign goods. A customs duty is a fee paid at the border. This made foreign goods dearer, and people were more likely to buy home goods.
+- It helped **exports**, the sale of its own goods abroad. So money came into the country from outside.
+
+**From the country to the treasury.** Money in the country does not yet belong to the king. But when workshops and traders earn well, they can pay more tax. The king also receives the duties. So his treasury fills up.
+
+Which way does the money go? The picture shows it. The list below explains the numbers.
+
+Picture: Five boxes in a circle with arrows. 1 raw materials, arrow to 2 manufactories, arrow to 3 sale abroad, arrow to 4 money from the sales comes in, arrow to the middle 5 the king's treasury, arrow to 6 support by the state, arrow back to 1. Caption: The cycle: the king's treasury fills up. The state uses the money to support new manufactories, and it all starts again. Labels: 1 Raw materials from the home country, 2 Manufactories make goods, 3 Sale abroad (export), 4 Money from the sales comes into the country, 5 The king's treasury, 6 The state supports new workshops
 
 - **Mercantilism**: An economic policy in which the state steers production and trade so that more money comes in than goes out.
 
@@ -67,9 +81,9 @@ Picture: Five boxes in a circle with arrows. 1 raw materials, arrow to 2 manufac
 
 ### The sun diagram grows
 
-The sun has a new ray: the economy. Colbert, the king's minister, steers it. It pays duties and taxes to the king.
+Who steers the economy, and what does the king get from it? The sun diagram answers this. It has a new ray: the economy. Colbert steers it for the king, and duties and taxes come from it.
 
-Interactive: Diagram: The king appoints Colbert. Colbert steers the economy. The economy pays duties and taxes to the king. The nobility and the subjects obey the king.
+Interactive: Diagram: The king appoints Colbert. Colbert steers the economy. The economy brings in taxes and duties for the king. The nobility and the subjects obey the king.
 
 ### Practice
 
@@ -83,14 +97,14 @@ Interactive: Diagram: The king appoints Colbert. Colbert steers the economy. The
 
 ### Exercise merkantilismus-einstieg
 
-- Task: A country buys goods abroad for 100 coins and sells its own goods for 150 coins. What stays in the country?
+- Task: A minister wants mirrors to be made in his own country. Until now people bought them abroad. What does he want to achieve?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ 50 coins more than before – 150 come in, 100 go out. The rest stays in the country.
-  - ✗ 50 coins less than before – That would be so if the country bought more than it sold.
-  - ✗ Nothing, it always evens out – Here it is not equal: more is sold than bought.
-- Solution: 50 coins more than before
-- Explanation: That is exactly what kings wanted: sell more than they bought. Then money flows into the country.
+  - ✗ The mirrors should bring in more duty (a fee) at the border. – People pay at the border for foreign goods. But these mirrors come from his own country.
+  - ✓ The money should stay in the country when people buy mirrors. – Whoever buys a mirror made at home sends no money abroad.
+  - ✗ The king then wants to collect less tax from the people. – The king needed a lot of money for his power. Lower taxes were not the aim.
+- Solution: The money should stay in the country when people buy mirrors.
+- Explanation: Kings wanted to sell more than they bought, because then money flows into the country.
 - Link: [../?via=tutor#merkantilismus-einstieg](../?via=tutor#merkantilismus-einstieg)
 
 ### Exercise merkantilismus-kreislauf
@@ -98,28 +112,28 @@ Interactive: Diagram: The king appoints Colbert. Colbert steers the economy. The
 - Task: Colbert raises the duty on English cloth. What does he expect from it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ French cloth becomes cheaper than English cloth, and the manufactories sell more. – More sales at home means more money in the country and in the treasury.
-  - ✗ More English cloth is bought, because it is then dearer and finer. – Dearer goods are usually bought less, especially if there is an alternative.
+  - ✗ English traders gladly pay the duty and keep selling at the old price. – The duty costs the traders money. So their cloth is likely to get dearer.
   - ✗ The traders keep the duty, the state gets nothing from it. – Duties go to the state. That was one aim.
+  - ✓ French cloth becomes cheaper than English cloth, and the manufactories sell more. – If home manufactories sell more, more money stays in the country. More of it reaches the treasury too.
   - ✗ The manufactories need fewer raw materials from the home country. – If they sell more, they need more raw materials, if anything.
 - Solution: French cloth becomes cheaper than English cloth, and the manufactories sell more.
-- Explanation: Duties protect the home economy and bring the state money.
+- Explanation: The duty makes the foreign cloth dearer. So it protects the home economy and brings the state money as well.
 - Link: [../?via=tutor#merkantilismus-kreislauf](../?via=tutor#merkantilismus-kreislauf)
 
 ### Exercise merkantilismus-ziele
 
-- Task: Match each measure of the state to its aim.
+- Task: Match each measure of the state to its effect.
 - Answer format: match each item on the left with one on the right
-- Solution: High duty on foreign goods – Home goods should be cheaper than foreign ones; Support for manufactories – Make more goods to sell; Help for exports – Bring money in from abroad
-- Explanation: Every measure serves one aim: more money in the country and in the king's treasury.
+- Solution: High duty on foreign goods – Buyers are more likely to choose home goods; Support for manufactories – Many share the work, so more gets made; Help for exports – Buyers from other countries bring coins
+- Explanation: All three measures have the same aim: more money in the country and in the king's treasury.
 - Link: [../?via=tutor#merkantilismus-ziele](../?via=tutor#merkantilismus-ziele)
 
 ### Exercise merkantilismus-handel
 
-- Task: Under mercantilism, trade was supposed to be free from state rules.
+- Task: Because the state wanted to sell a lot, it let foreign goods in without duties.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: The opposite: the state steered production and trade with duties, support and rules.
+- Explanation: The opposite: the state charged high duties so that people would rather buy home goods.
 - Link: [../?via=tutor#merkantilismus-handel](../?via=tutor#merkantilismus-handel)
 
 ### Exercise merkantilismus-colbert
@@ -127,10 +141,10 @@ Interactive: Diagram: The king appoints Colbert. Colbert steers the economy. The
 - Task: What did Colbert do to fill the king's treasury? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He founded and supported manufactories. – For example for carpets and mirrors that could be sold.
-  - ✓ He raised duties on foreign goods. – That made foreign goods dearer and home goods sold better.
   - ✗ He had the state sell all goods itself. – The state steered trade but did not sell itself. Traders did that.
-  - ✗ He cut the peasants' taxes so that they would buy more. – The state needed income and did not cut taxes. The aim was money from abroad.
+  - ✓ He founded and supported manufactories. – For example for carpets and mirrors that could be sold.
+  - ✗ He cut the peasants' taxes so that they would buy more. – The king needed the taxes, so the state did not cut them. Colbert wanted to bring in money from abroad.
+  - ✓ He raised duties on foreign goods. – That made foreign goods dearer and home goods sold better.
 - Solution: He founded and supported manufactories.; He raised duties on foreign goods.
-- Explanation: Colbert steered the economy: support what brings money and protect against foreign goods.
+- Explanation: Colbert steered the economy: he supported what brought money and protected it from foreign goods.
 - Link: [../?via=tutor#merkantilismus-colbert](../?via=tutor#merkantilismus-colbert)

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Der Staat bin 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,32 +45,44 @@ An Beispielen zeigen, wie deutsche Fürsten Ludwig XIV. nachahmten, und ein Schl
 
 ### Ein Schloss in deiner Nähe
 
-**Das kannst du nach dieser Seite:** an einem Beispiel aus deiner Region zeigen, wie deutsche Fürsten Ludwig XIV. nachahmten. Ein **Fürst** ist ein Herrscher über ein Gebiet. Herzog, Landgraf, Markgraf und Kurfürst sind Arten von Fürsten. Deutschland bestand damals aus vielen solchen Gebieten.
+**Das kannst du nach dieser Seite:** an einem Beispiel aus deiner Region zeigen, wie deutsche Fürsten König Ludwig XIV. von Frankreich nachahmten.
 
-Fast jeder Fürst wollte ein „kleines Versailles“: ein großes Schloss, einen Garten, einen Hof mit strengen Regeln. Hier sind vier Beispiele aus verschiedenen Ländern.
+Deutschland bestand damals aus vielen einzelnen Gebieten. In jedem herrschte ein **Fürst**. Herzog, Landgraf, Markgraf, Kurfürst und Fürstbischof sind Arten von Fürsten.
+
+Ludwig XIV. hatte in Versailles gezeigt, wie ein mächtiger Herrscher auftritt. Viele Fürsten wollten ebenso mächtig wirken. Deshalb wünschten sie sich ein „kleines Versailles“: ein großes Schloss, einen Garten und einen **Hof** (der Fürst mit Familie, Adligen und Dienern) mit strengen Regeln.
+
+Wo entstanden solche Schlösser, und was war an ihnen besonders? Die Tabelle zeigt vier Beispiele.
 
 Vier Schlösser deutscher Fürsten:
 - Schloss oder Anlage | Fürst und Besonderes
-- Bergpark Wilhelmshöhe, Kassel (Hessen) | Landgraf Karl, ab 1696: Herkules und Wasserkaskaden im Park.
-- Residenz Würzburg (Bayern) | Fürstbischof Schönborn, ab 1720. Prächtiges Treppenhaus (Deckenbild später, um 1750).
-- Augustusburg, Brühl (NRW) | Kurfürst Clemens August, ab 1725. Schloss und Garten für Feste.
-- Karlsruhe (Baden-Württemberg) | Markgraf Karl Wilhelm, ab 1715. Straßen laufen wie Strahlen auf das Schloss zu.
+- Bergpark Wilhelmshöhe, Kassel (Hessen) | Landgraf Karl ließ ab 1696 den Park gestalten, mit einer Herkules-Figur und Wasserkaskaden (Wasser, das über Stufen fällt).
+- Residenz Würzburg (Bayern) | Fürstbischof Schönborn (ein Bischof, der auch als Fürst herrschte) ließ ab 1720 bauen. Berühmt ist das prächtige Treppenhaus. Sein Deckenbild entstand später, um 1750.
+- Augustusburg, Brühl (NRW) | Kurfürst Clemens August ließ ab 1725 Schloss und Garten für Feste gestalten.
+- Karlsruhe (Baden-Württemberg) | Markgraf Karl Wilhelm ließ ab 1715 bauen. Die Straßen laufen wie Strahlen auf das Schloss zu.
+
+Wie ist eine solche Stadt um das Schloss herum angelegt? Das zeigt das Bild von Karlsruhe.
 
 Bild: Kolorierter Kupferstich: Von einem Turm in der Mitte gehen fächerförmig Straßen und Alleen in einen Wald, unten liegen die Gärten und Häuser der Stadt. Bildunterschrift: Karlsruhe 1721, Kupferstich von Gabriel Bodenehr (gemeinfrei). Straßen laufen wie Strahlen auf das Schloss zu.
 
-- Aufgabe `fuersten-einstieg` (unten)
-
 ### Nachahmen, aber nicht ganz gleich
 
-Die Fürsten ahmten Versailles nach, weil es zeigte, wie ein mächtiger Herrscher auftritt. Aber sie waren weniger mächtig als der französische König. Über ihnen stand der **Kaiser** des Heiligen Römischen Reiches (so hieß das Reich, zu dem die deutschen Länder gehörten), und viele Fürsten mussten die **Landstände** fragen: Das waren Vertreter von Adel, Kirche und Städten, die über Steuern mitbestimmten.
+**Warum ahmten die Fürsten Versailles nach?** Sie wollten zeigen, dass auch sie mächtige Herrscher waren.
 
-Außerdem war der Aufwand riesig. Manche Fürsten machten dafür hohe Schulden.
+**Trotzdem waren sie weniger mächtig als der französische König.** Über ihnen stand der **Kaiser** des Heiligen Römischen Reiches. So hieß das Reich, zu dem die deutschen Länder gehörten.
+
+**Außerdem mussten viele Fürsten ihre Landstände fragen.** Die **Landstände** vertraten den Adel, die Kirche und die Städte eines Landes. Neue Steuern mussten die Menschen dieses Landes bezahlen. Deshalb wollten die Landstände mitbestimmen, und der Fürst brauchte ihre Zustimmung.
+
+**Der Preis.** Schlösser und Feste kosteten sehr viel Geld. Manche Fürsten machten deshalb hohe Schulden.
+
+Wer konnte also bei einem deutschen Fürsten mitreden, und wer zahlte? Das zeigt das Schaubild. **Beamte** sind Menschen, die für den Fürsten das Land verwalten. **Untertanen** sind alle, über die er herrscht, auch Bürger und Bauern.
 
 - **Landstände**: Vertreter von Adel, Kirche und Städten eines Landes, die bei Steuern mitreden durften.
 
 Interaktiv: Schaubild: Der Fürst ernennt Beamte. Der Kaiser begrenzt den Fürsten. Die Landstände bewilligen Steuern für den Fürsten. Die Untertanen zahlen Steuern an den Fürsten.
 
 ### Übung
+
+- Aufgabe `fuersten-einstieg` (unten)
 
 - Aufgabe `fuersten-macht` (unten)
 
@@ -78,67 +92,87 @@ Interaktiv: Schaubild: Der Fürst ernennt Beamte. Der Kaiser begrenzt den Fürst
 
 ### Urteil und Gegenwart
 
-**Leitfrage: Wie zeigte Ludwig XIV., dass er der Mächtigste im Land war?** Überlege dir Belege von den drei Seiten.
+**Leitfrage: Wie zeigte Ludwig XIV., dass er der Mächtigste im Land war?** Überlege dir Belege von den Seiten dieses Kapitels.
 
-Was bleibt heute? Viele Schlösser sind Museen oder Parks, die du besuchen kannst. Suche eines in deiner Nähe. Frage: Wo steht das Schloss, und welche Zeichen der Macht findest du?
+**Was bleibt heute?** Viele Schlösser sind heute Museen oder Parks, die du besuchen kannst. Suche eines in deiner Nähe. Frage dich dort: Wo steht das Schloss, und welche Zeichen der Macht findest du?
 
 - Aufgabe `fuersten-urteil` (unten)
 
+Ludwig XIV. zeigte seine Macht also mit Bild, Schloss, Hof und Worten. Besonders deutlich wurde das am Hof, weil dort der König und die Adligen zusammenlebten.
+
+Aber jede Seite wollte dabei etwas anderes. Beschreibe das zum Schluss selbst.
+
+- Aufgabe `versailles-lage` (unten)
+
 ### Aufgabe fuersten-einstieg
 
-- Aufgabe: In Karlsruhe laufen alle Straßen auf das Schloss zu. Was sagt diese Anordnung über den Fürsten?
+- Aufgabe: Der Markgraf von Karlsruhe, ein deutscher Fürst, ließ die Straßen wie Strahlen auf sein Schloss zulaufen. Was hat er mit König Ludwig XIV. gemeinsam, und was unterscheidet die beiden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er ist die Mitte, alles richtet sich nach ihm. – Der Fürst ist die Mitte, alles richtet sich nach ihm.
-  - ✗ An einen Marktplatz, auf dem alle gleich sind – Hier steht einer in der Mitte und nicht alle gleich.
-  - ✗ An ein Rathaus mit Bürgermeister – Ein Rathaus gehört der Stadt, das Schloss dem Fürsten.
-- Lösung: Er ist die Mitte, alles richtet sich nach ihm.
-- Erklärung: Auch die Anlage der Stadt zeigt: Der Fürst ist die Mitte.
+  - ✗ Er zeigt sich als Mitte; über ihm steht aber der französische König. – Die deutschen Fürsten ahmten den französischen König nach, gehörten aber nicht zu seinem Reich.
+  - ✓ Er zeigt sich als Mitte; über ihm steht aber noch der Kaiser. – Die Form erinnert an die Sonne Ludwigs. Seine Macht war trotzdem kleiner.
+  - ✗ Er zeigt sich als Mitte; deshalb steht sogar der Kaiser unter ihm. – Eine Stadtanlage ändert nicht, wer im Reich über wem steht.
+- Lösung: Er zeigt sich als Mitte; über ihm steht aber noch der Kaiser.
+- Erklärung: Die Anlage von Karlsruhe zeigt den Herrscher als Mitte, wie in Versailles. Aber die deutschen Länder gehörten zum Heiligen Römischen Reich, und dort stand der Kaiser über den Fürsten.
 - Link: [../?via=tutor#fuersten-einstieg](../?via=tutor#fuersten-einstieg)
 
 ### Aufgabe fuersten-macht
 
-- Aufgabe: Deutsche Fürsten konnten ganz allein bestimmen, genau wie Ludwig XIV.
+- Aufgabe: Die Macht vieler deutscher Fürsten wurde nur von oben begrenzt, nämlich durch den Kaiser.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Der Kaiser und die Landstände begrenzten die Fürsten. Sie ahmten Ludwig nach, erreichten aber seine Macht oft nicht.
+- Erklärung: Auch im eigenen Land gab es eine Grenze: Bei Steuern mussten viele Fürsten die Landstände fragen.
 - Link: [../?via=tutor#fuersten-macht](../?via=tutor#fuersten-macht)
 
 ### Aufgabe fuersten-merkmale
 
-- Aufgabe: Du besuchst ein Schloss aus dieser Zeit in deiner Region. Woran erkennst du, dass der Fürst Ludwig XIV. nachahmte? Wähle alle richtigen.
+- Aufgabe: Du besuchst in deiner Region das Schloss eines deutschen Fürsten, der König Ludwig XIV. nachahmte. Woran kannst du das erkennen? Wähle alle richtigen Antworten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Garten mit einer geraden Mittelachse – Das war in Versailles so und gehörte zur Inszenierung.
-  - ✓ Prunkvolle Säle für Feste und Empfänge – Der Hof zeigte so seinen Reichtum und seine Macht.
-  - ✗ Ein Rathaus mitten im Schloss, in dem Bürger abstimmen – Bürger stimmten im Absolutismus nicht über den Fürsten ab.
-  - ✓ Straßen, die auf das Schloss zulaufen – Wie in Karlsruhe: Das Schloss ist die Mitte.
-- Lösung: Ein Garten mit einer geraden Mittelachse; Prunkvolle Säle für Feste und Empfänge; Straßen, die auf das Schloss zulaufen
-- Erklärung: Achte beim eigenen Schloss auf Garten, Säle und Straßen. Dein Schloss kann auch weniger davon haben, denn nicht alle Fürsten konnten sich Versailles leisten.
+  - ✓ An einem Garten mit einer geraden Mittelachse – Das war in Versailles so und sollte Eindruck machen.
+  - ✗ An einem Saal, in dem der Kaiser dem Fürsten jede Ausgabe befiehlt – So etwas gab es in Versailles nicht: Dort befahl der König selbst.
+  - ✓ An prunkvollen Sälen für Feste und Empfänge – Der Hof zeigte so seinen Reichtum und seine Macht.
+  - ✓ An Straßen, die auf das Schloss zulaufen – Wie in Versailles und Karlsruhe: Das Schloss ist die Mitte.
+- Lösung: An einem Garten mit einer geraden Mittelachse; An prunkvollen Sälen für Feste und Empfänge; An Straßen, die auf das Schloss zulaufen
+- Erklärung: Achte bei einem Schloss auf Garten, Säle und Straßen. Du findest vielleicht nicht alles, weil sich nicht jeder Fürst ein so großes Vorbild leisten konnte.
 - Link: [../?via=tutor#fuersten-merkmale](../?via=tutor#fuersten-merkmale)
 
 ### Aufgabe fuersten-grenze
 
-- Aufgabe: Ein Fürst will eine neue Steuer einführen. Was musste er in vielen deutschen Ländern tun?
+- Aufgabe: Ein deutscher Fürst will für sein neues Schloss eine neue Steuer einführen. Was musste er in vielen deutschen Ländern vorher tun?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Landstände um Zustimmung bitten – Die Landstände bewilligten Steuern und redeten mit.
-  - ✗ Den Kaiser bitten, die Steuer selbst einzuziehen – Der Kaiser begrenzte die Fürsten, zog aber keine Steuern für sie ein.
-  - ✗ Die Bürger in einer Wahl abstimmen lassen – Wahlen für alle gab es noch nicht.
-  - ✗ Die Steuer erst ein Jahr lang erproben – Eine Probezeit war keine Regel. Es ging um Zustimmung.
-- Lösung: Die Landstände um Zustimmung bitten
-- Erklärung: Die Landstände waren eine Grenze, die in Frankreich viel schwächer war.
+  - ✗ Den Kaiser bitten, die neue Steuer für ihn einzusammeln – Der Kaiser stand über den Fürsten, sammelte aber keine Steuern für sie ein.
+  - ✗ Alle Bürger und Bauern in einer Wahl abstimmen lassen – Solche Wahlen für alle gab es noch nicht.
+  - ✓ Die Vertreter von Adel, Kirche und Städten um Zustimmung bitten – Diese Vertreter, die Landstände, redeten bei Steuern mit.
+  - ✗ Die Erlaubnis des französischen Königs als seines Vorbilds einholen – Ein Vorbild nachzuahmen heißt nicht, ihm zu gehorchen.
+- Lösung: Die Vertreter von Adel, Kirche und Städten um Zustimmung bitten
+- Erklärung: Die Landstände begrenzten in vielen Ländern die Macht des Fürsten. In Frankreich waren solche Grenzen viel schwächer.
 - Link: [../?via=tutor#fuersten-grenze](../?via=tutor#fuersten-grenze)
 
 ### Aufgabe fuersten-urteil
 
-- Aufgabe: Womit zeigte Ludwig XIV., dass er der Mächtigste im Land war? Wähle alle richtigen Belege.
+- Aufgabe: Womit zeigte König Ludwig XIV. von Frankreich, dass er der Mächtigste im Land war? Wähle alle richtigen Belege.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er ließ sich mit Krone, Zepter und Mantel malen. – Das Porträt zeigt Herrschaftszeichen.
-  - ✓ Er ließ den Adel in Versailles leben. – So konnte er sie überwachen.
-  - ✓ Er schrieb, nur Gott dürfe ihn prüfen. – Das ist das Gottesgnadentum.
-  - ✗ Er ließ sich vom Volk wählen. – Gewählt wurde er nicht.
-- Lösung: Er ließ sich mit Krone, Zepter und Mantel malen.; Er ließ den Adel in Versailles leben.; Er schrieb, nur Gott dürfe ihn prüfen.
+  - ✓ Er ließ sich mit Krone, Zepter und prächtigem Mantel malen. – Das Porträt zeigt Zeichen der Herrschaft.
+  - ✓ Er holte die vornehmen Adligen in sein Schloss Versailles. – Dort konnte er sie beobachten.
+  - ✗ Er erledigte alle Aufgaben im Land selbst, ohne Beamte. – Auch ein mächtiger König brauchte Beamte.
+  - ✓ Er ließ aufschreiben, nur Gott dürfe ihn prüfen. – Das ist das Gottesgnadentum.
+- Lösung: Er ließ sich mit Krone, Zepter und prächtigem Mantel malen.; Er holte die vornehmen Adligen in sein Schloss Versailles.; Er ließ aufschreiben, nur Gott dürfe ihn prüfen.
 - Erklärung: Bild, Schloss, Hof und Worte zeigten dasselbe: Der König ist die Mitte und steht über allen.
 - Link: [../?via=tutor#fuersten-urteil](../?via=tutor#fuersten-urteil)
+
+### Aufgabe versailles-lage
+
+- Aufgabe: König Ludwig XIV. von Frankreich wollte allein regieren. Viele vornehme Adlige lebten bei ihm im Schloss Versailles. Beschreibe in eigenen Worten, wie die Lage dort war und was den König und die Adligen dazu brachte, so zusammenzuleben.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Lage: Der Hof lebte im Schloss, der König bestimmte, wer ihm nah sein durfte, und strenge Regeln ordneten den Tag. Quelle: [/sonnenkoenig/versailles/#erklaerung](../../../sonnenkoenig/versailles/#erklaerung)
+  - P2 (Inhalt) Der König: Er wollte die Adligen beobachten und von sich abhängig machen und seine Macht zeigen. Quelle: [/sonnenkoenig/versailles/#erklaerung](../../../sonnenkoenig/versailles/#erklaerung)
+  - P3 (Inhalt) Die Adligen: Sie wollten Ansehen, Ehren und Ämter, und die verteilte der König. Quelle: [/sonnenkoenig/versailles/#erklaerung](../../../sonnenkoenig/versailles/#erklaerung)
+  - P4 (Form) Ganze Sätze, die Gründe nennen (weil …, deshalb …).
+- Musterantwort: Ab 1682 lebte der Hof im Schloss Versailles. Der König bestimmte dort, wer ihm nah sein durfte, und strenge Regeln ordneten den Tag. Der König wollte die vornehmen Adligen bei sich haben, weil er sie so beobachten konnte. Außerdem machte er sie von sich abhängig und zeigte allen seine Macht. Die Adligen wollten Ansehen, Ehren und Ämter. Weil nur der König sie verteilte, suchten sie seine Nähe.
+- Tipp der App: Frage für jede Seite einzeln: Was wollte der König? Was wollten die Adligen?
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#versailles-lage](../?via=tutor#versailles-lage)

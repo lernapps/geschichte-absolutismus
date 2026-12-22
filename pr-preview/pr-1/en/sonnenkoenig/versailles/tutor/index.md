@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “I am the state: absol
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,15 +45,21 @@ Explain how the palace of Versailles and life at court were meant to show the ki
 
 ### Decoding a portrait
 
-**After this page you can** explain how the palace and court life were meant to show the king's power. You have learned that in absolutism the king rules over everything. How do you show that without a word?
+**After this page you can** explain how the palace of Versailles and life at court were meant to show the king's power.
 
-The picture is a painting by the court painter Hyacinthe Rigaud from 1701. Louis XIV was over 60 years old then. Look at the signs.
+King Louis XIV of France wanted to decide alone. This is called **absolutism**. So everyone was to see how powerful he was. How do you show power without saying a word?
+
+One way was a picture. The court painter Hyacinthe Rigaud painted the king in 1701. Louis was over 60 years old then. Which signs of power can you find in the painting?
 
 Picture: Painting: a man with a long dark curled wig in a white ermine cloak lined with blue fleur-de-lis fabric stands in front of a red curtain. 1 wig, 2 sceptre in his hand, 3 cloak with lilies, 4 sword at his hip, 5 crown on a cushion beside him, 6 white stockings and shoes with red heels. Caption: Hyacinthe Rigaud: Louis XIV, 1701 (Louvre, Paris). Public domain. Labels: 1 Curly wig: court fashion, not natural, 2 Sceptre: sign of rule, 3 Cloak with lilies: sign of the royal house, 4 Sword: read as a sign of protection and royal dignity, 5 Crown on the cushion: it is his, he need not wear it, 6 Red heels and white stockings: court fashion
 
+Who made the picture, for whom and why? The source card shows you.
+
+The last row tells two kinds of source apart. An **intentional** source was made so that others would learn something. An **unintentional** source has survived by chance, for example an old shopping list.
+
 Source card for the painting:
 - Question | Answer
-- What? | A state portrait (painting)
+- What? | A state portrait: an official painting of the ruler
 - Who? | Hyacinthe Rigaud, court painter
 - When? | 1701
 - For whom? | Ordered as a gift for his grandson, King Philip V of Spain. Louis kept it; the original hangs in the Louvre today.
@@ -62,9 +70,17 @@ Source card for the painting:
 
 ### The palace and the court
 
-Louis had a small hunting lodge near Paris turned into the huge **palace of Versailles**. From 1682 the **court** lived there, that is the king with his family, the nobles and the servants. Several thousand people lived in the palace. In the Hall of Mirrors the king received guests from all over the world.
+**The palace.** Louis had a small hunting lodge near Paris turned into the huge **palace of Versailles**. It was to show everyone how rich and powerful he was. In the Hall of Mirrors the king received guests from all over the world.
 
-The high nobility was to live at Versailles, not on its estates. There it was under the king's eyes. The king decided who could be close to him. Strict rules, the **etiquette**, organised the day: nobles could, for example, watch the king get up. That was an honour.
+**The court.** From 1682 the **court** lived at Versailles: the king with his family, the nobles and the servants. Several thousand people lived in the palace.
+
+**What did the king want from the nobility?** The highest nobles were to live at Versailles. Otherwise nobles lived on their estates, that is, on their own land. Far away there, the king could hardly watch them. At Versailles he had them in sight.
+
+**What did the nobles want?** They wanted respect, honours and offices. The king handed these out, and he decided who could be close to him. So anyone who wanted to get ahead tried to be near him. So the nobles became dependent on the king: without his favour (goodwill) they got neither honours nor offices. That is exactly what the king wanted.
+
+**Rules at court.** Strict rules, the **etiquette**, organised the day. Nobles could, for example, watch when the king got up. That counted as a great honour.
+
+How are the palace, garden and town arranged? The plan shows you.
 
 Picture: Historical engraved plan of Versailles. 1 The palace in the middle, 2 broad roads of the town running towards the palace on the right, 3 the garden with a straight central axis to the left of the palace, 4 the cross-shaped canal in the garden, 5 the town of Versailles at the bottom right. Caption: Plan of Versailles by Jean Delagrive, 1746 (engraving, public domain). The roads of the town run towards the palace, and the garden axis begins behind it. You can read this as the rays of the sun. Labels: 1 Palace, 2 Roads of the town run towards the palace, 3 Garden with a straight central axis, 4 Cross-shaped canal, 5 Town of Versailles
 
@@ -74,7 +90,11 @@ Picture: Historical engraved plan of Versailles. 1 The palace in the middle, 2 b
 
 ### The sun diagram grows
 
-New is the court. It obeys the king, and the king controls it. This works because the court lives around him.
+How are the court and the king connected? The diagram shows this. You know the sun from the page about absolutism.
+
+The diagram now shows the court instead of "nobility", because many nobles lived at Versailles. The court obeys the king, and the king controls it.
+
+The **subjects** (everyone the king rules, including townspeople and peasants) still pay taxes.
 
 Interactive: Diagram: Louis XIV in the middle. He appoints the ministers and controls the court. The court obeys the king. The subjects pay taxes to the king.
 
@@ -90,55 +110,60 @@ Interactive: Diagram: Louis XIV in the middle. He appoints the ministers and con
 
 ### Exercise versailles-zeichen
 
-- Task: Match each sign on Louis's portrait to what, by the reading of the picture, it is meant to express.
+- Task: The portrait from 1701 shows King Louis XIV with signs of power. Match each sign to what it is meant to express.
 - Answer format: match each item on the left with one on the right
-- Solution: Crown on the cushion next to him – He is king even without wearing it; Cloak with golden lilies – He belongs to the Bourbon royal family; Sword at his hip – He protects his country and has dignity; Red heels and white stockings – He wears the fashion of fine court society
-- Explanation: Every sign says something about his position. These are readings: the painter wanted to show the king as dignified.
+- Solution: Crown on the cushion next to him – He is king even without wearing it; Cloak with golden lilies – He belongs to the royal house; Sword at his hip – He protects his country and has dignity; Red heels and white stockings – He wears the fashion of fine court society
+- Explanation: Every sign says something about the king's rank. These are readings. What is certain: the painter was to show the king as dignified.
 - Link: [../?via=tutor#versailles-zeichen](../?via=tutor#versailles-zeichen)
 
 ### Exercise versailles-zweck
 
-- Task: Why did Louis XIV have the nobility live at Versailles? Choose all the right reasons.
+- Task: Why did King Louis XIV want the high-ranking nobles to live at his palace of Versailles? Choose all the right reasons.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He could keep an eye on the nobles. – Whoever lives at court plans less against the king.
-  - ✓ Whoever could be close to him depended on his favour. – The king handed out honours and offices.
-  - ✗ The nobles were to work there and collect taxes. – Officials collected taxes. Nobles at court mostly had tasks of honour.
-  - ✗ The nobility was keen to move to town. – The move to Versailles came from the king, not the nobility.
-- Solution: He could keep an eye on the nobles.; Whoever could be close to him depended on his favour.
-- Explanation: The court was a tool of power: closeness and dependence instead of force.
+  - ✗ The nobles were to work there for the king and collect the taxes. – Officials collected taxes. Nobles at court mostly had tasks of honour.
+  - ✓ He could keep an eye on the nobles there. – It is harder to plot against the king while living under his eyes.
+  - ✓ Whoever was allowed close to him depended on his favour. – The king handed out honours and offices.
+  - ✗ The nobles were to pass the laws there together with the king. – The king wanted to make the laws alone.
+- Solution: He could keep an eye on the nobles there.; Whoever was allowed close to him depended on his favour.
+- Explanation: The court was a tool of power: the king tied the nobility to him through closeness and dependence instead of needing force.
 - Link: [../?via=tutor#versailles-zweck](../?via=tutor#versailles-zweck)
 
 ### Exercise versailles-tag
 
-- Task: Nobles were allowed to watch when the king got up. Why was that useful for the king?
+- Task: At the court of King Louis XIV, chosen nobles were allowed to watch when the king got up. Why was that useful for the king?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Whoever could watch showed closeness to the king and stayed dependent on his favour. – The king handed out this honour himself.
-  - ✗ The nobles helped the king with the tasks in the country. – Ministers and officials did that. Getting up was about honour.
-  - ✗ This way the nobles could control the king together. – There was no control in absolutism. Watching was a favour, not a right.
-  - ✗ The king wanted to show all subjects at Versailles how he lived. – Only a small circle of chosen nobles could watch.
-- Solution: Whoever could watch showed closeness to the king and stayed dependent on his favour.
-- Explanation: An honour the king hands out binds the nobility to him. Closeness replaces force.
+  - ✗ It was how the nobles helped the king with the tasks in the country. – The king had ministers and officials for that. Getting up was about honour.
+  - ✗ Those allowed to watch were the king's equals and so stayed loyal to him. – The king stood above everyone. Being allowed to watch made nobody his equal.
+  - ✗ This way the king wanted to show all his subjects at Versailles how he lived. – Only a small circle of chosen nobles could watch.
+  - ✓ Anyone who wanted to watch had to seek his favour and so stayed dependent on the king. – The king handed out this honour himself.
+- Solution: Anyone who wanted to watch had to seek his favour and so stayed dependent on the king.
+- Explanation: An honour that only the king can give ties the nobility to him. So he did not need force.
 - Link: [../?via=tutor#versailles-tag](../?via=tutor#versailles-tag)
 
 ### Exercise versailles-quelle
 
-- Task: Rigaud's portrait shows the king as he wanted to appear at court.
-- Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: The picture was painted like this on purpose. It says a lot about his claim, but not how he looked in daily life.
+- Task: In 1701 the court painter Rigaud painted a portrait of King Louis XIV with signs of power. Which question can this picture answer best?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ How did the king dress on an ordinary day? – A state portrait shows a ceremonial appearance, not daily life.
+  - ✓ How did the king want to appear to others? – The picture was painted like this on purpose.
+  - ✗ What did the subjects think of their king? – The subjects have no voice in the picture.
+  - ✗ How often did the nobles disagree with the king? – The picture only shows how the king is presented.
+- Solution: How did the king want to appear to others?
+- Explanation: An intentional source like this portrait mainly shows what others were meant to see: how powerful the king wanted to seem.
 - Link: [../?via=tutor#versailles-quelle](../?via=tutor#versailles-quelle)
 
 ### Exercise versailles-plan
 
-- Task: In the plan three roads of the town run towards the palace. How can you read that?
+- Task: A plan from 1746 shows the palace, garden and town of Versailles. Which statement can this plan alone NOT prove?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The layout centres everything on the king, like rays on a middle. – This is a reading. It fits the sun as the king's emblem.
-  - ✗ The town and the palace were meant to look equally important. – The palace stands at the end of the roads; the town steps back.
-  - ✗ The roads were meant to give soldiers quick routes to the palace. – There is no evidence for that. The plan works through its shape.
-  - ✗ The roads were simply remains of older paths without a plan. – The layout was carefully planned, even if some paths were older.
-- Solution: The layout centres everything on the king, like rays on a middle.
-- Explanation: The plan works like the portrait: it shows that the king is meant to be the centre.
+  - ✓ The nobles became dependent on the king. – A plan shows buildings and roads, not how people stood to each other.
+  - ✗ Roads of the town run towards the palace. – You can see this on the plan.
+  - ✗ The garden has a straight central axis. – You can see this on the plan.
+  - ✗ There was a town next to the palace. – You can see this on the plan.
+- Solution: The nobles became dependent on the king.
+- Explanation: The plan shows how everything is laid out. You can read the roads as rays pointing to the king. What people did has to be shown by other sources.
 - Link: [../?via=tutor#versailles-plan](../?via=tutor#versailles-plan)
